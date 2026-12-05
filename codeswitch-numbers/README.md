@@ -44,28 +44,38 @@ context are hard even without any English. English sentences with a few Chinese 
 ("extension 2706" → "276", "2,380 people" → "280 people", "pickup number 8315" → "835"; the listeners
 that answered agreed).
 
-**3. Spelling the number out shows two different failures.** Same sentence, digits → words:
+**3. Spelling the number out separates conversion errors from pronunciation errors.** Each voice read
+the same sentence twice, once with the number as digits (`Your pickup number is 8315.`) and once spelled
+out (`eight three one five` / `八三一五`). If spelling out fixes a number, the voice can pronounce it but
+fails at converting digits into words. If both fail, the voice can't pronounce it clearly.
 
-| Voice model | en | zh | mixzh | mixen |
-|---|---|---|---|---|
-| eleven_v3 | 100% → 100% | **33% → 100%** | 56% → 100% | 89% → 100% |
-| eleven_multilingual_v2 | 89% → 100% | 56% → 33% | 33% → 44% | 33% → 100% |
-| eleven_flash_v2_5 | 44% → 100% | 33% → 33% | 22% → 33% | 44% → 100% |
+Spelling out fixed every English error for all three models, and all of eleven_v3's Chinese errors. The
+other two models still failed Chinese numbers when they were spelled out. English sentences = `en` + `mixen`,
+Chinese sentences = `zh` + `mixzh`, 18 numbers per cell:
 
-- **eleven_v3 fails at turning digits into Chinese words, not at saying them.** Spelled out, every one of
-  its numbers passed, including in Chinese. So the listeners *can* hear Chinese numbers, and v3's
-  Chinese failures come from how it converts digits to speech (text normalization). For example,
-  `2380人` → heard by two listeners as 吐散/兔散 + 380, and `1450块` → 一片 + 450.
-- **multilingual_v2 and flash say Chinese numbers badly even when spelled out.** In English, spelling out
-  fixes them (100%). In Chinese it doesn't (33–44%): listeners hear 一千 as 以前 and 八 as 吧, which
-  points to tones and pronunciation. In Chinese sentences that start with Chinese, these two models sometimes read
-  the Chinese with English sounds ("你的 pickup number" → "Need a pickup number"; one clip was heard as Korean).
+| Voice model | English: digits | English: spelled out | Chinese: digits | Chinese: spelled out | Diagnosis |
+|---|---|---|---|---|---|
+| eleven_v3 | 94% | 100% | 44% | **100%** | Pronounces numbers clearly; errors come from converting digits in Chinese |
+| eleven_multilingual_v2 | 61% | 100% | 44% | 39% | Digit-conversion errors in English; mispronounces Chinese numbers |
+| eleven_flash_v2_5 | 44% | 100% | 28% | 33% | Drops digits when converting in English; mispronounces Chinese numbers |
+
+- **eleven_v3:** spelled out, every number passed, including in Chinese. So the listeners *can* hear Chinese
+  numbers, and v3's Chinese failures come from converting digits to speech (text normalization). For example,
+  `1450块` was heard as 一片 + 450, and `2380人` by two listeners as 吐散/兔散 + 380.
+- **multilingual_v2 and flash have both problems.** In English, digits fail (61% and 44%) but spelled-out
+  numbers all pass, so they convert digits badly. flash drops digits: "extension 2706" → "276". In Chinese,
+  spelled-out numbers still fail (39% and 33%). Listeners hear 一千 as 以前 and 八 as 吧, which points to tones
+  and pronunciation. flash sometimes reads the Chinese with English sounds ("你的 pickup number" → "Need a
+  pickup number"), and one multilingual_v2 clip was heard as Korean.
 - **multilingual_v2 mixes ways of reading a number:** `2380` was read as 二三八十 ("two three eighty"), and
   all three listeners agreed.
 
+Per-frame detail (digits → spelled out, 9 numbers per cell) is in [`results/report.md`](results/report.md).
+
 **4. Letter codes in Chinese are ambiguous.** In `HX7Q…` and `K7Q29B`, the voices often read the digits in
 Chinese, and English-leaning listeners hear 七 (qī) as "C" and 二 (èr) as "R" (`K7Q29B` → `K2QR9B`,
-`HX7Q` → `HXCQ`). Whether that counts as a voice error is a judgment call. The human check below decides it.
+`HX7Q` → `HXCQ`). Whether that counts as a voice error is a judgment call. In the human check, the labeler
+passed one such clip (`K7Q29B` in a Chinese sentence) and failed spelled-out `K七Q二九B` because "it pronounces 七 wrong".
 
 ## Caveats
 
