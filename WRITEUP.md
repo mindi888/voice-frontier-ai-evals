@@ -1,4 +1,8 @@
-# SwitchBack: can voice AI handle English–Mandarin code-switching?
+# CodeSwitch-Bench: Evaluating Bilingual ASR and TTS on English–Mandarin Code-Switched Speech
+
+**Can voice AI keep up when a sentence changes language?** Scribe v3 with a Chinese + English hint
+kept 94.4% of key phrases, ahead of Scribe v3 auto (93.3%) and Scribe v2 (90.6%). In the speaking
+direction, `eleven_v3` was understood better than `eleven_multilingual_v2` (88.9% vs 77.8%).
 
 ## Question
 
@@ -37,6 +41,8 @@ Each run is a Valkyrie evaluation on Modal.
 
 ## Results: Test 1 (speech to text)
 
+*Both Scribe v3 settings lead; they are too close to separate on 30 clips.*
+
 | Setting | Critical spans | MER | Switch points |
 |---|---|---|---|
 | Scribe v3, zh + en hint | 94.4% | 3.9% | 96.7% |
@@ -49,6 +55,8 @@ Each run is a Valkyrie evaluation on Modal.
 
 Critical spans by category:
 
+*No setting passed 83% on numbers or 90% on critical entities.*
+
 | Category | v3 auto | v3 zh+en | v2 | Inkling | Muse | SenseVoice |
 |---|---|---|---|---|---|---|
 | Alternating clauses | 100% | 100% | 93% | 87% | 100% | 80% |
@@ -59,6 +67,8 @@ Critical spans by category:
 | Polyphonic characters | 100% | 100% | 100% | 87% | 67% | 93% |
 
 ## How models fail
+
+*Models translate, romanize, drop, refuse and reverse.*
 
 | Failure | Spoken | Transcribed | Model |
 |---|---|---|---|
@@ -79,12 +89,16 @@ to 84.4%. Scores also vary by reader: with that prompt, Inkling kept 64% to 93% 
 
 ## Results: Test 2 (text to speech)
 
+*The newer voice model was understood more often.*
+
 | Voice model | Clips | Passed (2 of 3 listeners) | Scribe | Muse | SenseVoice |
 |---|---|---|---|---|---|
 | eleven_v3 | 24 | 88.9% | 93.1% | 78.5% | 68.8% |
 | eleven_multilingual_v2 | 24 | 77.8% | 87.5% | 71.5% | 64.6% |
 
 ### Human check of the automatic grader
+
+*Humans and code agreed on most clips.*
 
 Our team labeled 30 of the 48 clips, picked at random, from a sheet that hid the voice model and the
 automatic score. **Agreement with the automatic grader: 93% (28 of 30). Cohen's kappa: 0.86.**

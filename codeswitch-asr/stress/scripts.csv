@@ -1,0 +1,11 @@
+id,text,critical_spans,category,reader_note
+str01,他还没 return 我的 charger， 说下周还。,还没;return;charger;下周还,polyphonic,还没 = hái méi; 下周还 = huán
+str02,这个乐队的 music 让我很快乐。,乐队;music;快乐,polyphonic,乐队 = yuè duì; 快乐 = kuài lè
+str03,"The file 太重了， can you 重新 upload it?",太重了;重新;upload,polyphonic,太重 = zhòng; 重新 = chóng
+str04,The new 校长 has a 很长的 meeting today.,校长;很长的;meeting,polyphonic,校长 = zhǎng; 很长 = cháng
+str05,"我的订单号是 M7Q4XP, please double check.",M7Q4XP;double check,critical-entity,Read each letter and digit in English.
+str06,"Your gate is B17, 航班号是 UA857。",B17;UA857,critical-entity,Read letters and digits in English.
+str07,请 email 王丽华 and 李伟 before Friday。,王丽华;李伟;before Friday,critical-entity,
+str08,"Please 少放一点 sugar, not more.",少放一点;sugar;not more,near-homophone,
+str09,"Take 两粒 before lunch, 睡前吃三粒。",两粒|2粒;before lunch;三粒|3粒,numbers,
+str10,帮我把 sprint board 发到 Slack 群里。,sprint board;Slack;群里,loanword-brand,
