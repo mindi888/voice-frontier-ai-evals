@@ -22,6 +22,19 @@ Chinglish, mixing Chinese and English, is very common in our lives. We speak it 
 social media content in it. Then Summer tried Spira's text-to-speech on a script written in both Chinese
 and English, and it said it wrong. So we built a benchmark to test it.
 
+## Key findings
+
+| What went wrong | What we saw | Examples |
+|---|---|---|
+| **1. Letter-number codes break** | Voices mixed languages and garbled characters; transcripts dropped or swapped them. | K7Q29B: the 7 read in Chinese and the Q garbled. CA981 heard as “CA1” and “CA1231”. Code 8315 written as “AC315”. |
+| **2. Tones and readings go wrong** | Voices got intonation and context-dependent readings wrong. Transcribers sometimes wrote Chinese as pinyin, often without tones. | 还 read as hái instead of huán; wrong sound for 乐. 两片 written as “Nan Pian”. |
+| **3. Models translate instead of transcribing** | This happened in both directions, sometimes for part of a sentence and sometimes all of it. | 重要的事说三遍 became “important things say three times”. “My mom keeps asking” became 我妈一直在问我. |
+
+We suspect, but have not tested, that converting to pinyin loses tone information, and that a sentence’s
+dominant language pulls models into translating. Our few examples do not show a consistent majority-language pattern.
+
+**Prompting mattered:** Inkling first wrote 17 of 30 transcripts in Traditional Chinese, which our grader counts as wrong. After we told it to write all Chinese in Simplified characters, it rose from 66.7% to 84.4% of key phrases.
+
 ## Results
 
 ### Test 1: speech to text (30 recordings)
