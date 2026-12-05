@@ -1,0 +1,39 @@
+{
+  "id": "3a6f4fd3d00849458b7fabe812187fcd",
+  "object": "chat.completion",
+  "created": 1796501044,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I haven't 還你錢, 真的很 sorry.",
+        "reasoning_content": "The user is asking for an exact transcription of the audio, mixing English and Mandarin Chinese. I will listen to the clip and write out the words as spoken.\n\nThe speaker says: \"I haven't 還你錢, 真的很 sorry.\"\n\nThis includes the English phrase \"I haven't\", followed by the Mandarin \"還你錢\" (huán nǐ qián), then \"真的很\" (zhēn de hěn), and ending with the English word \"sorry\"."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 152,
+    "total_tokens": 273,
+    "completion_tokens": 121,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 95
+    },
+    "reasoning_tokens": 104
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 121
+      }
+    ]
+  }
+}

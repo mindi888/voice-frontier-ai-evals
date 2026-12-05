@@ -1,0 +1,39 @@
+{
+  "id": "176dde30a4ea4d109c5552950cca1862",
+  "object": "chat.completion",
+  "created": 1796500854,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我修了一個晚上 and turns out the config file was wrong 真的氣死我了",
+        "reasoning_content": "The user is asking for a transcription of the audio, so I should provide the text."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 220,
+    "total_tokens": 264,
+    "completion_tokens": 44,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 163
+    },
+    "reasoning_tokens": 21
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 44
+      }
+    ]
+  }
+}

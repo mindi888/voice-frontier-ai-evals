@@ -1,0 +1,39 @@
+{
+  "id": "4de0c6225651451b8746018f964d91a6",
+  "object": "chat.completion",
+  "created": 1796500887,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Your flight is CA981, 在 20 號登機口登機 Boarding at 7:40.",
+        "reasoning_content": "The request is to transcribe, so I should return the spoken text."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 250,
+    "total_tokens": 295,
+    "completion_tokens": 45,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 193
+    },
+    "reasoning_tokens": 18
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 45
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "a3cdbd590e2740d3ab1bdb04b4ea7fd2",
+  "object": "chat.completion",
+  "created": 1796500970,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "We should try 海底捞 this weekend, the one near 法拉盛.",
+        "reasoning_content": "The request is to transcribe, so I should return the spoken text."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 168,
+    "total_tokens": 207,
+    "completion_tokens": 39,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 111
+    },
+    "reasoning_tokens": 18
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 39
+      }
+    ]
+  }
+}

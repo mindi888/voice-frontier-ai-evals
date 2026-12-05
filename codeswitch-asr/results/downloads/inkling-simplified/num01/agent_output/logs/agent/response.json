@@ -1,0 +1,39 @@
+{
+  "id": "e75054b92e1141569c9eae253b28b533",
+  "object": "chat.completion",
+  "created": 1796502355,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我要 three 份，不是 thirty.",
+        "reasoning_content": "The user wants an exact transcription of the spoken audio, which contains a mix of English and Mandarin Chinese. I need to listen carefully and write down what is said.\n\nThe speaker says: \"我要 three份，不是 thirty。\" The word \"我要\" is Mandarin for \"I want\". Then \"three份\" mixes English \"three\" with Mandarin \"份\" (measure word for copies/orders). \"不是\" is Mandarin for \"is not\". \"thirty\" is English.\n\nSo the transcript should be: 我要 three份，不是 thirty.\n\nI'll present this exactly as spoken, using simplified Chinese characters for the Mandarin parts."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 156,
+    "total_tokens": 296,
+    "completion_tokens": 140,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 84
+    },
+    "reasoning_tokens": 128
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 140
+      }
+    ]
+  }
+}

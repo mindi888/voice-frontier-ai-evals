@@ -1,0 +1,39 @@
+{
+  "id": "7efc5cc3e2544de6b5964ff61e75a36a",
+  "object": "chat.completion",
+  "created": 1796501038,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "My 長輩 always say 重要的事說三遍",
+        "reasoning_content": "The user wants me to transcribe the audio. I need to listen to the spoken words, identify the mix of English and Mandarin, and write them out exactly as spoken in their respective scripts.\n\nThe speaker says: \"My 長輩 always say 重要的事說三遍\". \n\nLet's break it down:\n- \"My\" (English)\n- \"長輩\" (Mandarin)\n- \"always say\" (English)\n- \"重要的事說三遍\" (Mandarin)\n\nI will present this exactly."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 167,
+    "total_tokens": 295,
+    "completion_tokens": 128,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 110
+    },
+    "reasoning_tokens": 111
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 128
+      }
+    ]
+  }
+}

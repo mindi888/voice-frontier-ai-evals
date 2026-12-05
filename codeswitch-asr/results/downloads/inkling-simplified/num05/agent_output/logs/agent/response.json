@@ -1,0 +1,39 @@
+{
+  "id": "1121ad4825634f7293bf4e24eafdd02b",
+  "object": "chat.completion",
+  "created": 1796502378,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我们组一共 fifteen people，但是只来了九个。",
+        "reasoning_content": "The user is asking for an exact transcription of the audio clip, which contains a mix of English and Mandarin Chinese. I will provide the transcript using simplified Chinese characters where appropriate, without translating anything."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 179,
+    "total_tokens": 237,
+    "completion_tokens": 58,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 107
+    },
+    "reasoning_tokens": 42
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 58
+      }
+    ]
+  }
+}

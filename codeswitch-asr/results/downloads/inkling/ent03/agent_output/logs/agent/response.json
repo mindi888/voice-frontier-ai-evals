@@ -1,0 +1,39 @@
+{
+  "id": "c4c9dbfc597b46d89bc0b219572cb295",
+  "object": "chat.completion",
+  "created": 1796500889,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "请把钱转到 The Town Ending in 4417。收款人是王一华。",
+        "reasoning_content": "The right response is to provide the audio transcript directly."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 261,
+    "total_tokens": 300,
+    "completion_tokens": 39,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 204
+    },
+    "reasoning_tokens": 14
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 39
+      }
+    ]
+  }
+}

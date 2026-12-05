@@ -1,0 +1,39 @@
+{
+  "id": "ada9ed9fb182457c884797c694fec76d",
+  "object": "chat.completion",
+  "created": 1796502217,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Can you send me the slides? 就是昨天老板改过的那个版本，不是 lunch?",
+        "reasoning_content": "The user wants an exact transcription of the audio, with Mandarin in simplified characters."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 205,
+    "total_tokens": 248,
+    "completion_tokens": 43,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 133
+    },
+    "reasoning_tokens": 19
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 43
+      }
+    ]
+  }
+}

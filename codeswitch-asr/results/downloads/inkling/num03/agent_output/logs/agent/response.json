@@ -1,0 +1,39 @@
+{
+  "id": "c93673185d76453ab949f646d5b7c25f",
+  "object": "chat.completion",
+  "created": 1796501008,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "這個月的房租是 $1,400，比上個月多了 $150。",
+        "reasoning_content": "The user wants an exact transcription of the audio, including the mix of English and Mandarin Chinese, without translation."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 179,
+    "total_tokens": 228,
+    "completion_tokens": 49,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 122
+    },
+    "reasoning_tokens": 25
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 49
+      }
+    ]
+  }
+}

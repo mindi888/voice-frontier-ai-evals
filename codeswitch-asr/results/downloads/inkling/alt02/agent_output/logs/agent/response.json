@@ -1,0 +1,39 @@
+{
+  "id": "9c9e0ff7ae7c4eb8be905ad2ce938aaf",
+  "object": "chat.completion",
+  "created": 1796500853,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我们先开个会 and then we can split the work，按照上次的分工来。",
+        "reasoning_content": "The user wants an exact transcription of the spoken content, preserving the mix of English and Mandarin Chinese with correct scripts. I need to listen carefully and provide the transcript without any extra text.\n\nListening to the audio, I hear a female speaker saying: \"我们先开个会 and then we can split the work，按照上次的分工来。\"\n\nThis is a clear mix of Mandarin and English.\n- \"我们先开个会\" (Mandarin)\n- \"and then we can split the work\" (English)\n- \"，按照上次的分工来。\" (Mandarin, with a comma)\n\nI will present this exactly as spoken."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 180,
+    "total_tokens": 345,
+    "completion_tokens": 165,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 123
+    },
+    "reasoning_tokens": 139
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 165
+      }
+    ]
+  }
+}

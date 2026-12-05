@@ -1,0 +1,39 @@
+{
+  "id": "3d839348bcd14720bcffeb4c3aae247e",
+  "object": "chat.completion",
+  "created": 1796502210,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我修了一个晚上 and turns out the config file was wrong. 真的气死我了",
+        "reasoning_content": "The user is asking for an exact transcription of the audio clip, mixing English and Mandarin Chinese. I need to transcribe the spoken words precisely, using simplified Chinese characters for the Mandarin parts. The spoken text is: \"我修了一个晚上 and turns out the config file was wrong. 真的气死我了。\""
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 235,
+    "total_tokens": 327,
+    "completion_tokens": 92,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 163
+    },
+    "reasoning_tokens": 68
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 92
+      }
+    ]
+  }
+}

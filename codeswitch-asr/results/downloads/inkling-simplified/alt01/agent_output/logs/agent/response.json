@@ -1,0 +1,39 @@
+{
+  "id": "b209d68054d0475b858bfbd03cab8c72",
+  "object": "chat.completion",
+  "created": 1796502217,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I told her 我今天不过去了，but tell the manager 明天早晨九点见。",
+        "reasoning_content": "The user is asking for an exact transcription of the audio clip, which contains a mix of English and Mandarin Chinese. I need to listen carefully and write down every word exactly as spoken, using the correct script for each language (English in Latin script, Chinese in simplified characters). \n\nListening to the audio, I hear a single speaker saying: \"I told her 我今天不过去了，but tell the manager 明天早晨九点见。\" The speaker starts with the English phrase \"I told her\", then switches to Mandarin \"我今天不过去了\" (I won't be going today), then back to English \"but tell the manager\", and finally ends with the Mandarin phrase \"明天早晨九点见\" (see you at nine tomorrow morning). I will present this exact mix without translating or altering the text."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 220,
+    "total_tokens": 412,
+    "completion_tokens": 192,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 148
+    },
+    "reasoning_tokens": 168
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 192
+      }
+    ]
+  }
+}

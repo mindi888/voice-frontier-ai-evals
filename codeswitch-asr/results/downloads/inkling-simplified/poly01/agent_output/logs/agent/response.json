@@ -1,0 +1,39 @@
+{
+  "id": "0269c7bf244744f29d435c8b6873f663",
+  "object": "chat.completion",
+  "created": 1796502393,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这家 bank 的行长很年轻",
+        "reasoning_content": "The user wants me to transcribe the audio exactly. The spoken text is: 这家 bank 的行长很年轻"
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 150,
+    "total_tokens": 190,
+    "completion_tokens": 40,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 78
+    },
+    "reasoning_tokens": 28
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 40
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "0f7e0a739314412bb8faee5667b415aa",
+  "object": "chat.completion",
+  "created": 1796502299,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "你先check一下email再說",
+        "reasoning_content": "The user is asking for a transcription of the audio. I need to listen to the clip and write down exactly what is said, using the correct script for each language. The speaker says, \"你先check一下email再說\". I will provide this in the requested format."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 162,
+    "total_tokens": 232,
+    "completion_tokens": 70,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 90
+    },
+    "reasoning_tokens": 59
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 70
+      }
+    ]
+  }
+}

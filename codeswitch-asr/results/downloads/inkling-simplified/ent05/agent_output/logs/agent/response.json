@@ -1,0 +1,39 @@
+{
+  "id": "efb663a30bdd4b76a1ffecee6ac62f70",
+  "object": "chat.completion",
+  "created": 1796502257,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我的验证码是 AC315，你帮我输一下。",
+        "reasoning_content": "The speaker is asking for help with a verification code, mixing English and Mandarin. I need to provide the exact words used, with Chinese in simplified characters."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 188,
+    "total_tokens": 237,
+    "completion_tokens": 49,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 116
+    },
+    "reasoning_tokens": 34
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 49
+      }
+    ]
+  }
+}

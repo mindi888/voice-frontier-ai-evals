@@ -1,0 +1,39 @@
+{
+  "id": "78e186c4e2e2479fae3e99b6de97f091",
+  "object": "chat.completion",
+  "created": 1796500894,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "你的訂單號是 K729B，請在 Friday 之前確認。",
+        "reasoning_content": "The user wants me to transcribe the audio. I will listen and write down the spoken content exactly, preserving the mix of Mandarin and English."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 203,
+    "total_tokens": 255,
+    "completion_tokens": 52,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 146
+    },
+    "reasoning_tokens": 32
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 52
+      }
+    ]
+  }
+}

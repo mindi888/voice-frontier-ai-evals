@@ -1,0 +1,39 @@
+{
+  "id": "35d3542ea86b487c891a09f0c0d378af",
+  "object": "chat.completion",
+  "created": 1796500846,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Can you send me the slides? 就是昨天老板改过的那个版本，不是 lunch？",
+        "reasoning_content": "The user is asking for a transcript, so I should provide the spoken text."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 190,
+    "total_tokens": 233,
+    "completion_tokens": 43,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 133
+    },
+    "reasoning_tokens": 19
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 43
+      }
+    ]
+  }
+}

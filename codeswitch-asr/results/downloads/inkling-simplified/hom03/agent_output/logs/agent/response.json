@@ -1,0 +1,39 @@
+{
+  "id": "1cd6d8fcb0a74a24b8f4689706a7f4a4",
+  "object": "chat.completion",
+  "created": 1796502294,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这个 case 我们明天再 follow up",
+        "reasoning_content": "The user wants me to transcribe the audio exactly. I hear a speaker saying in English and then Mandarin: \"这个 case 我们明天再 follow up\" I will provide the transcript using simplified Chinese characters."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 172,
+    "total_tokens": 231,
+    "completion_tokens": 59,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 100
+    },
+    "reasoning_tokens": 46
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 59
+      }
+    ]
+  }
+}

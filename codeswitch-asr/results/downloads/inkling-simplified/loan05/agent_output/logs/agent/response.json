@@ -1,0 +1,39 @@
+{
+  "id": "9f27f6f8431a4fd4a13086114336dd50",
+  "object": "chat.completion",
+  "created": 1796502341,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "We should try 海底捞 this weekend, the one near 法拉盛.",
+        "reasoning_content": "The user wants an exact transcription of the audio, including both English and Mandarin Chinese, with Chinese in simplified characters. The audio says: \"We should try 海底捞 this weekend, the one near 法拉盛.\" I will output this exactly."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 183,
+    "total_tokens": 258,
+    "completion_tokens": 75,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 111
+    },
+    "reasoning_tokens": 54
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 75
+      }
+    ]
+  }
+}

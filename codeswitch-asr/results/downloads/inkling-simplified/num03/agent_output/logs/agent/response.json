@@ -1,0 +1,39 @@
+{
+  "id": "0d2656630c2a4022b17a5a1aec4b2a3a",
+  "object": "chat.completion",
+  "created": 1796502373,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这个月的房租是 $1,400，比上个月多了 $150。",
+        "reasoning_content": "The user needs the audio transcribed exactly, including the code-switching between English and Mandarin Chinese. I will provide the text using simplified Chinese characters for the Mandarin parts."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 194,
+    "total_tokens": 253,
+    "completion_tokens": 59,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 122
+    },
+    "reasoning_tokens": 37
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 59
+      }
+    ]
+  }
+}

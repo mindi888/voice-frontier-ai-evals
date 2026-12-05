@@ -1,0 +1,39 @@
+{
+  "id": "95af597102fd4f4091f0edd49db6f645",
+  "object": "chat.completion",
+  "created": 1796502253,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "你的订单号是 K7Q29B，请在 Friday 之前确认。",
+        "reasoning_content": "I should listen to the audio and return the transcript."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 218,
+    "total_tokens": 252,
+    "completion_tokens": 34,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 146
+    },
+    "reasoning_tokens": 14
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 34
+      }
+    ]
+  }
+}

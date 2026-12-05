@@ -1,0 +1,39 @@
+{
+  "id": "466088e071fa4b2a8f8b8be0a418fb51",
+  "object": "chat.completion",
+  "created": 1796501048,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这首歌的 chorus 我都会唱，but the 乐队 is new to me.",
+        "reasoning_content": "The user needs the audio transcribed exactly, including the mix of English and Mandarin Chinese. I will provide the transcript without translation or additional text."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 174,
+    "total_tokens": 228,
+    "completion_tokens": 54,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 117
+    },
+    "reasoning_tokens": 32
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 54
+      }
+    ]
+  }
+}
