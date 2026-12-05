@@ -13,6 +13,13 @@ the language they were said in.
 
 Results page: [`docs/index.html`](docs/index.html)
 
+## Why we picked this
+
+As second-generation Chinese Americans, we (Mindi Hu, Cynthia Zheng and Summer Shen) realized that
+Chinglish, mixing Chinese and English, is very common in our lives. We speak it with our parents and watch
+social media content in it. Then Summer tried Spira's text-to-speech on a script written in both Chinese
+and English, and it said it wrong. So we built a benchmark to test it.
+
 ## Results
 
 ### Test 1: speech to text (30 recordings)
