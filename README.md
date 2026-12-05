@@ -1,6 +1,6 @@
 # CodeSwitch-Bench: Evaluating Bilingual ASR and TTS on English–Mandarin Code-Switched Speech
 
-**Team:** Mindi Hu, Cynthia Zheng, Summer Shen
+**Team:** Cynthia Zheng, Mindi Hu, Summer Shen
 
 **Can voice AI keep up when a sentence changes language?** Scribe v3 with a Chinese + English hint
 kept 94.4% of key phrases, ahead of Scribe v3 auto (93.3%) and Scribe v2 (90.6%). In the speaking
