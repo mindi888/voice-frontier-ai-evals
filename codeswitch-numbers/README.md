@@ -78,14 +78,44 @@ Chinese, and English-leaning listeners hear 七 (qī) as "C" and 二 (èr) as "R
 - **Possible same-company bias:** Scribe and the voices are both ElevenLabs.
 - One voice was used. Chinese-native voices may do better in the Chinese frames.
 
-## Human check (to do)
+## Human check
 
-`labels/sheet.csv` has 30 random clips (10 per model) with the model and the grader's verdict hidden.
-Listen to `labels/audio/clipNN.mp3` and write `y` (every number said correctly) or `n` in `human`. Note any
-issue, such as "7 read in Chinese" or "wrong tone". Then:
+A team member labeled 30 random clips (10 per model) from `labels/sheet.csv`, with the model and the
+grader's verdict hidden: `y` if every number was said correctly, `n` if not.
+
+**Agreement with the grader: 80% (24 of 30), Cohen's kappa 0.61.** That is lower than Test 2 (93%,
+kappa 0.86). The grader is the stricter of the two: it passed 47% of the clips and the human 60%.
+
+| Clip | Human | Grader | Why |
+|---|---|---|---|
+| v3 · 请搬3把椅子到会议室 | pass | fail | Muse said "no audio was provided", and Scribe heard 三 as 森 |
+| flash · 请搬3把椅子到 meeting room | pass | fail | Scribe and SenseVoice heard 三 as "Sam" |
+| flash · 你的预订号是K7Q29B | pass | fail | Scribe heard 二 as "R" (K7QR9B); Muse added 小黑板 |
+| flash · 你的 pickup number 是八三一五 | pass | fail | Muse said "no audio"; SenseVoice heard 八 as 把 |
+| flash · 我的 phone number 是幺三八… | pass | fail | Muse redacted the phone number; SenseVoice heard 6 as 留 |
+| multilingual_v2 · About 2,380 people came to the concert | fail | pass | Scribe and SenseVoice both wrote 2,380; no note on what the labeler heard |
+
+**What this means:**
+
+- **Muse refusals made the grader too strict.** In 3 of the 5 strict disagreements, Muse refused or said
+  no audio was attached, so one other listener hearing the number wasn't enough. If a refusal counts as an
+  abstention (1 of the remaining 2 listeners is enough), agreement rises to **90% (kappa 0.79)**. The
+  headline scores barely move: v3 81% → 81%, multilingual_v2 56% → 58%, flash 50% → 53%. We chose this
+  rule after seeing the labels, so it is a robustness check, not the official score.
+- **Listeners sometimes mishear a short Chinese number** (三 as "Sam" or 森) that a person hears fine.
+  The single short number in Chinese is the weakest spot of the automatic grader.
+- **The human sample has the same leader:** eleven_v3 passed 8 of 10 clips, flash 6 of 10, and
+  multilingual_v2 4 of 10. With 10 clips each, flash vs multilingual_v2 isn't settled.
+- **Labeler notes match the automatic findings:**
+  - Phone numbers in Chinese: "really bad, read the numbers super fast" (flash), "really bad" (v3).
+  - A code read in English: "missed some numbers" (flash, K7Q29B).
+  - A serial number: "seems like it was pronouncing the letters" (multilingual_v2).
+  - Spelled-out K七Q二九B: "it pronounces 七 wrong" (flash).
+
+  Speed came up twice. Our scores don't measure it, but it seems to be part of why long numbers fail.
 
 ```sh
-python3 analyze.py labels-score     # agreement with the grader and Cohen's kappa
+python3 analyze.py labels-score     # agreement, kappa, and the refusal-as-abstention check
 ```
 
 ## Rerun

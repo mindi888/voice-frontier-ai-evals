@@ -261,6 +261,19 @@ def cmd_labels_score(_args) -> None:
     kappa = (agree - chance) / (1 - chance) if chance < 1 else 1.0
     print(f"{n} clips labeled. Agreement {agree:.0%}, Cohen's kappa {kappa:.2f}. "
           f"Human passed {ph:.0%}, grader passed {pg:.0%}.")
+    # Sensitivity check: when Muse refused, let 1 of the other 2 listeners be enough.
+    runs = {label: json.loads((RESULTS / f"{label}.json").read_text()) for label in {key[r["clip"]]["label"] for r in rows}}
+
+    def lenient(info):
+        c = runs[info["label"]][info["sid"]]
+        refused = bool(REFUSAL.search(c["transcripts"].get("muse", "")))
+        return all(len(s["heard_by"]) >= 2 or (refused and s["heard_by"]) for s in c["spans"])
+    alt = [(h, lenient(key[r["clip"]])) for h, _, r in pairs]
+    agree2 = sum(h == g for h, g in alt) / n
+    pg2 = sum(g for _, g in alt) / n
+    chance2 = ph * pg2 + (1 - ph) * (1 - pg2)
+    print(f"If a Muse refusal counts as an abstention: agreement {agree2:.0%}, "
+          f"kappa {(agree2 - chance2) / (1 - chance2):.2f}.")
     for h, g, r in pairs:
         if h != g:
             info = key[r["clip"]]
