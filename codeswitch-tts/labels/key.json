@@ -1,0 +1,152 @@
+{
+  "clip01.mp3": {
+    "run": "v3",
+    "id": "alt02",
+    "auto": true
+  },
+  "clip02.mp3": {
+    "run": "v2",
+    "id": "hom02",
+    "auto": true
+  },
+  "clip03.mp3": {
+    "run": "v2",
+    "id": "hom05",
+    "auto": true
+  },
+  "clip04.mp3": {
+    "run": "v3",
+    "id": "alt01",
+    "auto": true
+  },
+  "clip05.mp3": {
+    "run": "v3",
+    "id": "poly02",
+    "auto": false
+  },
+  "clip06.mp3": {
+    "run": "v3",
+    "id": "poly05",
+    "auto": false
+  },
+  "clip07.mp3": {
+    "run": "v3",
+    "id": "loan03",
+    "auto": true
+  },
+  "clip08.mp3": {
+    "run": "v3",
+    "id": "hom05",
+    "auto": true
+  },
+  "clip09.mp3": {
+    "run": "v3",
+    "id": "ent04",
+    "auto": false
+  },
+  "clip10.mp3": {
+    "run": "v2",
+    "id": "alt05",
+    "auto": false
+  },
+  "clip11.mp3": {
+    "run": "v2",
+    "id": "poly02",
+    "auto": false
+  },
+  "clip12.mp3": {
+    "run": "v2",
+    "id": "poly05",
+    "auto": false
+  },
+  "clip13.mp3": {
+    "run": "v2",
+    "id": "poly04",
+    "auto": false
+  },
+  "clip14.mp3": {
+    "run": "v3",
+    "id": "ent01",
+    "auto": false
+  },
+  "clip15.mp3": {
+    "run": "v2",
+    "id": "num05",
+    "auto": true
+  },
+  "clip16.mp3": {
+    "run": "v3",
+    "id": "hom04",
+    "auto": true
+  },
+  "clip17.mp3": {
+    "run": "v3",
+    "id": "poly03",
+    "auto": false
+  },
+  "clip18.mp3": {
+    "run": "v2",
+    "id": "alt04",
+    "auto": true
+  },
+  "clip19.mp3": {
+    "run": "v3",
+    "id": "loan04",
+    "auto": true
+  },
+  "clip20.mp3": {
+    "run": "v3",
+    "id": "hom03",
+    "auto": true
+  },
+  "clip21.mp3": {
+    "run": "v2",
+    "id": "poly03",
+    "auto": false
+  },
+  "clip22.mp3": {
+    "run": "v3",
+    "id": "alt04",
+    "auto": true
+  },
+  "clip23.mp3": {
+    "run": "v3",
+    "id": "hom02",
+    "auto": true
+  },
+  "clip24.mp3": {
+    "run": "v3",
+    "id": "alt05",
+    "auto": true
+  },
+  "clip25.mp3": {
+    "run": "v2",
+    "id": "loan04",
+    "auto": true
+  },
+  "clip26.mp3": {
+    "run": "v2",
+    "id": "ent01",
+    "auto": false
+  },
+  "clip27.mp3": {
+    "run": "v2",
+    "id": "loan03",
+    "auto": true
+  },
+  "clip28.mp3": {
+    "run": "v3",
+    "id": "num03",
+    "auto": true
+  },
+  "clip29.mp3": {
+    "run": "v2",
+    "id": "hom04",
+    "auto": true
+  },
+  "clip30.mp3": {
+    "run": "v2",
+    "id": "num03",
+    "auto": true
+  }
+}

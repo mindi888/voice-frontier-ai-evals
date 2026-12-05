@@ -84,8 +84,29 @@ to 84.4%. Scores also vary by reader: with that prompt, Inkling kept 64% to 93% 
 | eleven_v3 | 24 | 88.9% | 93.1% | 78.5% | 68.8% |
 | eleven_multilingual_v2 | 24 | 77.8% | 87.5% | 71.5% | 64.6% |
 
-**Human check.** One person labeled [30] clips without seeing the voice model or the automatic
-score. Agreement with the automatic grader: [ ]%. Cohen's kappa: [ ].
+### Human check of the automatic grader
+
+Our team labeled 30 of the 48 clips, picked at random, from a sheet that hid the voice model and the
+automatic score. **Agreement with the automatic grader: 93% (28 of 30). Cohen's kappa: 0.86.**
+Human and grader each passed 63% of clips; by voice, the human passed 11 of 16 `eleven_v3` clips and
+8 of 14 `eleven_multilingual_v2` clips.
+
+The two disagreements, both `eleven_multilingual_v2`:
+
+| Sentence | Human | Grader | What happened |
+|---|---|---|---|
+| My mom keeps asking 你什么时候回家过年… | pass | fail | All three listeners missed the phrase starting with 你 |
+| 我们组一共 fifteen people… | fail | pass | At least 2 of 3 listeners caught each key phrase |
+
+What the labelers heard going wrong:
+
+| Sentence | Problem |
+|---|---|
+| 订单号是 K7Q29B | Letters and numbers read wrong; "7" read in Chinese and "Q" garbled |
+| the 乐队 is new to me | 乐 read with the wrong sound, not *yuè* |
+| 还你钱 | 还 read as *hái* instead of *huán* (wrong reading for the context) |
+| My 长辈 always say 重要的事说三遍 | Wrong intonation |
+| The 重庆 trip… 背包太重了 | Wrong intonation |
 
 ## Takeaways
 
@@ -95,6 +116,9 @@ score. Agreement with the automatic grader: [ ]%. Cohen's kappa: [ ].
    error rate does not explain.
 4. The newer voice model did better: with eleven_v3 the panel caught every key phrase in 18 of 24
    clips, against 14 of 24 for eleven_multilingual_v2.
+
+5. Voices stumbled on context-dependent readings (还, 乐) and on a mixed letter-number code. The
+   automatic grader agreed with human listeners on most clips (kappa 0.86).
 
 ## Limitations
 
@@ -107,6 +131,7 @@ score. Agreement with the automatic grader: [ ]%. Cohen's kappa: [ ].
   for Simplified characters gave 84.4%. That sentence was added after seeing results, and Muse's prompt lacks it.
 - The grader does not convert Traditional characters; this also slightly lowers eleven_multilingual_v2
   (77.8% -> 79.9% if converted).
+- The grader only sees transcripts, so it cannot judge tone or pronunciation directly.
 - Test 2 uses one voice, and one of its listeners (Scribe) comes from the same company as the
   voices. Failures can come from the listener as well as the voice.
 - Test 2 skips the sentences that were hardest for the listeners, so it is an easier set.

@@ -35,7 +35,29 @@ Per category and every missed phrase: [`codeswitch-asr/results/comparison.md`](c
 Per-clip transcripts and scores: `codeswitch-tts/results_eleven_v3.json` and
 `codeswitch-tts/results_eleven_multilingual_v2.json`.
 
-Human check of the automatic grader: **pending**.
+### Human check of the automatic grader
+
+Our team labeled 30 of the 48 clips, picked at random, from a sheet that hid the voice model and the
+automatic score. **Agreement with the automatic grader: 93% (28 of 30). Cohen's kappa: 0.86.**
+Human and grader each passed 63% of clips; by voice, the human passed 11 of 16 `eleven_v3` clips and
+8 of 14 `eleven_multilingual_v2` clips.
+
+The two disagreements, both `eleven_multilingual_v2`:
+
+| Sentence | Human | Grader | What happened |
+|---|---|---|---|
+| My mom keeps asking 你什么时候回家过年… | pass | fail | All three listeners missed the phrase starting with 你 |
+| 我们组一共 fifteen people… | fail | pass | At least 2 of 3 listeners caught each key phrase |
+
+What the labelers heard going wrong:
+
+| Sentence | Problem |
+|---|---|
+| 订单号是 K7Q29B | Letters and numbers read wrong; "7" read in Chinese and "Q" garbled |
+| the 乐队 is new to me | 乐 read with the wrong sound, not *yuè* |
+| 还你钱 | 还 read as *hái* instead of *huán* (wrong reading for the context) |
+| My 长辈 always say 重要的事说三遍 | Wrong intonation |
+| The 重庆 trip… 背包太重了 | Wrong intonation |
 
 ## What this adds
 
