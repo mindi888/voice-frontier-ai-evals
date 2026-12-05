@@ -1,0 +1,39 @@
+{
+  "id": "4fcdff3bab004d96bd8ccd0fce099642",
+  "object": "chat.completion",
+  "created": 1796502335,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我在 Spotify 上听到一首歌是 Taylor Swift 唱的。",
+        "reasoning_content": "The user is asking for an exact transcription of the audio. The audio features a speaker saying: \"我在 Spotify 上听到一首歌是 Taylor Swift 唱的\". I need to make sure I write \"Spotify\" in English and \"Taylor Swift\" in English, and the rest in simplified Chinese characters."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 183,
+    "total_tokens": 270,
+    "completion_tokens": 87,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 111
+    },
+    "reasoning_tokens": 67
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 87
+      }
+    ]
+  }
+}

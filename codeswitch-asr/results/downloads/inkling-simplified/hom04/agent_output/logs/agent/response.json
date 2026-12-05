@@ -1,0 +1,39 @@
+{
+  "id": "ef25ed10ded04e749e1f240d2ff2df5f",
+  "object": "chat.completion",
+  "created": 1796502290,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我们 share 一下屏幕吧",
+        "reasoning_content": "The user wants me to transcribe the audio exactly, including both English and Mandarin Chinese, using simplified characters for the Chinese parts. The spoken text is: \"我们 share 一下屏幕吧\". I will provide this as the transcript."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 157,
+    "total_tokens": 219,
+    "completion_tokens": 62,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 85
+    },
+    "reasoning_tokens": 51
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 62
+      }
+    ]
+  }
+}

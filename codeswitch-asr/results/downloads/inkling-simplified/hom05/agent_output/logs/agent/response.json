@@ -1,0 +1,39 @@
+{
+  "id": "b80f390be65e4a0784ced201a880b362",
+  "object": "chat.completion",
+  "created": 1796502296,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "老實說這個 deadline 不能再 push 了",
+        "reasoning_content": "The user is asking for a transcript, so I should return the spoken text."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 186,
+    "total_tokens": 221,
+    "completion_tokens": 35,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 114
+    },
+    "reasoning_tokens": 19
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 35
+      }
+    ]
+  }
+}

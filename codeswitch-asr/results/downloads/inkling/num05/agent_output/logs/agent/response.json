@@ -1,0 +1,39 @@
+{
+  "id": "6e6d3f974ad54d3699dc895094012b98",
+  "object": "chat.completion",
+  "created": 1796501016,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我们组一共 fifteen people，但是只来了九个。",
+        "reasoning_content": "The request is to transcribe, so I should return the spoken text."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 164,
+    "total_tokens": 198,
+    "completion_tokens": 34,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 107
+    },
+    "reasoning_tokens": 18
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 34
+      }
+    ]
+  }
+}

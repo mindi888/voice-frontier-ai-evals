@@ -1,0 +1,39 @@
+{
+  "id": "944c6f2e55bc481b8e0ed004c69e49f0",
+  "object": "chat.completion",
+  "created": 1796500967,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Order me a 珍珠奶茶 from 喜茶 plus ice.",
+        "reasoning_content": "The user is asking for an exact transcription of the audio, which contains a mix of English and Mandarin Chinese. I need to listen carefully and transcribe every word in its original language and script.\n\nThe audio features a single speaker saying, \"Order me a 珍珠奶茶 from 喜茶 plus ice.\" The speaker starts with \"Order me a\" in English, then uses the Mandarin terms \"珍珠奶茶\" (zhēnzhū nǎichá), \"from\" in English, \"喜茶\" (Xǐchá) in Mandarin, and ends with \"plus ice\" in English.\n\nI will provide the transcript exactly as spoken, preserving the mix of scripts."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 148,
+    "total_tokens": 309,
+    "completion_tokens": 161,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 91
+    },
+    "reasoning_tokens": 143
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 161
+      }
+    ]
+  }
+}

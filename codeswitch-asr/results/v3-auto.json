@@ -3,7 +3,7 @@
     "transcript": "I told her 我今天不过去了，but told the manager 明天早上9点见。",
     "ran": true,
     "reward": 1.0,
-    "mer": 0.0952,
+    "mer": 0.0476,
     "switch_point_acc": 1.0,
     "spans": [
       {
@@ -135,7 +135,7 @@
     "transcript": "Your flight is CA981，在23号登机口登机，boarding at 7:40。",
     "ran": true,
     "reward": 1.0,
-    "mer": 0.1667,
+    "mer": 0.0,
     "switch_point_acc": 1.0,
     "spans": [
       {
@@ -211,8 +211,8 @@
     "transcript": "我要3 phone，不是30。",
     "ran": true,
     "reward": 0.5,
-    "mer": 0.4286,
-    "switch_point_acc": 0.0,
+    "mer": 0.1429,
+    "switch_point_acc": 1.0,
     "spans": [
       {
         "span": "三份|3份",
@@ -223,9 +223,7 @@
         "found": true
       }
     ],
-    "missed_switches": [
-      "是|thirty"
-    ]
+    "missed_switches": []
   },
   "num02": {
     "transcript": "The meeting moved to 下午三点半, room 402.",
@@ -249,8 +247,8 @@
     "transcript": "这个月的房租是 1400 dollars，比上个月多了150。",
     "ran": true,
     "reward": 1.0,
-    "mer": 0.2632,
-    "switch_point_acc": 0.5,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
     "spans": [
       {
         "span": "fourteen hundred|1400|1.4k",
@@ -261,15 +259,13 @@
         "found": true
       }
     ],
-    "missed_switches": [
-      "是|fourteen"
-    ]
+    "missed_switches": []
   },
   "num04": {
     "transcript": "Take Nan Pian every 8 hours，饭后吃。",
     "ran": true,
     "reward": 0.6667,
-    "mer": 0.3333,
+    "mer": 0.2222,
     "switch_point_acc": 0.3333,
     "spans": [
       {
@@ -286,7 +282,7 @@
       }
     ],
     "missed_switches": [
-      "take|两",
+      "take|2",
       "片|every"
     ]
   },
@@ -294,8 +290,8 @@
     "transcript": "我们组一共 15 people，但是只来了 9个。",
     "ran": true,
     "reward": 1.0,
-    "mer": 0.1429,
-    "switch_point_acc": 0.5,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
     "spans": [
       {
         "span": "fifteen people|15 people",
@@ -306,9 +302,7 @@
         "found": true
       }
     ],
-    "missed_switches": [
-      "共|fifteen"
-    ]
+    "missed_switches": []
   },
   "hom01": {
     "transcript": "He said 他是对的。",
@@ -342,6 +336,10 @@
       {
         "span": "email",
         "found": true
+      },
+      {
+        "span": "再说",
+        "found": true
       }
     ],
     "missed_switches": []
@@ -359,6 +357,10 @@
       },
       {
         "span": "follow up|followup",
+        "found": true
+      },
+      {
+        "span": "我们明天",
         "found": true
       }
     ],
@@ -396,6 +398,10 @@
       {
         "span": "push",
         "found": true
+      },
+      {
+        "span": "不能再",
+        "found": true
       }
     ],
     "missed_switches": []
@@ -403,7 +409,7 @@
   "loan01": {
     "transcript": "帮我打开 Notion 里的 Springboard。",
     "ran": true,
-    "reward": 0.5,
+    "reward": 0.6667,
     "mer": 0.2222,
     "switch_point_acc": 0.6667,
     "spans": [
@@ -414,6 +420,10 @@
       {
         "span": "sprint board",
         "found": false
+      },
+      {
+        "span": "帮我打开",
+        "found": true
       }
     ],
     "missed_switches": [
@@ -489,13 +499,13 @@
   "loan05": {
     "transcript": "We should try Haidilao this weekend, the one near Falashan.",
     "ran": true,
-    "reward": 0.3333,
-    "mer": 0.4286,
-    "switch_point_acc": 0.0,
+    "reward": 0.6667,
+    "mer": 0.2143,
+    "switch_point_acc": 0.6667,
     "spans": [
       {
         "span": "海底捞",
-        "found": false
+        "found": true
       },
       {
         "span": "this weekend",
@@ -507,8 +517,6 @@
       }
     ],
     "missed_switches": [
-      "try|海",
-      "捞|this",
       "near|法"
     ]
   },
@@ -543,6 +551,10 @@
       },
       {
         "span": "重要的事说三遍|重要的事说3遍",
+        "found": true
+      },
+      {
+        "span": "always say",
         "found": true
       }
     ],
@@ -587,22 +599,23 @@
   "poly05": {
     "transcript": "The Chongqing trip was fun, but the背包太重了。",
     "ran": true,
-    "reward": 0.5,
-    "mer": 0.1538,
-    "switch_point_acc": 0.3333,
+    "reward": 1.0,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
     "spans": [
       {
         "span": "重庆",
-        "found": false
+        "found": true
       },
       {
         "span": "背包太重了",
         "found": true
+      },
+      {
+        "span": "trip was fun",
+        "found": true
       }
     ],
-    "missed_switches": [
-      "the|重",
-      "庆|trip"
-    ]
+    "missed_switches": []
   }
 }

@@ -3,7 +3,9 @@
   "text": "这个 case 我们明天再 follow up。",
   "critical_spans": [
     "case",
-    "follow up|followup"
+    "follow up|followup",
+    "我们明天"
   ],
-  "category": "near-homophone"
+  "category": "near-homophone",
+  "pinyin_nouns": {}
 }

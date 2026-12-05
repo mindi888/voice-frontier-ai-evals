@@ -1,0 +1,39 @@
+{
+  "id": "3d0644d2445d4a9387607f6fe5b411c0",
+  "object": "chat.completion",
+  "created": 1796502373,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Take nap hen every eight hours 饭后吃",
+        "reasoning_content": "The user asked to transcribe the audio. I need to listen carefully and write down the spoken words in their original language and script. The spoken text is: \"take nap hen every eight hours 放后吃\". This mixes English and Mandarin. I will write \"take\" in English, \"nap hen\" sounds like \"nap in\" or \"naptin\" but I will write \"nap hen\" based on phonetics, wait, actually \"take nap hen every eight hours\" -> likely \"take napin every eight hours\" but I will write exactly what is heard: \"take nap hen every eight hours 放后吃\". Wait, \"nap hen\" is likely \"naptin\" or \"napin\". But I should just transcribe as spoken: \"take nap hen every eight hours 放后吃\". The Chinese part is \"放后吃\" which means after meals. I will use simplified characters."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 180,
+    "total_tokens": 383,
+    "completion_tokens": 203,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 108
+    },
+    "reasoning_tokens": 189
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 203
+      }
+    ]
+  }
+}

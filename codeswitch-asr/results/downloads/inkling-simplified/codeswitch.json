@@ -1,0 +1,2018 @@
+{
+    "benchmark_id": "f4440c38-592a-44df-b7c9-7cef2f51aaac",
+    "benchmark_name": "codeswitch",
+    "started_at": "2026-12-05T20:22:36.544683",
+    "finished_at": "2026-12-05T20:27:14.054888Z",
+    "status": "FINISHED",
+    "benchmark_arguments": {
+        "contract": {
+            "name": "inkling-agent",
+            "install_cmd": "apt-get update && apt-get install -y --no-install-recommends ffmpeg",
+            "run_cmd": "python3 /bundle/inkling-agent/transcribe.py \"{problem_statement_path}\" --model \"{model}\" --base-url \"{base_url}\" --reasoning-effort \"{reasoning_effort}\"",
+            "final_output": "/logs/agent",
+            "output_artifacts": [],
+            "egress_allowlist": [],
+            "allow_provider_tools": false,
+            "isolate_agent_uid": false,
+            "secrets": {
+                "OPENAI_API_KEY": "valkyrie/tenants/7d27af71-5ad1-4905-a315-27f8498910fd/modal-model-key"
+            },
+            "kwargs": {
+                "model": "thinkingmachines/Inkling-NVFP4",
+                "base_url": "https://mindi888--ep-inkling-server.us-west.modal.direct/v1",
+                "reasoning_effort": "low"
+            },
+            "inference_settings_attested": true
+        },
+        "concurrency": 5,
+        "slice_str": "0:30",
+        "dataset": "asr",
+        "dataset_version": {
+            "id": "codeswitch/asr@2"
+        },
+        "sandbox_provider": "modal",
+        "sandbox_provider_secret_name": "valkyrie/tenants/7d27af71-5ad1-4905-a315-27f8498910fd/modal-credentials",
+        "environment": "aws",
+        "properties": {
+            "region": "us-east-1",
+            "s3_bucket": "valkyrie-629807611108-prod-e2b28eb4a77d30bd",
+            "log_group": "/valkyrie/benchmarks-prod/tenants/7d27af71-5ad1-4905-a315-27f8498910fd",
+            "log_retention_days": 365
+        }
+    },
+    "final_evaluation": {
+        "id": "e4ee2116-cc8a-4471-9a15-e3f32c589783",
+        "org_id": "7d27af71-5ad1-4905-a315-27f8498910fd",
+        "benchmark": "f4440c38-592a-44df-b7c9-7cef2f51aaac",
+        "final_score": 84.44500000000001,
+        "properties": {
+            "total": 30,
+            "n_trials": 30,
+            "n_errors": 0,
+            "reward_stats": {
+                "reward": {
+                    "0.6667": [
+                        "alt01",
+                        "alt03",
+                        "ent02",
+                        "loan02",
+                        "num04"
+                    ],
+                    "1.0": [
+                        "alt02",
+                        "alt04",
+                        "alt05",
+                        "ent01",
+                        "hom01",
+                        "hom02",
+                        "hom03",
+                        "hom04",
+                        "hom05",
+                        "loan01",
+                        "loan03",
+                        "loan04",
+                        "loan05",
+                        "num02",
+                        "num03",
+                        "num05",
+                        "poly01",
+                        "poly02",
+                        "poly03",
+                        "poly04"
+                    ],
+                    "0.5": [
+                        "ent03",
+                        "ent05",
+                        "num01",
+                        "poly05"
+                    ],
+                    "0.0": [
+                        "ent04"
+                    ]
+                }
+            },
+            "metrics": [
+                {
+                    "reward": 0.84445
+                }
+            ],
+            "score_key": "reward",
+            "mean_reward": 0.84445,
+            "scorer": {
+                "digest": "sha256:6f324f67f8e974190189e420778e1c5882009ed9cf5257f1176655296dbbb153",
+                "duration": 0.21524050900001157
+            }
+        }
+    },
+    "average_task_breakdown": {
+        "sandbox_build_duration": 0.5044685927666668,
+        "agent_run_duration": 1.3705226809,
+        "evaluation_run_duration": 10.643621445466664,
+        "sandbox_run_duration": 36.66525245246666
+    },
+    "evaluation_results": {
+        "poly05": {
+            "task_id": "poly05",
+            "rewards": {
+                "reward": 0.5
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.5
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 0.5
+                        },
+                        "mer": {
+                            "value": 0.5385
+                        },
+                        "switch_point_acc": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "The 重庆 trip was fun, but the 背包太重了。",
+                        "transcript": "的重庆却不算，但他背包太重\n",
+                        "spans": [
+                            {
+                                "span": "重庆",
+                                "found": true
+                            },
+                            {
+                                "span": "背包太重了",
+                                "found": false
+                            }
+                        ],
+                        "missed_switches": [
+                            "the|重",
+                            "庆|trip",
+                            "the|背"
+                        ]
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 12.257162783000012,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.1316216309999731,
+                "agent_run_duration": 1.1316186279999556,
+                "sandbox_build_duration": 0.2751341300000263,
+                "sandbox_run_duration": 37.225073458,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "poly04": {
+            "task_id": "poly04",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.1176
+                        },
+                        "switch_point_acc": {
+                            "value": 0.6
+                        }
+                    },
+                    "metadata": {
+                        "gold": "这首歌的 chorus 我都会唱， but the 乐队 is new to me.",
+                        "transcript": "这首歌的 chorus 我都会唱，但乐队 is new to me.\n",
+                        "spans": [
+                            {
+                                "span": "chorus",
+                                "found": true
+                            },
+                            {
+                                "span": "乐队",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": [
+                            "唱|but",
+                            "the|乐"
+                        ]
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 12.132349809999994,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.5516140889999974,
+                "agent_run_duration": 1.5516115450000143,
+                "sandbox_build_duration": 0.2915538699999729,
+                "sandbox_run_duration": 37.21988705199999,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "poly03": {
+            "task_id": "poly03",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "I haven’t 还你钱， 真的很sorry.",
+                        "transcript": "I haven't 还你钱, 真的很 sorry。\n",
+                        "spans": [
+                            {
+                                "span": "还你钱",
+                                "found": true
+                            },
+                            {
+                                "span": "sorry",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 9.704822434999983,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.7417978920000223,
+                "agent_run_duration": 0.7417949390000445,
+                "sandbox_build_duration": 0.38174695300000394,
+                "sandbox_run_duration": 31.929231187000028,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "poly02": {
+            "task_id": "poly02",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "My 长辈 always say 重要的事说三遍。",
+                        "transcript": "My 长辈 always say 重要的事说三遍\n",
+                        "spans": [
+                            {
+                                "span": "长辈",
+                                "found": true
+                            },
+                            {
+                                "span": "重要的事说三遍|重要的事说3遍",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 14.110308485000019,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.8753646299999787,
+                "agent_run_duration": 0.875361512999973,
+                "sandbox_build_duration": 0.3086505560000319,
+                "sandbox_run_duration": 35.99680167500003,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "poly01": {
+            "task_id": "poly01",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "这家 bank 的行长很年轻。",
+                        "transcript": "这家 bank 的行长很年轻\n",
+                        "spans": [
+                            {
+                                "span": "bank",
+                                "found": true
+                            },
+                            {
+                                "span": "行长",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 8.787168339000004,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.036396888000013,
+                "agent_run_duration": 1.036394410000014,
+                "sandbox_build_duration": 0.2766804830000069,
+                "sandbox_run_duration": 32.29604974,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "num05": {
+            "task_id": "num05",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "我们组一共 fifteen people, 但是只来了九个。",
+                        "transcript": "我们组一共 fifteen people，但是只来了九个。\n",
+                        "spans": [
+                            {
+                                "span": "fifteen people|15 people",
+                                "found": true
+                            },
+                            {
+                                "span": "九个|9个",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 12.312095492999958,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.227760623999984,
+                "agent_run_duration": 1.2277572930000247,
+                "sandbox_build_duration": 0.31550079699999856,
+                "sandbox_run_duration": 33.31549401800001,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "num04": {
+            "task_id": "num04",
+            "rewards": {
+                "reward": 0.6667
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.6667
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 0.6667
+                        },
+                        "mer": {
+                            "value": 0.2222
+                        },
+                        "switch_point_acc": {
+                            "value": 0.3333
+                        }
+                    },
+                    "metadata": {
+                        "gold": "Take 两片， every eight hours, 饭后吃。",
+                        "transcript": "Take nap hen every eight hours 饭后吃\n",
+                        "spans": [
+                            {
+                                "span": "两片|2片",
+                                "found": false
+                            },
+                            {
+                                "span": "every eight hours|every 8 hours",
+                                "found": true
+                            },
+                            {
+                                "span": "饭后",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": [
+                            "take|两",
+                            "片|every"
+                        ]
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 11.962664168000003,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 2.2908737839999844,
+                "agent_run_duration": 2.290871592999963,
+                "sandbox_build_duration": 0.27377155499999617,
+                "sandbox_run_duration": 37.229380131,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "num03": {
+            "task_id": "num03",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.3158
+                        },
+                        "switch_point_acc": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "这个月的房租是 fourteen hundred dollars, 比上个月多了一百五。",
+                        "transcript": "这个月的房租是 $1,400，比上个月多了 $150。\n",
+                        "spans": [
+                            {
+                                "span": "fourteen hundred|1400|1.4k",
+                                "found": true
+                            },
+                            {
+                                "span": "一百五|150",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": [
+                            "是|fourteen",
+                            "dollars|比"
+                        ]
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 9.985652612000024,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.017978998999979,
+                "agent_run_duration": 1.0179762669999946,
+                "sandbox_build_duration": 0.35571787300000324,
+                "sandbox_run_duration": 41.22875085099997,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "num02": {
+            "task_id": "num02",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "The meeting moved to 下午三点半， room 402.",
+                        "transcript": "The meeting moved to 下午三点半, room 402.\n",
+                        "spans": [
+                            {
+                                "span": "下午三点半|下午3点半|下午3:30",
+                                "found": true
+                            },
+                            {
+                                "span": "room 402|room four oh two|room four zero two",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 10.176345549000018,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.2833309600000007,
+                "agent_run_duration": 1.283328317999974,
+                "sandbox_build_duration": 0.32397876999999653,
+                "sandbox_run_duration": 46.878957842000034,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "num01": {
+            "task_id": "num01",
+            "rewards": {
+                "reward": 0.5
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.5
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 0.5
+                        },
+                        "mer": {
+                            "value": 0.1429
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "我要三份，不是thirty。",
+                        "transcript": "我要 three 份，不是 thirty.\n",
+                        "spans": [
+                            {
+                                "span": "三份|3份",
+                                "found": false
+                            },
+                            {
+                                "span": "不是thirty|不是30",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 12.317755984000001,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.7174168139999892,
+                "agent_run_duration": 1.7174141069999962,
+                "sandbox_build_duration": 0.3143821580000008,
+                "sandbox_run_duration": 37.37168397299999,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "loan05": {
+            "task_id": "loan05",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "We should try 海底捞 this weekend, the one near 法拉盛。",
+                        "transcript": "We should try 海底捞 this weekend, the one near 法拉盛.\n",
+                        "spans": [
+                            {
+                                "span": "海底捞",
+                                "found": true
+                            },
+                            {
+                                "span": "this weekend",
+                                "found": true
+                            },
+                            {
+                                "span": "法拉盛",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 13.848064300000004,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.797290524999994,
+                "agent_run_duration": 0.7972873900000081,
+                "sandbox_build_duration": 0.34563145900000336,
+                "sandbox_run_duration": 42.54821904099998,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "loan03": {
+            "task_id": "loan03",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "我在 Spotify 上听到一首歌，是 Taylor Swift 唱的。",
+                        "transcript": "我在 Spotify 上听到一首歌是 Taylor Swift 唱的。\n",
+                        "spans": [
+                            {
+                                "span": "Spotify",
+                                "found": true
+                            },
+                            {
+                                "span": "Taylor Swift",
+                                "found": true
+                            },
+                            {
+                                "span": "一首歌",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 9.885461700999997,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.0667646380000235,
+                "agent_run_duration": 1.0667619390000027,
+                "sandbox_build_duration": 0.43548949399999515,
+                "sandbox_run_duration": 39.69249166899999,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "loan04": {
+            "task_id": "loan04",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "把这个 PDF 发到 Slack 群里。",
+                        "transcript": "把这个 PDF 发到 Slack 群里\n",
+                        "spans": [
+                            {
+                                "span": "PDF",
+                                "found": true
+                            },
+                            {
+                                "span": "Slack",
+                                "found": true
+                            },
+                            {
+                                "span": "群里",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 7.467408902000017,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.0358069010000008,
+                "agent_run_duration": 1.0358044150000012,
+                "sandbox_build_duration": 0.2555440810000107,
+                "sandbox_run_duration": 32.94952207899999,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "loan02": {
+            "task_id": "loan02",
+            "rewards": {
+                "reward": 0.6667
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.6667
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 0.6667
+                        },
+                        "mer": {
+                            "value": 0.0833
+                        },
+                        "switch_point_acc": {
+                            "value": 0.75
+                        }
+                    },
+                    "metadata": {
+                        "gold": "Order me a 珍珠奶茶 from 喜茶， less ice.",
+                        "transcript": "Order me a 珍珠奶茶 from 喜茶 plus ice.\n",
+                        "spans": [
+                            {
+                                "span": "珍珠奶茶",
+                                "found": true
+                            },
+                            {
+                                "span": "喜茶",
+                                "found": true
+                            },
+                            {
+                                "span": "less ice",
+                                "found": false
+                            }
+                        ],
+                        "missed_switches": [
+                            "茶|less"
+                        ]
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 7.34704147399998,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.0514206869999896,
+                "agent_run_duration": 1.0514186279999933,
+                "sandbox_build_duration": 0.5442778899999894,
+                "sandbox_run_duration": 32.143083889999986,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "loan01": {
+            "task_id": "loan01",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "帮我打开 Notion 里的 sprint board。",
+                        "transcript": "帮我打开 Notion 里的 sprint board\n",
+                        "spans": [
+                            {
+                                "span": "Notion",
+                                "found": true
+                            },
+                            {
+                                "span": "sprint board",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 14.027917823999985,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.6906867490000081,
+                "agent_run_duration": 0.690684172999994,
+                "sandbox_build_duration": 0.32931241500000397,
+                "sandbox_run_duration": 38.04299252999999,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "hom02": {
+            "task_id": "hom02",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.125
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "你先 check 一下 email 再说。",
+                        "transcript": "你先check一下email再說\n",
+                        "spans": [
+                            {
+                                "span": "check",
+                                "found": true
+                            },
+                            {
+                                "span": "email",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 10.647720200999998,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.9410462859999882,
+                "agent_run_duration": 1.9410440129999813,
+                "sandbox_build_duration": 0.37991100499999675,
+                "sandbox_run_duration": 41.97731672399999,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "hom05": {
+            "task_id": "hom05",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.3636
+                        },
+                        "switch_point_acc": {
+                            "value": 0.75
+                        }
+                    },
+                    "metadata": {
+                        "gold": "老师说这个 deadline 不能再 push 了。",
+                        "transcript": "老實說這個 deadline 不能再 push 了\n",
+                        "spans": [
+                            {
+                                "span": "deadline",
+                                "found": true
+                            },
+                            {
+                                "span": "push",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": [
+                            "个|deadline"
+                        ]
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 9.700359820000017,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.6874697520000268,
+                "agent_run_duration": 0.6874674140000252,
+                "sandbox_build_duration": 0.4012252079999996,
+                "sandbox_run_duration": 31.006537306000013,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "hom03": {
+            "task_id": "hom03",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "这个 case 我们明天再 follow up。",
+                        "transcript": "这个 case 我们明天再 follow up\n",
+                        "spans": [
+                            {
+                                "span": "case",
+                                "found": true
+                            },
+                            {
+                                "span": "follow up|followup",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 9.453957910000014,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.7736149700000112,
+                "agent_run_duration": 0.7736122869999917,
+                "sandbox_build_duration": 0.3785011599999848,
+                "sandbox_run_duration": 35.464663486999996,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "hom04": {
+            "task_id": "hom04",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "我们 share 一下屏幕吧。",
+                        "transcript": "我们 share 一下屏幕吧\n",
+                        "spans": [
+                            {
+                                "span": "share",
+                                "found": true
+                            },
+                            {
+                                "span": "屏幕",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 7.443194649999981,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.1224279369999977,
+                "agent_run_duration": 1.1224248599999953,
+                "sandbox_build_duration": 0.31081512800000155,
+                "sandbox_run_duration": 27.330409689999982,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "hom01": {
+            "task_id": "hom01",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "he said他是对的。",
+                        "transcript": "He said他是对的。\n",
+                        "spans": [
+                            {
+                                "span": "he said",
+                                "found": true
+                            },
+                            {
+                                "span": "他是对的",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 7.203868540000002,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.0476950039999906,
+                "agent_run_duration": 1.0476928129999976,
+                "sandbox_build_duration": 0.28133007200000293,
+                "sandbox_run_duration": 27.439312849999993,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "ent02": {
+            "task_id": "ent02",
+            "rewards": {
+                "reward": 0.6667
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.6667
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 0.6667
+                        },
+                        "mer": {
+                            "value": 0.1667
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "Your flight is CA981, 在二十三号登机口登机， boarding at 7:40.",
+                        "transcript": "Your flight is CA981 在20号登机口登机，boarding at 7:40.\n",
+                        "spans": [
+                            {
+                                "span": "CA981|C A nine eight one",
+                                "found": true
+                            },
+                            {
+                                "span": "二十三号|23号",
+                                "found": false
+                            },
+                            {
+                                "span": "7:40|seven forty",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 9.643927442999995,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.0149544960000014,
+                "agent_run_duration": 1.0149520260000031,
+                "sandbox_build_duration": 0.35832835999998736,
+                "sandbox_run_duration": 46.16591436200001,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "ent05": {
+            "task_id": "ent05",
+            "rewards": {
+                "reward": 0.5
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.5
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 0.5
+                        },
+                        "mer": {
+                            "value": 0.0769
+                        },
+                        "switch_point_acc": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "我的验证码是 8315, 你帮我输一下。",
+                        "transcript": "我的验证码是 AC315，你帮我输一下。\n",
+                        "spans": [
+                            {
+                                "span": "8315|eight three one five",
+                                "found": false
+                            },
+                            {
+                                "span": "帮我输一下",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": [
+                            "是|8315",
+                            "8315|你"
+                        ]
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 11.405481543999997,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.321436379000005,
+                "agent_run_duration": 1.3214338760000146,
+                "sandbox_build_duration": 0.3322578089999979,
+                "sandbox_run_duration": 36.18273927999999,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "ent03": {
+            "task_id": "ent03",
+            "rewards": {
+                "reward": 0.5
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.5
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 0.5
+                        },
+                        "mer": {
+                            "value": 0.0588
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "请把钱转到 the account ending in 4417, 收款人是王丽华。",
+                        "transcript": "请把钱转到 The account ending in 4417 收款人是王亦华\n",
+                        "spans": [
+                            {
+                                "span": "ending in 4417|ending in four four one seven",
+                                "found": true
+                            },
+                            {
+                                "span": "王丽华",
+                                "found": false
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 9.156148100999985,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 0.915343154999988,
+                "agent_run_duration": 0.915340791999995,
+                "sandbox_build_duration": 0.3513212390000007,
+                "sandbox_run_duration": 39.03211521499999,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "ent01": {
+            "task_id": "ent01",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "你的订单号是 K7Q29B, 请在 Friday 之前确认。",
+                        "transcript": "你的订单号是 K7Q29B，请在 Friday 之前确认。\n",
+                        "spans": [
+                            {
+                                "span": "K7Q29B",
+                                "found": true
+                            },
+                            {
+                                "span": "Friday",
+                                "found": true
+                            },
+                            {
+                                "span": "确认",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 13.416794748000001,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.1402916480000158,
+                "agent_run_duration": 1.1402886280000075,
+                "sandbox_build_duration": 4.377921606000001,
+                "sandbox_run_duration": 43.811036389999984,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "ent04": {
+            "task_id": "ent04",
+            "rewards": {
+                "reward": 0.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 0.0
+                        },
+                        "mer": {
+                            "value": 0.3846
+                        },
+                        "switch_point_acc": {
+                            "value": 0.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "Please email 张伟老师， his address is zhang.wei@cornell.edu.",
+                        "transcript": "Please email Zhang Wei laoshi, his address is zhang.wei at cornell.edu.\n",
+                        "spans": [
+                            {
+                                "span": "张伟",
+                                "found": false
+                            },
+                            {
+                                "span": "zhang.wei@cornell.edu|zhang dot wei at cornell dot edu",
+                                "found": false
+                            }
+                        ],
+                        "missed_switches": [
+                            "email|张",
+                            "师|his"
+                        ]
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 11.770449307999996,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.0769274120000034,
+                "agent_run_duration": 1.0769246880000196,
+                "sandbox_build_duration": 0.2568594340000061,
+                "sandbox_run_duration": 31.18813094500001,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "alt03": {
+            "task_id": "alt03",
+            "rewards": {
+                "reward": 0.6667
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.6667
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 0.6667
+                        },
+                        "mer": {
+                            "value": 0.0952
+                        },
+                        "switch_point_acc": {
+                            "value": 0.5
+                        }
+                    },
+                    "metadata": {
+                        "gold": "Can you send me the slides, 就是昨天老板改过的那个版本， before lunch?",
+                        "transcript": "Can you send me the slides? 就是昨天老板改过的那个版本，不是 lunch?\n",
+                        "spans": [
+                            {
+                                "span": "slides",
+                                "found": true
+                            },
+                            {
+                                "span": "昨天老板改过的",
+                                "found": true
+                            },
+                            {
+                                "span": "before lunch",
+                                "found": false
+                            }
+                        ],
+                        "missed_switches": [
+                            "本|before"
+                        ]
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 13.465843726000003,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 2.2479014070000005,
+                "agent_run_duration": 2.2478991509999986,
+                "sandbox_build_duration": 0.5071539529999995,
+                "sandbox_run_duration": 41.48237319399999,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "alt01": {
+            "task_id": "alt01",
+            "rewards": {
+                "reward": 0.6667
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.6667
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 0.6667
+                        },
+                        "mer": {
+                            "value": 0.0476
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "I told her 我今天不过去了， but tell the manager 明天早上九点见。",
+                        "transcript": "I told her 我今天不过去了，but tell the manager 明天早晨九点见。\n",
+                        "spans": [
+                            {
+                                "span": "不过去了",
+                                "found": true
+                            },
+                            {
+                                "span": "manager",
+                                "found": true
+                            },
+                            {
+                                "span": "明天早上九点|明天早上9点",
+                                "found": false
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 9.665814287000003,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 2.7198632920000136,
+                "agent_run_duration": 2.719860347000008,
+                "sandbox_build_duration": 0.5234057309999969,
+                "sandbox_run_duration": 38.416286705000005,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "alt05": {
+            "task_id": "alt05",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.1364
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "My mom keeps asking 你什么时候回家过年， and I honestly don't know what to tell her.",
+                        "transcript": "My mom keeps asking me 你什么时候回家过年？ And honestly, I don't know what to tell her.\n",
+                        "spans": [
+                            {
+                                "span": "my mom",
+                                "found": true
+                            },
+                            {
+                                "span": "你什么时候回家过年",
+                                "found": true
+                            },
+                            {
+                                "span": "don't know",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 11.415103537999997,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 3.328117727999995,
+                "agent_run_duration": 3.328115136000008,
+                "sandbox_build_duration": 0.5957164050000046,
+                "sandbox_run_duration": 37.813182585999996,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "alt02": {
+            "task_id": "alt02",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0476
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "我们先开个会， and then we can split the work 按照上次的分工来。",
+                        "transcript": "我们先开个会，and then we could split the work，按照上次的分工来。\n",
+                        "spans": [
+                            {
+                                "span": "先开个会",
+                                "found": true
+                            },
+                            {
+                                "span": "split the work",
+                                "found": true
+                            },
+                            {
+                                "span": "按照上次的分工",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 9.694841580000002,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 2.818033674000006,
+                "agent_run_duration": 2.8180315080000042,
+                "sandbox_build_duration": 0.5354013659999879,
+                "sandbox_run_duration": 37.472230745999994,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        },
+        "alt04": {
+            "task_id": "alt04",
+            "rewards": {
+                "reward": 1.0
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 1.0
+                },
+                "details": {
+                    "status": "success",
+                    "scores": {
+                        "reward": {
+                            "value": 1.0
+                        },
+                        "mer": {
+                            "value": 0.0455
+                        },
+                        "switch_point_acc": {
+                            "value": 1.0
+                        }
+                    },
+                    "metadata": {
+                        "gold": "我修了一个晚上， and it turns out the config file was wrong, 真的气死我了。",
+                        "transcript": "我修了一个晚上 and turns out the config file was wrong. 真的气死我了\n",
+                        "spans": [
+                            {
+                                "span": "修了一个晚上",
+                                "found": true
+                            },
+                            {
+                                "span": "config file",
+                                "found": true
+                            },
+                            {
+                                "span": "气死我了",
+                                "found": true
+                            }
+                        ],
+                        "missed_switches": []
+                    }
+                }
+            },
+            "metadata": {
+                "reward_source": "/logs/verifier/reward.json",
+                "verifier_exit_code": 0,
+                "verifier_output": "",
+                "verifier_environment_mode": "separate"
+            },
+            "agent_caused_exit_reason": null,
+            "task_breakdown": {
+                "evaluation_run_duration": 8.902918108999998,
+                "accounting_id": null,
+                "cumulative_time_credit_cap_seconds": null,
+                "external_service_credit_applied_seconds": null,
+                "generation_elapsed_seconds": 1.444510042999994,
+                "agent_run_duration": 1.444507729999998,
+                "sandbox_build_duration": 0.5165368229999956,
+                "sandbox_run_duration": 29.107704958,
+                "base_generation_allowance_seconds": 600.0,
+                "external_service_overhead_seconds": null,
+                "external_service_credit_revision": null
+            },
+            "attempts": 1
+        }
+    }
+}

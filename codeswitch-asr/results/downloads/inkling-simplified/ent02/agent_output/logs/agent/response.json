@@ -1,0 +1,39 @@
+{
+  "id": "2266680402fa4b68b38943676e6b5fb8",
+  "object": "chat.completion",
+  "created": 1796502264,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Your flight is CA981 在20号登机口登机，boarding at 7:40.",
+        "reasoning_content": "The user wants me to transcribe the audio exactly as spoken, using the correct script for each language (English and Mandarin Chinese in simplified characters). I will listen to the audio and provide the transcript."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 265,
+    "total_tokens": 333,
+    "completion_tokens": 68,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 193
+    },
+    "reasoning_tokens": 43
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 68
+      }
+    ]
+  }
+}

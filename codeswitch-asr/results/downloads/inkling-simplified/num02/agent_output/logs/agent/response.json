@@ -1,0 +1,39 @@
+{
+  "id": "e6372eadb9ff4bb2b364a56741dc2af3",
+  "object": "chat.completion",
+  "created": 1796502368,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The meeting moved to 下午三点半, room 402.",
+        "reasoning_content": "The user wants me to transcribe the audio exactly as spoken, mixing English and Mandarin Chinese. I need to use simplified characters for the Chinese parts. The spoken text is: \"The meeting moved to 下午三点半, room 402.\""
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 184,
+    "total_tokens": 253,
+    "completion_tokens": 69,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 112
+    },
+    "reasoning_tokens": 52
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 69
+      }
+    ]
+  }
+}

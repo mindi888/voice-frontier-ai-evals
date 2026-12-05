@@ -1,0 +1,39 @@
+{
+  "id": "b48524ca7f2249e18f94533e85302b9c",
+  "object": "chat.completion",
+  "created": 1796501056,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "的重慶卻不算 but the backpack 太重了",
+        "reasoning_content": "The user wants an exact transcription of the audio, preserving the mix of English and Mandarin Chinese. I need to listen carefully and write out the words exactly as spoken.\n\nListening to the audio, I hear a single speaker saying: \"的重慶卻不算，但背包太重了\" (The Chongqing part is not included, but the backpack is too heavy). Then there is an English phrase inserted: \"but the backpack\" followed by more Chinese \"太重了\" (too heavy).\n\nSo the full sentence is: \"的重慶卻不算 but the backpack 太重\" followed by \"了\".\n\nLet's write it exactly:\n的重慶卻不算 but the backpack 太重了"
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 148,
+    "total_tokens": 317,
+    "completion_tokens": 169,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 91
+    },
+    "reasoning_tokens": 151
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 169
+      }
+    ]
+  }
+}

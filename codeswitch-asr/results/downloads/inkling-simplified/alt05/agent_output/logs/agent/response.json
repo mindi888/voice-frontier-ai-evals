@@ -1,0 +1,39 @@
+{
+  "id": "8ef2fb6352374301833f61a0b049dae4",
+  "object": "chat.completion",
+  "created": 1796502216,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "My mom keeps asking me 你什么时候回家过年？ And honestly, I don't know what to tell her.",
+        "reasoning_content": "The user wants me to transcribe the audio exactly as spoken, including the mix of English and Mandarin Chinese. I need to use simplified Chinese characters for the Mandarin parts."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 241,
+    "total_tokens": 306,
+    "completion_tokens": 65,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 169
+    },
+    "reasoning_tokens": 37
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 65
+      }
+    ]
+  }
+}

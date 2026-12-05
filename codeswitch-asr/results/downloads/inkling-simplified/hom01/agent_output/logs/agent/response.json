@@ -1,0 +1,39 @@
+{
+  "id": "5ddbf29b238241ef8cbc6bb3832d455e",
+  "object": "chat.completion",
+  "created": 1796502282,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "He said他是对的。",
+        "reasoning_content": "The request is to provide an exact transcription of the audio. I need to listen carefully and transcribe the spoken words, including both English and Mandarin, using simplified Chinese characters where appropriate."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 152,
+    "total_tokens": 203,
+    "completion_tokens": 51,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 80
+    },
+    "reasoning_tokens": 40
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 51
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ed701782fff9400ab99ae5b0922244ae",
+  "object": "chat.completion",
+  "created": 1796502407,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I haven't 还你钱, 真的很 sorry。",
+        "reasoning_content": "The user is asking for a transcript, so I should provide the spoken text."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 167,
+    "total_tokens": 202,
+    "completion_tokens": 35,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 95
+    },
+    "reasoning_tokens": 19
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 35
+      }
+    ]
+  }
+}

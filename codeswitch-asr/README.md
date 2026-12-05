@@ -12,8 +12,10 @@ a code grader checks the words that matter.
 | `mer` | Mixed error rate: errors ÷ reference tokens, one token per Chinese character and per English word. Lower is better |
 | `switch_point_acc` | Share of language switches where the tokens on both sides were transcribed exactly |
 
+Digits match number words (`fifteen` = `15`), but not a translation (`thirty` ≠ `三十`).
+Exact pinyin is accepted only for the nouns in `pinyin_nouns.json`.
+
 A critical span can list accepted forms with `|` (e.g. `three份|3份`). Spans are separated by `;`.
-MER and switch-point scores count `3` vs `three` as an error; only the critical spans accept both.
 
 ## Folders
 

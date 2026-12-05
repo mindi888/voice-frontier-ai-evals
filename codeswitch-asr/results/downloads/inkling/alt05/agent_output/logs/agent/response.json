@@ -1,0 +1,39 @@
+{
+  "id": "b3c6025c343041e982fa9e7324708418",
+  "object": "chat.completion",
+  "created": 1796500852,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我妈一直在问我，你什么时候回家过年？And honestly, I don't know what to tell her.",
+        "reasoning_content": "The user is asking for an exact transcription of the audio, which includes a mix of English and Mandarin Chinese. I need to listen carefully and transcribe exactly what is said, maintaining the original language and script for each part.\n\nThe audio begins with the speaker saying in Mandarin: \"My mom keeps asking me\" (我妈一直在问我), then continues \"你什么时候回家过年\" (when are you coming home for Chinese New Year). After that, she switches back to English: \"and honestly, I don't know what to tell her.\" The tone is conversational and slightly exasperated.\n\nI will provide the transcript in the requested format, preserving both languages as spoken."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 226,
+    "total_tokens": 395,
+    "completion_tokens": 169,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 169
+    },
+    "reasoning_tokens": 141
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 169
+      }
+    ]
+  }
+}

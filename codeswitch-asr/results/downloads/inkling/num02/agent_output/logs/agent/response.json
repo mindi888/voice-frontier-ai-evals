@@ -1,0 +1,39 @@
+{
+  "id": "b5e0a399f8454d38926d24cbb1ebd8b7",
+  "object": "chat.completion",
+  "created": 1796501000,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The meeting moved to 下午三點半, Room 402.",
+        "reasoning_content": "The user wants me to transcribe the audio exactly as spoken, including both English and Mandarin Chinese, using the correct script for each language."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 169,
+    "total_tokens": 217,
+    "completion_tokens": 48,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 112
+    },
+    "reasoning_tokens": 31
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 48
+      }
+    ]
+  }
+}

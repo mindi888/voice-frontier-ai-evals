@@ -1,0 +1,31 @@
+clip,sentence,key_words,human
+clip01.mp3,我们先开个会， and then we can split the work 按照上次的分工来。,先开个会; split the work; 按照上次的分工,Y
+clip02.mp3,你先 check 一下 email 再说。,check; email; 再说,Y
+clip03.mp3,老师说这个 deadline 不能再 push 了。,deadline; push; 不能再,Y
+clip04.mp3,I told her 我今天不过去了， but tell the manager 明天早上九点见。,不过去了; manager; 明天早上九点|明天早上9点,Y
+clip05.mp3,My 长辈 always say 重要的事说三遍。,长辈; 重要的事说三遍|重要的事说3遍; always say,N
+clip06.mp3,"The 重庆 trip was fun, but the 背包太重了。",重庆; 背包太重了; trip was fun,N
+clip07.mp3,我在 Spotify 上听到一首歌，是 Taylor Swift 唱的。,Spotify; Taylor Swift; 一首歌,Y
+clip08.mp3,老师说这个 deadline 不能再 push 了。,deadline; push; 不能再,Y
+clip09.mp3,Please email 张伟老师， his address is zhang.wei@cornell.edu.,张伟; zhang.wei@cornell.edu|zhang dot wei at cornell dot edu,N
+clip10.mp3,My mom keeps asking 你什么时候回家过年， and I honestly don't know what to tell her.,my mom; 你什么时候回家过年; don't know,Y
+clip11.mp3,My 长辈 always say 重要的事说三遍。,长辈; 重要的事说三遍|重要的事说3遍; always say,N
+clip12.mp3,"The 重庆 trip was fun, but the 背包太重了。",重庆; 背包太重了; trip was fun,N
+clip13.mp3,这首歌的 chorus 我都会唱， but the 乐队 is new to me.,chorus; 乐队,N
+clip14.mp3,"你的订单号是 K7Q29B, 请在 Friday 之前确认。",K7Q29B; Friday; 确认,N
+clip15.mp3,"我们组一共 fifteen people, 但是只来了九个。",fifteen people|15 people; 九个|9个,N
+clip16.mp3,我们 share 一下屏幕吧。,share; 屏幕,Y
+clip17.mp3,I haven’t 还你钱， 真的很sorry.,还你钱; sorry,N
+clip18.mp3,"我修了一个晚上， and it turns out the config file was wrong, 真的气死我了。",修了一个晚上; config file; 气死我了,Y
+clip19.mp3,把这个 PDF 发到 Slack 群里。,PDF; Slack; 群里,Y
+clip20.mp3,这个 case 我们明天再 follow up。,case; follow up|followup; 我们明天,Y
+clip21.mp3,I haven’t 还你钱， 真的很sorry.,还你钱; sorry,N
+clip22.mp3,"我修了一个晚上， and it turns out the config file was wrong, 真的气死我了。",修了一个晚上; config file; 气死我了,Y
+clip23.mp3,你先 check 一下 email 再说。,check; email; 再说,Y
+clip24.mp3,My mom keeps asking 你什么时候回家过年， and I honestly don't know what to tell her.,my mom; 你什么时候回家过年; don't know,Y
+clip25.mp3,把这个 PDF 发到 Slack 群里。,PDF; Slack; 群里,Y
+clip26.mp3,"你的订单号是 K7Q29B, 请在 Friday 之前确认。",K7Q29B; Friday; 确认,N
+clip27.mp3,我在 Spotify 上听到一首歌，是 Taylor Swift 唱的。,Spotify; Taylor Swift; 一首歌,Y
+clip28.mp3,"这个月的房租是 fourteen hundred dollars, 比上个月多了一百五。",fourteen hundred|1400|1.4k; 一百五|150,Y
+clip29.mp3,我们 share 一下屏幕吧。,share; 屏幕,Y
+clip30.mp3,"这个月的房租是 fourteen hundred dollars, 比上个月多了一百五。",fourteen hundred|1400|1.4k; 一百五|150,Y

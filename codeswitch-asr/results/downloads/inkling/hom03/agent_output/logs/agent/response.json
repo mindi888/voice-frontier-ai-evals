@@ -1,0 +1,39 @@
+{
+  "id": "96e2776e5d0e4d14bda19685d936dcae",
+  "object": "chat.completion",
+  "created": 1796500925,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "這個case我們明天再follow up",
+        "reasoning_content": "The user asked for an exact transcription of the audio, which contains both English and Mandarin Chinese. I need to provide the transcript without translating, using the correct script for each language."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 157,
+    "total_tokens": 209,
+    "completion_tokens": 52,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 100
+    },
+    "reasoning_tokens": 39
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 52
+      }
+    ]
+  }
+}

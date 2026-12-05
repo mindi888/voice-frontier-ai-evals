@@ -3,7 +3,11 @@
   "text": "老师说这个 deadline 不能再 push 了。",
   "critical_spans": [
     "deadline",
-    "push"
+    "push",
+    "不能再"
   ],
-  "category": "near-homophone"
+  "category": "near-homophone",
+  "pinyin_nouns": {
+    "老师": "lao shi"
+  }
 }

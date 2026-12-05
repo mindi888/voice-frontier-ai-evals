@@ -1,0 +1,39 @@
+{
+  "id": "aa7e4ea220b64492af98189e19c7cd45",
+  "object": "chat.completion",
+  "created": 1796502402,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "My 长辈 always say 重要的事说三遍",
+        "reasoning_content": "The user wants me to transcribe the audio exactly as spoken, with English in Latin script and Mandarin in simplified Chinese characters. The speaker says: \"My 长辈 always say 重要的事说三遍\". I need to write this out exactly, mixing the scripts as requested."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 182,
+    "total_tokens": 260,
+    "completion_tokens": 78,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 110
+    },
+    "reasoning_tokens": 61
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 78
+      }
+    ]
+  }
+}

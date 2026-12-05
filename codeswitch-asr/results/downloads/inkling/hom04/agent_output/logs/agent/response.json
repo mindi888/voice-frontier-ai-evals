@@ -1,0 +1,39 @@
+{
+  "id": "0bfb2934dc19445a9c02ae44a4f81622",
+  "object": "chat.completion",
+  "created": 1796500930,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我們share一下屏幕吧",
+        "reasoning_content": "The request is to transcribe, so I should return the spoken text."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 142,
+    "total_tokens": 170,
+    "completion_tokens": 28,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 85
+    },
+    "reasoning_tokens": 18
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 28
+      }
+    ]
+  }
+}

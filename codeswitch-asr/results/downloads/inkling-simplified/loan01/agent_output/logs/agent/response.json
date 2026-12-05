@@ -1,0 +1,39 @@
+{
+  "id": "5cb25464a8234a20b292d63a25f2f759",
+  "object": "chat.completion",
+  "created": 1796502313,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "帮我打开 Notion 里的 sprint board",
+        "reasoning_content": "The user wants me to transcribe the audio exactly as spoken, recognizing both English and Mandarin Chinese, using simplified characters for Chinese."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 157,
+    "total_tokens": 199,
+    "completion_tokens": 42,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 85
+    },
+    "reasoning_tokens": 29
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 42
+      }
+    ]
+  }
+}

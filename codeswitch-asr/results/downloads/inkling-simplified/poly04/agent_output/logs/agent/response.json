@@ -1,0 +1,39 @@
+{
+  "id": "e78c7419b460451db1c7b9d607b3b93a",
+  "object": "chat.completion",
+  "created": 1796502411,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这首歌的 chorus 我都会唱，但乐队 is new to me.",
+        "reasoning_content": "The user is asking for an exact transcription of the audio, including both English and Mandarin Chinese, using simplified Chinese characters. I will listen to the audio and write down what is said. The speaker says: \"这首歌的chorus我都会唱，但乐队is new to me。\" I need to make sure to use \"乐队\" in simplified characters."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 189,
+    "total_tokens": 286,
+    "completion_tokens": 97,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 117
+    },
+    "reasoning_tokens": 77
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 97
+      }
+    ]
+  }
+}

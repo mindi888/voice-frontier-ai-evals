@@ -1,0 +1,39 @@
+{
+  "id": "570d22effebe4995a138d48ca8fcb1ea",
+  "object": "chat.completion",
+  "created": 1796500852,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I told her 我今天不过去了。But tell the manager 明天早上九点见。",
+        "reasoning_content": "The user wants an exact transcription of the audio, including both English and Mandarin Chinese parts, preserving the original language and script."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 205,
+    "total_tokens": 257,
+    "completion_tokens": 52,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 148
+    },
+    "reasoning_tokens": 28
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 52
+      }
+    ]
+  }
+}

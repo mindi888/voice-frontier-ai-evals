@@ -1,0 +1,39 @@
+{
+  "id": "d02feeb047794b0ea55ad671387bae8d",
+  "object": "chat.completion",
+  "created": 1796502249,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Please email Zhang Wei laoshi, his address is zhang.wei at cornell.edu.",
+        "reasoning_content": "The user is asking for a transcript, so I should provide the spoken text."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 215,
+    "total_tokens": 257,
+    "completion_tokens": 42,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 143
+    },
+    "reasoning_tokens": 19
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 42
+      }
+    ]
+  }
+}

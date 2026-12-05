@@ -3,7 +3,7 @@
     "transcript": "I told her我今天不过去了， but tell the manager明天早上9点见。",
     "ran": true,
     "reward": 1.0,
-    "mer": 0.0476,
+    "mer": 0.0,
     "switch_point_acc": 1.0,
     "spans": [
       {
@@ -118,8 +118,8 @@
     "transcript": "你的订单号是 K7q29 B请在 fri之前确认。",
     "ran": true,
     "reward": 0.6667,
-    "mer": 0.2143,
-    "switch_point_acc": 0.0,
+    "mer": 0.0556,
+    "switch_point_acc": 0.5,
     "spans": [
       {
         "span": "K7Q29B",
@@ -135,8 +135,6 @@
       }
     ],
     "missed_switches": [
-      "是|k7q29b",
-      "k7q29b|请",
       "在|friday",
       "friday|之"
     ]
@@ -145,7 +143,7 @@
     "transcript": "Your flight is C, A 9,8,1. Zi A Shi Shangha Denkiko Denki boarding at 7,40.",
     "ran": true,
     "reward": 0.6667,
-    "mer": 0.6111,
+    "mer": 0.6471,
     "switch_point_acc": 0.0,
     "spans": [
       {
@@ -162,7 +160,7 @@
       }
     ],
     "missed_switches": [
-      "ca981|在",
+      "981|在",
       "机|boarding"
     ]
   },
@@ -189,13 +187,13 @@
   "ent04": {
     "transcript": "Please email Zhang Wei La. His address is Zhang Dawei at Cor dot E, D U.",
     "ran": true,
-    "reward": 0.0,
-    "mer": 0.8462,
-    "switch_point_acc": 0.0,
+    "reward": 0.5,
+    "mer": 0.6923,
+    "switch_point_acc": 0.5,
     "spans": [
       {
         "span": "张伟",
-        "found": false
+        "found": true
       },
       {
         "span": "zhang.wei@cornell.edu|zhang dot wei at cornell dot edu",
@@ -203,7 +201,6 @@
       }
     ],
     "missed_switches": [
-      "email|张",
       "师|his"
     ]
   },
@@ -232,7 +229,7 @@
     "transcript": "我要 sun phone不是3hirty。",
     "ran": true,
     "reward": 0.0,
-    "mer": 0.4286,
+    "mer": 0.5714,
     "switch_point_acc": 0.0,
     "spans": [
       {
@@ -245,7 +242,7 @@
       }
     ],
     "missed_switches": [
-      "是|thirty"
+      "是|30"
     ]
   },
   "num02": {
@@ -273,8 +270,8 @@
     "transcript": "这个月的房租是 $1400，比上个月多了150。",
     "ran": true,
     "reward": 1.0,
-    "mer": 0.3158,
-    "switch_point_acc": 0.0,
+    "mer": 0.0625,
+    "switch_point_acc": 0.5,
     "spans": [
       {
         "span": "fourteen hundred|1400|1.4k",
@@ -286,7 +283,6 @@
       }
     ],
     "missed_switches": [
-      "是|fourteen",
       "dollars|比"
     ]
   },
@@ -294,7 +290,7 @@
     "transcript": "Take Nampian every8 hours. for Ho2.",
     "ran": true,
     "reward": 0.3333,
-    "mer": 0.7778,
+    "mer": 0.5556,
     "switch_point_acc": 0.0,
     "spans": [
       {
@@ -311,7 +307,7 @@
       }
     ],
     "missed_switches": [
-      "take|两",
+      "take|2",
       "片|every",
       "hours|饭"
     ]
@@ -320,7 +316,7 @@
     "transcript": "我们组一共5 people，但是只来了9个。",
     "ran": true,
     "reward": 0.5,
-    "mer": 0.1429,
+    "mer": 0.0714,
     "switch_point_acc": 0.5,
     "spans": [
       {
@@ -333,7 +329,7 @@
       }
     ],
     "missed_switches": [
-      "共|fifteen"
+      "共|15"
     ]
   },
   "hom01": {
@@ -368,6 +364,10 @@
       {
         "span": "email",
         "found": true
+      },
+      {
+        "span": "再说",
+        "found": true
       }
     ],
     "missed_switches": []
@@ -385,6 +385,10 @@
       },
       {
         "span": "follow up|followup",
+        "found": true
+      },
+      {
+        "span": "我们明天",
         "found": true
       }
     ],
@@ -411,7 +415,7 @@
   "hom05": {
     "transcript": "老师说这个单栏不能再破损。",
     "ran": true,
-    "reward": 0.0,
+    "reward": 0.3333,
     "mer": 0.3636,
     "switch_point_acc": 0.0,
     "spans": [
@@ -422,6 +426,10 @@
       {
         "span": "push",
         "found": false
+      },
+      {
+        "span": "不能再",
+        "found": true
       }
     ],
     "missed_switches": [
@@ -434,7 +442,7 @@
   "loan01": {
     "transcript": "帮我打开no里的 springboard。",
     "ran": true,
-    "reward": 0.0,
+    "reward": 0.3333,
     "mer": 0.3333,
     "switch_point_acc": 0.0,
     "spans": [
@@ -445,6 +453,10 @@
       {
         "span": "sprint board",
         "found": false
+      },
+      {
+        "span": "帮我打开",
+        "found": true
       }
     ],
     "missed_switches": [
@@ -583,6 +595,10 @@
       {
         "span": "重要的事说三遍|重要的事说3遍",
         "found": true
+      },
+      {
+        "span": "always say",
+        "found": true
       }
     ],
     "missed_switches": []
@@ -626,22 +642,23 @@
   "poly05": {
     "transcript": "The Chongqing trip was fun, but the背包太重.",
     "ran": true,
-    "reward": 0.0,
-    "mer": 0.2308,
-    "switch_point_acc": 0.3333,
+    "reward": 0.6667,
+    "mer": 0.0769,
+    "switch_point_acc": 1.0,
     "spans": [
       {
         "span": "重庆",
-        "found": false
+        "found": true
       },
       {
         "span": "背包太重了",
         "found": false
+      },
+      {
+        "span": "trip was fun",
+        "found": true
       }
     ],
-    "missed_switches": [
-      "the|重",
-      "庆|trip"
-    ]
+    "missed_switches": []
   }
 }

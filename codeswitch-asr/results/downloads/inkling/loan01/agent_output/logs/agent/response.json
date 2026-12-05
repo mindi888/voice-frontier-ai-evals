@@ -1,0 +1,39 @@
+{
+  "id": "986dceb3828a4039aadbe9f0df2eb5b8",
+  "object": "chat.completion",
+  "created": 1796500954,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "帮我打开 Notion 里的 Sprint Board",
+        "reasoning_content": "The user is asking for a transcript, so I should provide the spoken text."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 142,
+    "total_tokens": 174,
+    "completion_tokens": 32,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 85
+    },
+    "reasoning_tokens": 19
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 32
+      }
+    ]
+  }
+}

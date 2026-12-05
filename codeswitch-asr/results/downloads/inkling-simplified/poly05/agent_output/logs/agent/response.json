@@ -1,0 +1,39 @@
+{
+  "id": "540bd6eb6e2c4544a8678c823fa09308",
+  "object": "chat.completion",
+  "created": 1796502417,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "的重庆却不算，但他背包太重",
+        "reasoning_content": "The request is to transcribe, so I should return the spoken text."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 163,
+    "total_tokens": 196,
+    "completion_tokens": 33,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 91
+    },
+    "reasoning_tokens": 18
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 33
+      }
+    ]
+  }
+}

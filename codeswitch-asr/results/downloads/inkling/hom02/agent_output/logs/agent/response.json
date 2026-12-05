@@ -1,0 +1,39 @@
+{
+  "id": "9f8897a0b0fc4879a4f66e89a86cf41b",
+  "object": "chat.completion",
+  "created": 1796500921,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "你先 check 一下 email 再說",
+        "reasoning_content": "The user is asking for an exact transcription of the audio, which includes a mix of English and Mandarin Chinese. I need to listen to the audio and write down exactly what is said, preserving the language and script.\n\nThe audio features a single speaker saying, \"你先 check 一下 email 再說\". The phrase mixes Mandarin Chinese (\"你先\", \"一下\", \"再說\") with the English word \"email\" and the English verb \"check\" (often used in Mandarin as \"check 一下\").\n\nI will provide the transcript exactly as spoken."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 147,
+    "total_tokens": 275,
+    "completion_tokens": 128,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 90
+    },
+    "reasoning_tokens": 115
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 128
+      }
+    ]
+  }
+}

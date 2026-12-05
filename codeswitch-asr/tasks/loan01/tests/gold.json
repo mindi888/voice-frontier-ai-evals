@@ -3,7 +3,9 @@
   "text": "帮我打开 Notion 里的 sprint board。",
   "critical_spans": [
     "Notion",
-    "sprint board"
+    "sprint board",
+    "帮我打开"
   ],
-  "category": "loanword-brand"
+  "category": "loanword-brand",
+  "pinyin_nouns": {}
 }

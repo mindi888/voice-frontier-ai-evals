@@ -1,0 +1,10 @@
+{
+  "id": "hom01",
+  "text": "he said他是对的。",
+  "critical_spans": [
+    "he said",
+    "他是对的"
+  ],
+  "category": "near-homophone",
+  "pinyin_nouns": {}
+}

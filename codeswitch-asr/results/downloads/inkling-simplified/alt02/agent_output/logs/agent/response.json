@@ -1,0 +1,39 @@
+{
+  "id": "006e1f767628449ea8ab148ddbff6011",
+  "object": "chat.completion",
+  "created": 1796502217,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我们先开个会，and then we could split the work，按照上次的分工来。",
+        "reasoning_content": "The user needs the audio transcribed exactly as spoken, mixing English and Mandarin Chinese, with Chinese in simplified characters."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 195,
+    "total_tokens": 247,
+    "completion_tokens": 52,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 123
+    },
+    "reasoning_tokens": 26
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 52
+      }
+    ]
+  }
+}

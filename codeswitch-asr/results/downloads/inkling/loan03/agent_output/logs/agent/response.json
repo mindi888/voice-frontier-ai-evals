@@ -1,0 +1,39 @@
+{
+  "id": "f8524638242c4ba88db77a8b068189b3",
+  "object": "chat.completion",
+  "created": 1796500963,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我在Spotify上聽到一首歌是Taylor Swift唱的",
+        "reasoning_content": "The user is asking for a transcription of the audio. I need to listen to the clip and write out the words exactly as spoken, including both English and Mandarin."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 168,
+    "total_tokens": 223,
+    "completion_tokens": 55,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 111
+    },
+    "reasoning_tokens": 36
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 55
+      }
+    ]
+  }
+}

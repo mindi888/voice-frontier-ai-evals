@@ -1,0 +1,39 @@
+{
+  "id": "f30413dd6c0947c2a11e0c153b3c1212",
+  "object": "chat.completion",
+  "created": 1796501022,
+  "model": "thinkingmachines/Inkling-NVFP4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这家bank的行长很年轻",
+        "reasoning_content": "The user wants me to transcribe the audio. The spoken text is in Mandarin Chinese. I need to write it exactly as spoken in the correct script."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200006
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 135,
+    "total_tokens": 181,
+    "completion_tokens": 46,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 78
+    },
+    "reasoning_tokens": 34
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 46
+      }
+    ]
+  }
+}

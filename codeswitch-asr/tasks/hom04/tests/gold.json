@@ -5,5 +5,8 @@
     "share",
     "屏幕"
   ],
-  "category": "near-homophone"
+  "category": "near-homophone",
+  "pinyin_nouns": {
+    "屏幕": "ping mu"
+  }
 }

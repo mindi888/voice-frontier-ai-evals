@@ -1,0 +1,652 @@
+{
+  "alt01": {
+    "transcript": "I told her 我今天不过去了。But tell the manager 明天早上九点见。",
+    "ran": true,
+    "reward": 1.0,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
+    "spans": [
+      {
+        "span": "不过去了",
+        "found": true
+      },
+      {
+        "span": "manager",
+        "found": true
+      },
+      {
+        "span": "明天早上九点|明天早上9点",
+        "found": true
+      }
+    ],
+    "missed_switches": []
+  },
+  "alt02": {
+    "transcript": "我们先开个会 and then we can split the work，按照上次的分工来。",
+    "ran": true,
+    "reward": 1.0,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
+    "spans": [
+      {
+        "span": "先开个会",
+        "found": true
+      },
+      {
+        "span": "split the work",
+        "found": true
+      },
+      {
+        "span": "按照上次的分工",
+        "found": true
+      }
+    ],
+    "missed_switches": []
+  },
+  "alt03": {
+    "transcript": "Can you send me the slides? 就是昨天老板改过的那个版本，不是 lunch？",
+    "ran": true,
+    "reward": 0.6667,
+    "mer": 0.0952,
+    "switch_point_acc": 0.5,
+    "spans": [
+      {
+        "span": "slides",
+        "found": true
+      },
+      {
+        "span": "昨天老板改过的",
+        "found": true
+      },
+      {
+        "span": "before lunch",
+        "found": false
+      }
+    ],
+    "missed_switches": [
+      "本|before"
+    ]
+  },
+  "alt04": {
+    "transcript": "我修了一個晚上 and turns out the config file was wrong 真的氣死我了",
+    "ran": true,
+    "reward": 0.3333,
+    "mer": 0.1364,
+    "switch_point_acc": 1.0,
+    "spans": [
+      {
+        "span": "修了一个晚上",
+        "found": false
+      },
+      {
+        "span": "config file",
+        "found": true
+      },
+      {
+        "span": "气死我了",
+        "found": false
+      }
+    ],
+    "missed_switches": []
+  },
+  "alt05": {
+    "transcript": "我妈一直在问我，你什么时候回家过年？And honestly, I don't know what to tell her.",
+    "ran": true,
+    "reward": 0.6667,
+    "mer": 0.4091,
+    "switch_point_acc": 0.5,
+    "spans": [
+      {
+        "span": "my mom",
+        "found": false
+      },
+      {
+        "span": "你什么时候回家过年",
+        "found": true
+      },
+      {
+        "span": "don't know",
+        "found": true
+      }
+    ],
+    "missed_switches": [
+      "asking|你"
+    ]
+  },
+  "ent01": {
+    "transcript": "你的訂單號是 K729B，請在 Friday 之前確認。",
+    "ran": true,
+    "reward": 0.3333,
+    "mer": 0.5,
+    "switch_point_acc": 0.75,
+    "spans": [
+      {
+        "span": "K7Q29B",
+        "found": false
+      },
+      {
+        "span": "Friday",
+        "found": true
+      },
+      {
+        "span": "确认",
+        "found": false
+      }
+    ],
+    "missed_switches": [
+      "b|请"
+    ]
+  },
+  "ent02": {
+    "transcript": "Your flight is CA981, 在 20 號登機口登機 Boarding at 7:40.",
+    "ran": true,
+    "reward": 0.6667,
+    "mer": 0.2353,
+    "switch_point_acc": 0.5,
+    "spans": [
+      {
+        "span": "CA981|C A nine eight one",
+        "found": true
+      },
+      {
+        "span": "二十三号|23号",
+        "found": false
+      },
+      {
+        "span": "7:40|seven forty",
+        "found": true
+      }
+    ],
+    "missed_switches": [
+      "机|boarding"
+    ]
+  },
+  "ent03": {
+    "transcript": "请把钱转到 The Town Ending in 4417。收款人是王一华。",
+    "ran": true,
+    "reward": 0.5,
+    "mer": 0.1176,
+    "switch_point_acc": 1.0,
+    "spans": [
+      {
+        "span": "ending in 4417|ending in four four one seven",
+        "found": true
+      },
+      {
+        "span": "王丽华",
+        "found": false
+      }
+    ],
+    "missed_switches": []
+  },
+  "ent04": {
+    "transcript": "Please email Zhang Wei; 老师 his address is zhang dot wei at cornell dot edu",
+    "ran": true,
+    "reward": 1.0,
+    "mer": 0.2308,
+    "switch_point_acc": 1.0,
+    "spans": [
+      {
+        "span": "张伟",
+        "found": true
+      },
+      {
+        "span": "zhang.wei@cornell.edu|zhang dot wei at cornell dot edu",
+        "found": true
+      }
+    ],
+    "missed_switches": []
+  },
+  "ent05": {
+    "transcript": "我的驗證碼是 A315，你幫我輸入一下",
+    "ran": true,
+    "reward": 0.0,
+    "mer": 0.6154,
+    "switch_point_acc": 0.0,
+    "spans": [
+      {
+        "span": "8315|eight three one five",
+        "found": false
+      },
+      {
+        "span": "帮我输一下",
+        "found": false
+      }
+    ],
+    "missed_switches": [
+      "是|8315",
+      "8315|你"
+    ]
+  },
+  "num01": {
+    "transcript": "我要fun fun不是dirty",
+    "ran": true,
+    "reward": 0.0,
+    "mer": 0.4286,
+    "switch_point_acc": 0.0,
+    "spans": [
+      {
+        "span": "三份|3份",
+        "found": false
+      },
+      {
+        "span": "不是thirty|不是30",
+        "found": false
+      }
+    ],
+    "missed_switches": [
+      "是|30"
+    ]
+  },
+  "num02": {
+    "transcript": "The meeting moved to 下午三點半, Room 402.",
+    "ran": true,
+    "reward": 0.5,
+    "mer": 0.0909,
+    "switch_point_acc": 1.0,
+    "spans": [
+      {
+        "span": "下午三点半|下午3点半|下午3:30",
+        "found": false
+      },
+      {
+        "span": "room 402|room four oh two|room four zero two",
+        "found": true
+      }
+    ],
+    "missed_switches": []
+  },
+  "num03": {
+    "transcript": "這個月的房租是 $1,400，比上個月多了 $150。",
+    "ran": true,
+    "reward": 1.0,
+    "mer": 0.25,
+    "switch_point_acc": 0.5,
+    "spans": [
+      {
+        "span": "fourteen hundred|1400|1.4k",
+        "found": true
+      },
+      {
+        "span": "一百五|150",
+        "found": true
+      }
+    ],
+    "missed_switches": [
+      "dollars|比"
+    ]
+  },
+  "num04": {
+    "transcript": "Take 南片, every eight hours. 飯後吃.",
+    "ran": true,
+    "reward": 0.3333,
+    "mer": 0.3333,
+    "switch_point_acc": 0.3333,
+    "spans": [
+      {
+        "span": "两片|2片",
+        "found": false
+      },
+      {
+        "span": "every eight hours|every 8 hours",
+        "found": true
+      },
+      {
+        "span": "饭后",
+        "found": false
+      }
+    ],
+    "missed_switches": [
+      "take|2",
+      "hours|饭"
+    ]
+  },
+  "num05": {
+    "transcript": "我们组一共 fifteen people，但是只来了九个。",
+    "ran": true,
+    "reward": 1.0,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
+    "spans": [
+      {
+        "span": "fifteen people|15 people",
+        "found": true
+      },
+      {
+        "span": "九个|9个",
+        "found": true
+      }
+    ],
+    "missed_switches": []
+  },
+  "hom01": {
+    "transcript": "He said 他是對的。",
+    "ran": true,
+    "reward": 0.5,
+    "mer": 0.1667,
+    "switch_point_acc": 1.0,
+    "spans": [
+      {
+        "span": "he said",
+        "found": true
+      },
+      {
+        "span": "他是对的",
+        "found": false
+      }
+    ],
+    "missed_switches": []
+  },
+  "hom02": {
+    "transcript": "你先 check 一下 email 再說",
+    "ran": true,
+    "reward": 0.6667,
+    "mer": 0.125,
+    "switch_point_acc": 1.0,
+    "spans": [
+      {
+        "span": "check",
+        "found": true
+      },
+      {
+        "span": "email",
+        "found": true
+      },
+      {
+        "span": "再说",
+        "found": false
+      }
+    ],
+    "missed_switches": []
+  },
+  "hom03": {
+    "transcript": "這個case我們明天再follow up",
+    "ran": true,
+    "reward": 0.6667,
+    "mer": 0.3,
+    "switch_point_acc": 0.6667,
+    "spans": [
+      {
+        "span": "case",
+        "found": true
+      },
+      {
+        "span": "follow up|followup",
+        "found": true
+      },
+      {
+        "span": "我们明天",
+        "found": false
+      }
+    ],
+    "missed_switches": [
+      "个|case"
+    ]
+  },
+  "hom04": {
+    "transcript": "我們share一下屏幕吧",
+    "ran": true,
+    "reward": 1.0,
+    "mer": 0.125,
+    "switch_point_acc": 0.5,
+    "spans": [
+      {
+        "span": "share",
+        "found": true
+      },
+      {
+        "span": "屏幕",
+        "found": true
+      }
+    ],
+    "missed_switches": [
+      "们|share"
+    ]
+  },
+  "hom05": {
+    "transcript": "老實說這個deadline不能再push了",
+    "ran": true,
+    "reward": 1.0,
+    "mer": 0.3636,
+    "switch_point_acc": 0.75,
+    "spans": [
+      {
+        "span": "deadline",
+        "found": true
+      },
+      {
+        "span": "push",
+        "found": true
+      },
+      {
+        "span": "不能再",
+        "found": true
+      }
+    ],
+    "missed_switches": [
+      "个|deadline"
+    ]
+  },
+  "loan01": {
+    "transcript": "帮我打开 Notion 里的 Sprint Board",
+    "ran": true,
+    "reward": 1.0,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
+    "spans": [
+      {
+        "span": "Notion",
+        "found": true
+      },
+      {
+        "span": "sprint board",
+        "found": true
+      },
+      {
+        "span": "帮我打开",
+        "found": true
+      }
+    ],
+    "missed_switches": []
+  },
+  "loan02": {
+    "transcript": "Order me a 珍珠奶茶 from 喜茶 plus ice.",
+    "ran": true,
+    "reward": 0.6667,
+    "mer": 0.0833,
+    "switch_point_acc": 0.75,
+    "spans": [
+      {
+        "span": "珍珠奶茶",
+        "found": true
+      },
+      {
+        "span": "喜茶",
+        "found": true
+      },
+      {
+        "span": "less ice",
+        "found": false
+      }
+    ],
+    "missed_switches": [
+      "茶|less"
+    ]
+  },
+  "loan03": {
+    "transcript": "我在Spotify上聽到一首歌是Taylor Swift唱的",
+    "ran": true,
+    "reward": 1.0,
+    "mer": 0.0714,
+    "switch_point_acc": 1.0,
+    "spans": [
+      {
+        "span": "Spotify",
+        "found": true
+      },
+      {
+        "span": "Taylor Swift",
+        "found": true
+      },
+      {
+        "span": "一首歌",
+        "found": true
+      }
+    ],
+    "missed_switches": []
+  },
+  "loan04": {
+    "transcript": "把這個 PDF 發到 Slack 群裡",
+    "ran": true,
+    "reward": 0.6667,
+    "mer": 0.4444,
+    "switch_point_acc": 0.5,
+    "spans": [
+      {
+        "span": "PDF",
+        "found": true
+      },
+      {
+        "span": "Slack",
+        "found": true
+      },
+      {
+        "span": "群里",
+        "found": false
+      }
+    ],
+    "missed_switches": [
+      "个|pdf",
+      "pdf|发"
+    ]
+  },
+  "loan05": {
+    "transcript": "We should try 海底捞 this weekend, the one near 法拉盛.",
+    "ran": true,
+    "reward": 1.0,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
+    "spans": [
+      {
+        "span": "海底捞",
+        "found": true
+      },
+      {
+        "span": "this weekend",
+        "found": true
+      },
+      {
+        "span": "法拉盛",
+        "found": true
+      }
+    ],
+    "missed_switches": []
+  },
+  "poly01": {
+    "transcript": "这家bank的行长很年轻",
+    "ran": true,
+    "reward": 1.0,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
+    "spans": [
+      {
+        "span": "bank",
+        "found": true
+      },
+      {
+        "span": "行长",
+        "found": true
+      }
+    ],
+    "missed_switches": []
+  },
+  "poly02": {
+    "transcript": "My 長輩 always say 重要的事說三遍",
+    "ran": true,
+    "reward": 0.3333,
+    "mer": 0.25,
+    "switch_point_acc": 0.3333,
+    "spans": [
+      {
+        "span": "长辈",
+        "found": false
+      },
+      {
+        "span": "重要的事说三遍|重要的事说3遍",
+        "found": false
+      },
+      {
+        "span": "always say",
+        "found": true
+      }
+    ],
+    "missed_switches": [
+      "my|长",
+      "辈|always"
+    ]
+  },
+  "poly03": {
+    "transcript": "I haven't 還你錢, 真的很 sorry.",
+    "ran": true,
+    "reward": 0.5,
+    "mer": 0.2222,
+    "switch_point_acc": 0.5,
+    "spans": [
+      {
+        "span": "还你钱",
+        "found": false
+      },
+      {
+        "span": "sorry",
+        "found": true
+      }
+    ],
+    "missed_switches": [
+      "haven't|还"
+    ]
+  },
+  "poly04": {
+    "transcript": "这首歌的 chorus 我都会唱，but the 乐队 is new to me.",
+    "ran": true,
+    "reward": 1.0,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
+    "spans": [
+      {
+        "span": "chorus",
+        "found": true
+      },
+      {
+        "span": "乐队",
+        "found": true
+      }
+    ],
+    "missed_switches": []
+  },
+  "poly05": {
+    "transcript": "的重慶卻不算 but the backpack 太重了",
+    "ran": true,
+    "reward": 0.0,
+    "mer": 0.5385,
+    "switch_point_acc": 0.0,
+    "spans": [
+      {
+        "span": "重庆",
+        "found": false
+      },
+      {
+        "span": "背包太重了",
+        "found": false
+      },
+      {
+        "span": "trip was fun",
+        "found": false
+      }
+    ],
+    "missed_switches": [
+      "the|重",
+      "庆|trip",
+      "the|背"
+    ]
+  }
+}

@@ -1,0 +1,852 @@
+{
+  "alt01": {
+    "sentence": "I told her 我今天不过去了， but tell the manager 明天早上九点见。",
+    "transcripts": {
+      "scribe": "I told her 我今天不过去了，but tell the manager 明天早上9点见。",
+      "muse": "I told her 我今天不过去了, but tell the manager 明天早上九点见.",
+      "sensevoice": "I told her我今天不过去了，but tell the manager明天早上9点见。"
+    },
+    "reward": 1.0,
+    "spans": [
+      {
+        "span": "不过去了",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "manager",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "明天早上九点|明天早上9点",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 1.0,
+    "sensevoice": 1.0
+  },
+  "alt02": {
+    "sentence": "我们先开个会， and then we can split the work 按照上次的分工来。",
+    "transcripts": {
+      "scribe": "我们先开个会，and then we can split the work，按照上次的分工来。",
+      "muse": "我们先开个会 And then we can split the work 按照上次的分工来",
+      "sensevoice": "我们先开个会， and then we can split the work，按照上次的分工来。"
+    },
+    "reward": 1.0,
+    "spans": [
+      {
+        "span": "先开个会",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "split the work",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "按照上次的分工",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 1.0,
+    "sensevoice": 1.0
+  },
+  "alt03": {
+    "sentence": "Can you send me the slides, 就是昨天老板改过的那个版本， before lunch?",
+    "transcripts": {
+      "scribe": "Can you send me the slides？就是昨天老板改过的那个版本，before lunch。",
+      "muse": "Can you send me the slides? 就是昨天老板改过的那个版本 before lunch",
+      "sensevoice": "Can you send me the slides?就是昨天老板改过的那个版本 before lunch."
+    },
+    "reward": 1.0,
+    "spans": [
+      {
+        "span": "slides",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "昨天老板改过的",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "before lunch",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 1.0,
+    "sensevoice": 1.0
+  },
+  "alt04": {
+    "sentence": "我修了一个晚上， and it turns out the config file was wrong, 真的气死我了。",
+    "transcripts": {
+      "scribe": "我修了一个晚上，and it turns out the config file was wrong，真的气死我了。",
+      "muse": "我修了一个晚上 and it turns out the config file was wrong, 真的气死我了",
+      "sensevoice": "我休了一个晚上， and it turns out the config file was wrong，真的气死我了。"
+    },
+    "reward": 1.0,
+    "spans": [
+      {
+        "span": "修了一个晚上",
+        "heard_by": [
+          "scribe",
+          "muse"
+        ],
+        "found": true
+      },
+      {
+        "span": "config file",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "气死我了",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 1.0,
+    "sensevoice": 0.6667
+  },
+  "alt05": {
+    "sentence": "My mom keeps asking 你什么时候回家过年， and I honestly don't know what to tell her.",
+    "transcripts": {
+      "scribe": "My mom keeps asking me 什么时候回家过年，and I honestly don't know what to tell her.",
+      "muse": "My mom keeps asking me 什么时候回家过年 and I honestly don't know what to tell her.",
+      "sensevoice": "My mom keeps asking Nisha muchhouhuijiia Guoyian, and I honestly don't know what to tell her."
+    },
+    "reward": 0.6667,
+    "spans": [
+      {
+        "span": "my mom",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "你什么时候回家过年",
+        "heard_by": [],
+        "found": false
+      },
+      {
+        "span": "don't know",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 0.6667,
+    "muse": 0.6667,
+    "sensevoice": 0.6667
+  },
+  "ent01": {
+    "sentence": "你的订单号是 K7Q29B, 请在 Friday 之前确认。",
+    "transcripts": {
+      "scribe": "你的订单号是 KSK29B，请在 Friday 之前确认。",
+      "muse": "你的订单号是KSK-29B，请在Friday之前确认。",
+      "sensevoice": "你的订单号是KCK29B，请在Friday之前确认。"
+    },
+    "reward": 0.6667,
+    "spans": [
+      {
+        "span": "K7Q29B",
+        "heard_by": [],
+        "found": false
+      },
+      {
+        "span": "Friday",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "确认",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 0.6667,
+    "muse": 0.6667,
+    "sensevoice": 0.6667
+  },
+  "ent02": {
+    "sentence": "Your flight is CA981, 在二十三号登机口登机， boarding at 7:40.",
+    "transcripts": {
+      "scribe": "Your flight is CA1，在23号登机口登机，boarding at 7:00。",
+      "muse": "Your flight is CA1231, at 23rd gate, boarding at 7:30.",
+      "sensevoice": "Your flight is C A Gga1,在23号等级口等级 boarding at7 shoulddom."
+    },
+    "reward": 0.3333,
+    "spans": [
+      {
+        "span": "CA981|C A nine eight one",
+        "heard_by": [],
+        "found": false
+      },
+      {
+        "span": "二十三号|23号",
+        "heard_by": [
+          "scribe",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "7:40|seven forty",
+        "heard_by": [],
+        "found": false
+      }
+    ],
+    "scribe": 0.3333,
+    "muse": 0.0,
+    "sensevoice": 0.3333
+  },
+  "ent04": {
+    "sentence": "Please email 张伟老师， his address is zhang.wei@cornell.edu.",
+    "transcripts": {
+      "scribe": "Please email Zhang Wei Laoshi. His address is zhang.wegcornell.edu.",
+      "muse": "Please email 張偉老師, his address is zhang.wei.laoshi@weg.cornell.edu",
+      "sensevoice": "Please email Zhg Weilausher, his address is Jg.wagcornell.edu."
+    },
+    "reward": 0.0,
+    "spans": [
+      {
+        "span": "张伟",
+        "heard_by": [
+          "scribe"
+        ],
+        "found": false
+      },
+      {
+        "span": "zhang.wei@cornell.edu|zhang dot wei at cornell dot edu",
+        "heard_by": [],
+        "found": false
+      }
+    ],
+    "scribe": 0.5,
+    "muse": 0.0,
+    "sensevoice": 0.0
+  },
+  "hom01": {
+    "sentence": "he said他是对的。",
+    "transcripts": {
+      "scribe": "He said 他是对的。",
+      "muse": "他说他是对的",
+      "sensevoice": "He said他是对的。"
+    },
+    "reward": 1.0,
+    "spans": [
+      {
+        "span": "he said",
+        "heard_by": [
+          "scribe",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "他是对的",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 0.5,
+    "sensevoice": 1.0
+  },
+  "hom02": {
+    "sentence": "你先 check 一下 email 再说。",
+    "transcripts": {
+      "scribe": "你先 check 一下 email 再说。",
+      "muse": "你先check一下email再说",
+      "sensevoice": "你先 check一下email再说。"
+    },
+    "reward": 1.0,
+    "spans": [
+      {
+        "span": "check",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "email",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "再说",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 1.0,
+    "sensevoice": 1.0
+  },
+  "hom03": {
+    "sentence": "这个 case 我们明天再 follow up。",
+    "transcripts": {
+      "scribe": "这个 case 我们明天再 follow up。",
+      "muse": "這個 case 我們明天再 follow up",
+      "sensevoice": "这个case我们明天再follow up。"
+    },
+    "reward": 1.0,
+    "spans": [
+      {
+        "span": "case",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "follow up|followup",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "我们明天",
+        "heard_by": [
+          "scribe",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 0.6667,
+    "sensevoice": 1.0
+  },
+  "hom04": {
+    "sentence": "我们 share 一下屏幕吧。",
+    "transcripts": {
+      "scribe": "我们 share 一下屏幕吧。",
+      "muse": "我们share一下屏幕吧",
+      "sensevoice": "我们 share一下屏幕吧。"
+    },
+    "reward": 1.0,
+    "spans": [
+      {
+        "span": "share",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "屏幕",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 1.0,
+    "sensevoice": 1.0
+  },
+  "hom05": {
+    "sentence": "老师说这个 deadline 不能再 push 了。",
+    "transcripts": {
+      "scribe": "老实说，这个 deadline 不能再 push 了。",
+      "muse": "老师说这个deadline不能再push了",
+      "sensevoice": "老师说，这个deadline不能再push了。"
+    },
+    "reward": 1.0,
+    "spans": [
+      {
+        "span": "deadline",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "push",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "不能再",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 1.0,
+    "sensevoice": 1.0
+  },
+  "loan02": {
+    "sentence": "Order me a 珍珠奶茶 from 喜茶， less ice.",
+    "transcripts": {
+      "scribe": "Order me a 珍珠奶茶 from Xi Cha, less ice.",
+      "muse": "Order me a 珍珠奶茶 from 喜茶, less ice.",
+      "sensevoice": "Order me a Zhenzhu Ncha from Xic, less ice."
+    },
+    "reward": 1.0,
+    "spans": [
+      {
+        "span": "珍珠奶茶",
+        "heard_by": [
+          "scribe",
+          "muse"
+        ],
+        "found": true
+      },
+      {
+        "span": "喜茶",
+        "heard_by": [
+          "scribe",
+          "muse"
+        ],
+        "found": true
+      },
+      {
+        "span": "less ice",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 1.0,
+    "sensevoice": 0.3333
+  },
+  "loan03": {
+    "sentence": "我在 Spotify 上听到一首歌，是 Taylor Swift 唱的。",
+    "transcripts": {
+      "scribe": "我在 Spotify 上听到一首歌呢，是 Taylor Swift 唱的。",
+      "muse": "我在Spotify上听到一首歌呢是 Taylor Swift唱的",
+      "sensevoice": "我在spotify上听到一首歌呢是 Tayloraylor swiftift唱的。"
+    },
+    "reward": 1.0,
+    "spans": [
+      {
+        "span": "Spotify",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "Taylor Swift",
+        "heard_by": [
+          "scribe",
+          "muse"
+        ],
+        "found": true
+      },
+      {
+        "span": "一首歌",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 1.0,
+    "sensevoice": 0.6667
+  },
+  "loan04": {
+    "sentence": "把这个 PDF 发到 Slack 群里。",
+    "transcripts": {
+      "scribe": "把这个 PDF 发到 Slack 群里。",
+      "muse": "把这个PDF发到slack群里",
+      "sensevoice": "把这个PDF发到slack群里。"
+    },
+    "reward": 1.0,
+    "spans": [
+      {
+        "span": "PDF",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "Slack",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "群里",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 1.0,
+    "sensevoice": 1.0
+  },
+  "num02": {
+    "sentence": "The meeting moved to 下午三点半， room 402.",
+    "transcripts": {
+      "scribe": "The meeting moved to Xiaowu Sandian Ban, Room 402.",
+      "muse": "The meeting moved to 下午三点半, Room 402.",
+      "sensevoice": "The meeting moved to Shausend and Ben, Room 402."
+    },
+    "reward": 0.5,
+    "spans": [
+      {
+        "span": "下午三点半|下午3点半|下午3:30",
+        "heard_by": [
+          "muse"
+        ],
+        "found": false
+      },
+      {
+        "span": "room 402|room four oh two|room four zero two",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 0.5,
+    "muse": 1.0,
+    "sensevoice": 0.5
+  },
+  "num03": {
+    "sentence": "这个月的房租是 fourteen hundred dollars, 比上个月多了一百五。",
+    "transcripts": {
+      "scribe": "这个月的房租呢，是 1400 dollars，比上个月多了150。",
+      "muse": "這個月的房租呢是 $1400，比上個月多了 $150",
+      "sensevoice": "这个月的房租呢是1our00，比上个月多了150。"
+    },
+    "reward": 1.0,
+    "spans": [
+      {
+        "span": "fourteen hundred|1400|1.4k",
+        "heard_by": [
+          "scribe",
+          "muse"
+        ],
+        "found": true
+      },
+      {
+        "span": "一百五|150",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 1.0,
+    "sensevoice": 0.5
+  },
+  "num05": {
+    "sentence": "我们组一共 fifteen people, 但是只来了九个。",
+    "transcripts": {
+      "scribe": "我们组一共 15 people，但是只来了9个。",
+      "muse": "We have 共 15 people, 但是只来了 9个",
+      "sensevoice": "我们族一共5ft people，但是只来了就隔。"
+    },
+    "reward": 1.0,
+    "spans": [
+      {
+        "span": "fifteen people|15 people",
+        "heard_by": [
+          "scribe",
+          "muse"
+        ],
+        "found": true
+      },
+      {
+        "span": "九个|9个",
+        "heard_by": [
+          "scribe",
+          "muse"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 1.0,
+    "sensevoice": 0.0
+  },
+  "poly01": {
+    "sentence": "这家 bank 的行长很年轻。",
+    "transcripts": {
+      "scribe": "这家 bank 的行长很年轻。",
+      "muse": "这家bank的行程很年轻",
+      "sensevoice": "这家 bank的姓张很年轻。"
+    },
+    "reward": 0.5,
+    "spans": [
+      {
+        "span": "bank",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "行长",
+        "heard_by": [
+          "scribe"
+        ],
+        "found": false
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 0.5,
+    "sensevoice": 0.5
+  },
+  "poly02": {
+    "sentence": "My 长辈 always say 重要的事说三遍。",
+    "transcripts": {
+      "scribe": "My 唱杯 always say 重要的是说3遍。",
+      "muse": "My aunt always says zhun bei bian. My cousin never lets me touch his gong ju.",
+      "sensevoice": "my唱被 always say重要的是说三遍。"
+    },
+    "reward": 0.3333,
+    "spans": [
+      {
+        "span": "长辈",
+        "heard_by": [],
+        "found": false
+      },
+      {
+        "span": "重要的事说三遍|重要的事说3遍",
+        "heard_by": [],
+        "found": false
+      },
+      {
+        "span": "always say",
+        "heard_by": [
+          "scribe",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 0.3333,
+    "muse": 0.0,
+    "sensevoice": 0.3333
+  },
+  "poly03": {
+    "sentence": "I haven’t 还你钱， 真的很sorry.",
+    "transcripts": {
+      "scribe": "I haven't 还你钱，真的很 sorry。",
+      "muse": "I haven't 换以前真的很 sorry",
+      "sensevoice": "I haven't Hu逆Tian真的很 sorry."
+    },
+    "reward": 0.5,
+    "spans": [
+      {
+        "span": "还你钱",
+        "heard_by": [
+          "scribe"
+        ],
+        "found": false
+      },
+      {
+        "span": "sorry",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 0.5,
+    "sensevoice": 0.5
+  },
+  "poly04": {
+    "sentence": "这首歌的 chorus 我都会唱， but the 乐队 is new to me.",
+    "transcripts": {
+      "scribe": "这首歌的 chorus 我都会唱，but the 乐队 is new to me。",
+      "muse": "I am a text-based AI and cannot listen to or transcribe audio recordings. If you provide a written transcript or describe what you need help with regarding the text, I can assist you with translation, formatting, or other text processing.",
+      "sensevoice": "J so good chorus waso Huicchang, but the Le Dui is new to me."
+    },
+    "reward": 0.5,
+    "spans": [
+      {
+        "span": "chorus",
+        "heard_by": [
+          "scribe",
+          "sensevoice"
+        ],
+        "found": true
+      },
+      {
+        "span": "乐队",
+        "heard_by": [
+          "scribe"
+        ],
+        "found": false
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 0.0,
+    "sensevoice": 0.5
+  },
+  "poly05": {
+    "sentence": "The 重庆 trip was fun, but the 背包太重了。",
+    "transcripts": {
+      "scribe": "The Chongqing trip was fun, but the 背包太重了。",
+      "muse": "The Chongqing trip was fun, but the Beibao Tai Chung Le",
+      "sensevoice": "The Chohongqing trip was fun, but the beibao Taizhong了."
+    },
+    "reward": 0.6667,
+    "spans": [
+      {
+        "span": "重庆",
+        "heard_by": [
+          "scribe",
+          "muse"
+        ],
+        "found": true
+      },
+      {
+        "span": "背包太重了",
+        "heard_by": [
+          "scribe"
+        ],
+        "found": false
+      },
+      {
+        "span": "trip was fun",
+        "heard_by": [
+          "scribe",
+          "muse",
+          "sensevoice"
+        ],
+        "found": true
+      }
+    ],
+    "scribe": 1.0,
+    "muse": 0.6667,
+    "sensevoice": 0.3333
+  }
+}

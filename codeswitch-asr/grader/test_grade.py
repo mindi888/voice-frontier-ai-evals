@@ -25,6 +25,27 @@ cases = [
     ("three heard as thirty", NUM_GOLD, "我要三十份, 不是三十份.", 0.5),
 ]
 
+def one(text, span, nouns=None):
+    return {"text": text, "critical_spans": [span], "pinyin_nouns": nouns or {}}
+
+
+cases += [
+    ("digits for English number words", one("fifteen people", "fifteen people"), "15 people", 1.0),
+    ("digits for Chinese numbers", one("我要三份", "三份"), "我要3份", 1.0),
+    ("fourteen hundred as 1,400", one("fourteen hundred dollars", "fourteen hundred"), "1,400 dollars", 1.0),
+    ("English number translated", one("不是thirty", "不是thirty"), "不是三十", 0.0),
+    ("translation not let through by a digit alternative", one("不是thirty", "不是thirty|不是30"), "不是三十", 0.0),
+    ("digit alternative still accepts digits", one("不是thirty", "不是thirty|不是30"), "不是30", 1.0),
+    ("Chinese number translated", one("我要三份", "三份"), "我要 three 份", 0.0),
+    ("partial number", one("room 402", "402"), "room 4021", 0.0),
+    ("partial word", one("please confirm", "confirm"), "please confirmed", 0.0),
+    ("noun in pinyin", one("去海底捞", "海底捞", {"海底捞": "hai di lao"}), "去 Haidilao", 1.0),
+    ("noun in pinyin with tones", one("the 乐队", "乐队", {"乐队": "yue dui"}), "the Yuè Duì", 1.0),
+    ("misspelled pinyin", one("去法拉盛", "法拉盛", {"法拉盛": "fa la sheng"}), "去 Falashan", 0.0),
+    ("pinyin for a non-noun", one("下午见", "下午见"), "xiawu jian", 0.0),
+    ("email is not turned into a name", one("张伟 zhang.wei@cornell.edu", "zhang.wei@cornell.edu", {"张伟": "zhang wei"}), "张伟 zhang.wei@cornell.edu", 1.0),
+]
+
 failed = 0
 for name, gold, hyp, expected in cases:
     got = grade(hyp, gold)

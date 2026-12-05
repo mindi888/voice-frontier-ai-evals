@@ -1,0 +1,11 @@
+{
+  "id": "hom02",
+  "text": "你先 check 一下 email 再说。",
+  "critical_spans": [
+    "check",
+    "email",
+    "再说"
+  ],
+  "category": "near-homophone",
+  "pinyin_nouns": {}
+}
