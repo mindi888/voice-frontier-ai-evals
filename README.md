@@ -18,6 +18,16 @@ the language they were said in.
 
 Results page: [`docs/index.html`](docs/index.html)
 
+## Rerun our results
+
+```sh
+python3 reproduce.py
+```
+
+One command, no API keys: re-grades the saved transcripts and human check for Tests 1 and 2.
+For Test 3 (numbers), see [`codeswitch-numbers/README.md`](codeswitch-numbers/README.md). To rerun the models
+themselves, see [Reproduce](#reproduce).
+
 ## Why we picked this
 
 As second-generation Chinese Americans, we realized that
