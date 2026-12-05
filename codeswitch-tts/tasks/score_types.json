@@ -1,0 +1,14 @@
+{
+  "reward": {
+    "unit": "fraction"
+  },
+  "scribe": {
+    "unit": "fraction"
+  },
+  "muse": {
+    "unit": "fraction"
+  },
+  "sensevoice": {
+    "unit": "fraction"
+  }
+}

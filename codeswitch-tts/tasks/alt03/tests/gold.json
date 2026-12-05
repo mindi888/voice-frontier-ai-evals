@@ -1,0 +1,14 @@
+{
+  "id": "alt03",
+  "text": "Can you send me the slides, 就是昨天老板改过的那个版本， before lunch?",
+  "critical_spans": [
+    "slides",
+    "昨天老板改过的",
+    "before lunch"
+  ],
+  "category": "alternational",
+  "pinyin_nouns": {
+    "老板": "lao ban",
+    "版本": "ban ben"
+  }
+}

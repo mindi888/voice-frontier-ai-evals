@@ -1,0 +1,10 @@
+{
+  "id": "num05",
+  "text": "我们组一共 fifteen people, 但是只来了九个。",
+  "critical_spans": [
+    "fifteen people|15 people",
+    "九个|9个"
+  ],
+  "category": "numbers",
+  "pinyin_nouns": {}
+}
