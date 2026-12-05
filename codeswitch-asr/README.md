@@ -37,3 +37,22 @@ valk run start --agent scribe-agent --dataset codeswitch/asr --provider modal --
 ```
 
 Compare settings with `--model scribe_v2`, `-k language_code zh`, `-k secondary_language_codes en`.
+
+## Test 2: text-to-speech (`tts/`)
+
+Can a TTS model *speak* the same mixed sentences? `tts/tts_eval.py` sends scripts.csv to ElevenLabs
+text-to-speech and grades each clip two ways:
+
+- **Heard back**: one fixed listener (scribe_v3, zh + en hints) transcribes the clip and `grade.py`
+  scores it. The human recordings go through the same listener as the baseline.
+- **Rated by people**: a blind page (`tts/rating/index.html`) mixes TTS clips with the real recordings.
+  Each rater scores the Chinese parts 1 (English accent) to 3 (native) and flags Chinese words said
+  wrong (e.g. 行长 read as xíng zhǎng). The report includes rater agreement.
+
+```sh
+echo 'ELEVENLABS_API_KEY=sk_35a97caebf322683bf684b112ab767c132c9493d0d087a92' > .env           # gitignored
+python3 tts/tts_eval.py synth                   # default: eleven_v3, multilingual_v2, flash_v2_5
+python3 tts/tts_eval.py asr
+python3 tts/tts_eval.py rating-page             # zip tts/rating/ for raters; CSVs go in tts/ratings/
+python3 tts/tts_eval.py report                  # results/tts_comparison.md
+```
