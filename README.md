@@ -1,5 +1,7 @@
 # CodeSwitch-Bench: Evaluating Bilingual ASR and TTS on English–Mandarin Code-Switched Speech
 
+**Team:** Mindi Hu, Cynthia Zheng, Summer Shen
+
 **Can voice AI keep up when a sentence changes language?** Scribe v3 with a Chinese + English hint
 kept 94.4% of key phrases, ahead of Scribe v3 auto (93.3%) and Scribe v2 (90.6%). In the speaking
 direction, `eleven_v3` was understood better than `eleven_multilingual_v2` (88.9% vs 77.8%).
@@ -15,7 +17,7 @@ Results page: [`docs/index.html`](docs/index.html)
 
 ## Why we picked this
 
-As second-generation Chinese Americans, we (Mindi Hu, Cynthia Zheng and Summer Shen) realized that
+As second-generation Chinese Americans, we realized that
 Chinglish, mixing Chinese and English, is very common in our lives. We speak it with our parents and watch
 social media content in it. Then Summer tried Spira's text-to-speech on a script written in both Chinese
 and English, and it said it wrong. So we built a benchmark to test it.
