@@ -1,0 +1,107 @@
+{
+  "language_code": "zho",
+  "language_probability": 1.0,
+  "text": "把这个 PDF 发到 Slack 群里。",
+  "words": [
+    {
+      "text": "把",
+      "start": 0.98,
+      "end": 1.12,
+      "type": "word",
+      "logprob": -0.3595336079597473
+    },
+    {
+      "text": "这",
+      "start": 1.12,
+      "end": 1.22,
+      "type": "word",
+      "logprob": -0.00015376816736534238
+    },
+    {
+      "text": "个",
+      "start": 1.22,
+      "end": 1.34,
+      "type": "word",
+      "logprob": -0.00015376816736534238
+    },
+    {
+      "text": " ",
+      "start": 1.34,
+      "end": 1.4,
+      "type": "spacing",
+      "logprob": -0.0010564705589786172
+    },
+    {
+      "text": "PDF",
+      "start": 1.4,
+      "end": 2.0,
+      "type": "word",
+      "logprob": -0.0010564705589786172
+    },
+    {
+      "text": " ",
+      "start": 2.0,
+      "end": 2.1,
+      "type": "spacing",
+      "logprob": -0.019042301923036575
+    },
+    {
+      "text": "发",
+      "start": 2.1,
+      "end": 2.24,
+      "type": "word",
+      "logprob": -0.019042301923036575
+    },
+    {
+      "text": "到",
+      "start": 2.24,
+      "end": 2.4,
+      "type": "word",
+      "logprob": -6.6756979322235566e-06
+    },
+    {
+      "text": " ",
+      "start": 2.4,
+      "end": 2.5,
+      "type": "spacing",
+      "logprob": -0.0003325386205688119
+    },
+    {
+      "text": "Slack",
+      "start": 2.5,
+      "end": 2.8,
+      "type": "word",
+      "logprob": -0.0003325386205688119
+    },
+    {
+      "text": " ",
+      "start": 2.8,
+      "end": 2.88,
+      "type": "spacing",
+      "logprob": -0.04939858242869377
+    },
+    {
+      "text": "群",
+      "start": 2.94,
+      "end": 3.14,
+      "type": "word",
+      "logprob": -0.04939858242869377
+    },
+    {
+      "text": "里",
+      "start": 3.14,
+      "end": 3.26,
+      "type": "word",
+      "logprob": -2.7894584491150454e-05
+    },
+    {
+      "text": "。",
+      "start": 3.26,
+      "end": 3.26,
+      "type": "word",
+      "logprob": -3.433168603805825e-05
+    }
+  ],
+  "transcription_id": "5sJGsOEeoqt9P9pAh3Eo",
+  "audio_duration_secs": 3.9893125
+}

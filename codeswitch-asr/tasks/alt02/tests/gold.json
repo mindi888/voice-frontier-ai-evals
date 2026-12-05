@@ -1,0 +1,10 @@
+{
+  "id": "alt02",
+  "text": "我们先开个会， and then we can split the work 按照上次的分工来。",
+  "critical_spans": [
+    "先开个会",
+    "split the work",
+    "按照上次的分工"
+  ],
+  "category": "alternational"
+}

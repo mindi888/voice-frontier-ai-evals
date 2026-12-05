@@ -1,0 +1,9 @@
+{
+  "id": "num03",
+  "text": "这个月的房租是 fourteen hundred dollars, 比上个月多了一百五。",
+  "critical_spans": [
+    "fourteen hundred|1400|1.4k",
+    "一百五|150"
+  ],
+  "category": "numbers"
+}

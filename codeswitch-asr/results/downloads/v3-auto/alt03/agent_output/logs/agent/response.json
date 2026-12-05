@@ -1,0 +1,198 @@
+{
+  "language_code": "zho",
+  "language_probability": 0.989155113697052,
+  "text": "Can you send me the slides？就是昨天老板改过的那个版本，before lunch。",
+  "words": [
+    {
+      "text": "Can",
+      "start": 0.82,
+      "end": 0.94,
+      "type": "word",
+      "logprob": -0.5850110054016113
+    },
+    {
+      "text": " ",
+      "start": 0.94,
+      "end": 0.98,
+      "type": "spacing",
+      "logprob": -0.00010740180005086586
+    },
+    {
+      "text": "you",
+      "start": 0.98,
+      "end": 1.02,
+      "type": "word",
+      "logprob": -0.00010740180005086586
+    },
+    {
+      "text": " ",
+      "start": 1.02,
+      "end": 1.08,
+      "type": "spacing",
+      "logprob": -0.001042894902639091
+    },
+    {
+      "text": "send",
+      "start": 1.08,
+      "end": 1.2,
+      "type": "word",
+      "logprob": -0.001042894902639091
+    },
+    {
+      "text": " ",
+      "start": 1.2,
+      "end": 1.24,
+      "type": "spacing",
+      "logprob": -0.00040415700641460717
+    },
+    {
+      "text": "me",
+      "start": 1.24,
+      "end": 1.32,
+      "type": "word",
+      "logprob": -0.00040415700641460717
+    },
+    {
+      "text": " ",
+      "start": 1.32,
+      "end": 1.36,
+      "type": "spacing",
+      "logprob": -3.6000557884108275e-05
+    },
+    {
+      "text": "the",
+      "start": 1.36,
+      "end": 1.42,
+      "type": "word",
+      "logprob": -3.6000557884108275e-05
+    },
+    {
+      "text": " ",
+      "start": 1.42,
+      "end": 1.5,
+      "type": "spacing",
+      "logprob": -0.00020001317898277193
+    },
+    {
+      "text": "slides？",
+      "start": 1.5,
+      "end": 2.2,
+      "type": "word",
+      "logprob": -0.09366390522752356
+    },
+    {
+      "text": "就",
+      "start": 2.22,
+      "end": 2.38,
+      "type": "word",
+      "logprob": -0.02374812215566635
+    },
+    {
+      "text": "是",
+      "start": 2.38,
+      "end": 2.56,
+      "type": "word",
+      "logprob": -0.02374812215566635
+    },
+    {
+      "text": "昨",
+      "start": 2.56,
+      "end": 2.76,
+      "type": "word",
+      "logprob": -0.00021753329201601446
+    },
+    {
+      "text": "天",
+      "start": 2.76,
+      "end": 3.04,
+      "type": "word",
+      "logprob": -0.00021753329201601446
+    },
+    {
+      "text": "老",
+      "start": 3.04,
+      "end": 3.32,
+      "type": "word",
+      "logprob": -0.0005187834613025188
+    },
+    {
+      "text": "板",
+      "start": 3.32,
+      "end": 3.7,
+      "type": "word",
+      "logprob": -0.0005187834613025188
+    },
+    {
+      "text": "改",
+      "start": 3.7,
+      "end": 3.96,
+      "type": "word",
+      "logprob": -0.00010764019680209458
+    },
+    {
+      "text": "过",
+      "start": 3.98,
+      "end": 4.14,
+      "type": "word",
+      "logprob": -0.0006959400488995016
+    },
+    {
+      "text": "的",
+      "start": 4.14,
+      "end": 4.24,
+      "type": "word",
+      "logprob": -0.0006959400488995016
+    },
+    {
+      "text": "那",
+      "start": 4.24,
+      "end": 4.32,
+      "type": "word",
+      "logprob": -4.8874615458771586e-05
+    },
+    {
+      "text": "个",
+      "start": 4.34,
+      "end": 4.46,
+      "type": "word",
+      "logprob": -4.8874615458771586e-05
+    },
+    {
+      "text": "版",
+      "start": 4.46,
+      "end": 4.68,
+      "type": "word",
+      "logprob": -9.476689592702314e-05
+    },
+    {
+      "text": "本",
+      "start": 4.68,
+      "end": 4.88,
+      "type": "word",
+      "logprob": -9.476689592702314e-05
+    },
+    {
+      "text": "，before",
+      "start": 4.9,
+      "end": 5.26,
+      "type": "word",
+      "logprob": -0.1186797453888825
+    },
+    {
+      "text": " ",
+      "start": 5.26,
+      "end": 5.32,
+      "type": "spacing",
+      "logprob": -0.00024577934527769685
+    },
+    {
+      "text": "lunch。",
+      "start": 5.32,
+      "end": 5.66,
+      "type": "word",
+      "logprob": -0.03827790136953505
+    }
+  ],
+  "transcription_id": "6PnW2ZczvTIobZfR0LMa",
+  "audio_duration_secs": 6.6133125
+}

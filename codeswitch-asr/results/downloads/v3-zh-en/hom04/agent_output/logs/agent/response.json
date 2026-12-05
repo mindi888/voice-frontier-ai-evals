@@ -1,0 +1,86 @@
+{
+  "language_code": "zho",
+  "language_probability": 1.0,
+  "text": "我们 share 一下屏幕吧。",
+  "words": [
+    {
+      "text": "我",
+      "start": 1.38,
+      "end": 1.5,
+      "type": "word",
+      "logprob": -0.0006554362480528653
+    },
+    {
+      "text": "们",
+      "start": 1.5,
+      "end": 1.68,
+      "type": "word",
+      "logprob": -0.0006554362480528653
+    },
+    {
+      "text": " ",
+      "start": 1.68,
+      "end": 1.74,
+      "type": "spacing",
+      "logprob": -0.0014900782844051719
+    },
+    {
+      "text": "share",
+      "start": 1.74,
+      "end": 1.96,
+      "type": "word",
+      "logprob": -0.0014900782844051719
+    },
+    {
+      "text": " ",
+      "start": 1.96,
+      "end": 2.02,
+      "type": "spacing",
+      "logprob": -0.0004855407460127026
+    },
+    {
+      "text": "一",
+      "start": 2.14,
+      "end": 2.18,
+      "type": "word",
+      "logprob": -0.0004855407460127026
+    },
+    {
+      "text": "下",
+      "start": 2.18,
+      "end": 2.48,
+      "type": "word",
+      "logprob": -5.006777428206988e-06
+    },
+    {
+      "text": "屏",
+      "start": 2.48,
+      "end": 2.68,
+      "type": "word",
+      "logprob": -0.0009666775586083531
+    },
+    {
+      "text": "幕",
+      "start": 2.68,
+      "end": 2.92,
+      "type": "word",
+      "logprob": -0.0009666775586083531
+    },
+    {
+      "text": "吧",
+      "start": 2.92,
+      "end": 3.08,
+      "type": "word",
+      "logprob": -6.401333666872233e-05
+    },
+    {
+      "text": "。",
+      "start": 3.08,
+      "end": 3.08,
+      "type": "word",
+      "logprob": -0.0007476395112462342
+    }
+  ],
+  "transcription_id": "ZmulPUNbIfGE6eztqns2",
+  "audio_duration_secs": 4.2453125
+}

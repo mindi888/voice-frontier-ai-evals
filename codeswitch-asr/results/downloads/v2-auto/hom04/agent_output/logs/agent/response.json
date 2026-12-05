@@ -1,0 +1,72 @@
+{
+  "language_code": "zho",
+  "language_probability": 0.9889525175094604,
+  "text": "我们share一下屏幕吧。",
+  "words": [
+    {
+      "text": "我",
+      "start": 1.38,
+      "end": 1.5,
+      "type": "word",
+      "logprob": -2.4914430468925275e-05
+    },
+    {
+      "text": "们",
+      "start": 1.5,
+      "end": 1.72,
+      "type": "word",
+      "logprob": -2.4914430468925275e-05
+    },
+    {
+      "text": "share",
+      "start": 1.72,
+      "end": 2.02,
+      "type": "word",
+      "logprob": -0.48958903551101685
+    },
+    {
+      "text": "一",
+      "start": 2.02,
+      "end": 2.16,
+      "type": "word",
+      "logprob": -0.0036055336240679026
+    },
+    {
+      "text": "下",
+      "start": 2.16,
+      "end": 2.48,
+      "type": "word",
+      "logprob": -0.0036055336240679026
+    },
+    {
+      "text": "屏",
+      "start": 2.48,
+      "end": 2.68,
+      "type": "word",
+      "logprob": -0.00015293381875380874
+    },
+    {
+      "text": "幕",
+      "start": 2.68,
+      "end": 2.92,
+      "type": "word",
+      "logprob": -0.00015293381875380874
+    },
+    {
+      "text": "吧",
+      "start": 2.92,
+      "end": 3.08,
+      "type": "word",
+      "logprob": -2.3841855067985307e-07
+    },
+    {
+      "text": "。",
+      "start": 3.08,
+      "end": 3.08,
+      "type": "word",
+      "logprob": -0.0038498349022120237
+    }
+  ],
+  "transcription_id": "JS7Bb9mVH5uQTytnxKPf",
+  "audio_duration_secs": 4.2453125
+}

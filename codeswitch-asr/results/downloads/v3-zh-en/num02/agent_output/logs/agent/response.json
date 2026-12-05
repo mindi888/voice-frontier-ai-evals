@@ -1,0 +1,121 @@
+{
+  "language_code": "zho",
+  "language_probability": 1.0,
+  "text": "The meeting moved to 下午3点半，room 402。",
+  "words": [
+    {
+      "text": "The",
+      "start": 1.16,
+      "end": 1.26,
+      "type": "word",
+      "logprob": -2.4199192921514623e-05
+    },
+    {
+      "text": " ",
+      "start": 1.26,
+      "end": 1.32,
+      "type": "spacing",
+      "logprob": -5.745722592109814e-05
+    },
+    {
+      "text": "meeting",
+      "start": 1.32,
+      "end": 1.6,
+      "type": "word",
+      "logprob": -5.745722592109814e-05
+    },
+    {
+      "text": " ",
+      "start": 1.6,
+      "end": 1.66,
+      "type": "spacing",
+      "logprob": -0.0035100297536700964
+    },
+    {
+      "text": "moved",
+      "start": 1.66,
+      "end": 1.84,
+      "type": "word",
+      "logprob": -0.0035100297536700964
+    },
+    {
+      "text": " ",
+      "start": 1.84,
+      "end": 1.9,
+      "type": "spacing",
+      "logprob": -7.271740287251305e-06
+    },
+    {
+      "text": "to",
+      "start": 1.9,
+      "end": 2.06,
+      "type": "word",
+      "logprob": -7.271740287251305e-06
+    },
+    {
+      "text": " ",
+      "start": 2.06,
+      "end": 2.22,
+      "type": "spacing",
+      "logprob": -0.3272222578525543
+    },
+    {
+      "text": "下",
+      "start": 2.28,
+      "end": 2.46,
+      "type": "word",
+      "logprob": -0.3272222578525543
+    },
+    {
+      "text": "午",
+      "start": 2.48,
+      "end": 2.68,
+      "type": "word",
+      "logprob": -5.7338023907504976e-05
+    },
+    {
+      "text": "3",
+      "start": 2.7,
+      "end": 2.92,
+      "type": "word",
+      "logprob": -0.02881164290010929
+    },
+    {
+      "text": "点",
+      "start": 2.92,
+      "end": 3.14,
+      "type": "word",
+      "logprob": -0.006485604215413332
+    },
+    {
+      "text": "半",
+      "start": 3.14,
+      "end": 3.4,
+      "type": "word",
+      "logprob": -0.00020108585886191577
+    },
+    {
+      "text": "，room",
+      "start": 3.4,
+      "end": 3.88,
+      "type": "word",
+      "logprob": -0.35158133613876996
+    },
+    {
+      "text": " ",
+      "start": 3.88,
+      "end": 4.08,
+      "type": "spacing",
+      "logprob": -0.0013686585007235408
+    },
+    {
+      "text": "402。",
+      "start": 4.1,
+      "end": 4.72,
+      "type": "word",
+      "logprob": -0.00022613400005866424
+    }
+  ],
+  "transcription_id": "0PFz6kAJ5pkbURT7ktUU",
+  "audio_duration_secs": 5.5893125
+}

@@ -1,0 +1,149 @@
+{
+  "language_code": "zho",
+  "language_probability": 0.7306640148162842,
+  "text": "Your flight is CA981，在23号登机口登机，boarding at 7:40。",
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.8,
+      "end": 0.92,
+      "type": "word",
+      "logprob": -4.5298504119273275e-05
+    },
+    {
+      "text": " ",
+      "start": 0.92,
+      "end": 1.04,
+      "type": "spacing",
+      "logprob": -6.5205356804654e-05
+    },
+    {
+      "text": "flight",
+      "start": 1.04,
+      "end": 1.38,
+      "type": "word",
+      "logprob": -6.5205356804654e-05
+    },
+    {
+      "text": " ",
+      "start": 1.38,
+      "end": 1.48,
+      "type": "spacing",
+      "logprob": -2.4676019165781327e-05
+    },
+    {
+      "text": "is",
+      "start": 1.48,
+      "end": 1.7,
+      "type": "word",
+      "logprob": -2.4676019165781327e-05
+    },
+    {
+      "text": " ",
+      "start": 1.7,
+      "end": 1.78,
+      "type": "spacing",
+      "logprob": -0.0011694743297994137
+    },
+    {
+      "text": "CA981，",
+      "start": 1.8,
+      "end": 3.8,
+      "type": "word",
+      "logprob": -0.001548454868952831
+    },
+    {
+      "text": "在",
+      "start": 3.82,
+      "end": 4.1,
+      "type": "word",
+      "logprob": -0.0005905076395720243
+    },
+    {
+      "text": "23",
+      "start": 4.1,
+      "end": 4.74,
+      "type": "word",
+      "logprob": -0.000476356188300997
+    },
+    {
+      "text": "号",
+      "start": 5.14,
+      "end": 5.14,
+      "type": "word",
+      "logprob": -5.8530047681415454e-05
+    },
+    {
+      "text": "登",
+      "start": 5.64,
+      "end": 5.92,
+      "type": "word",
+      "logprob": -0.000962032878305763
+    },
+    {
+      "text": "机",
+      "start": 5.92,
+      "end": 6.14,
+      "type": "word",
+      "logprob": -0.0005246216314844787
+    },
+    {
+      "text": "口",
+      "start": 6.14,
+      "end": 6.4,
+      "type": "word",
+      "logprob": -7.915183232398704e-05
+    },
+    {
+      "text": "登",
+      "start": 6.4,
+      "end": 6.66,
+      "type": "word",
+      "logprob": -0.0008764001540839672
+    },
+    {
+      "text": "机",
+      "start": 6.66,
+      "end": 6.84,
+      "type": "word",
+      "logprob": -0.00012289722508285195
+    },
+    {
+      "text": "，boarding",
+      "start": 6.84,
+      "end": 7.66,
+      "type": "word",
+      "logprob": -0.013828846108582284
+    },
+    {
+      "text": " ",
+      "start": 7.66,
+      "end": 7.72,
+      "type": "spacing",
+      "logprob": -7.510157047363464e-06
+    },
+    {
+      "text": "at",
+      "start": 7.72,
+      "end": 7.88,
+      "type": "word",
+      "logprob": -7.510157047363464e-06
+    },
+    {
+      "text": " ",
+      "start": 7.88,
+      "end": 8.08,
+      "type": "spacing",
+      "logprob": -0.00018106251081917435
+    },
+    {
+      "text": "7:40。",
+      "start": 8.08,
+      "end": 8.74,
+      "type": "word",
+      "logprob": -0.0033189258900165443
+    }
+  ],
+  "transcription_id": "lnniOCJJgJg1gkKSjiNo",
+  "audio_duration_secs": 9.6213125
+}

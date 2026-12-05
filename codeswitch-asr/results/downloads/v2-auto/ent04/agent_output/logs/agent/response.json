@@ -1,0 +1,128 @@
+{
+  "language_code": "eng",
+  "language_probability": 0.49742642045021057,
+  "text": "Please email Zhang Wei 老师，his address is zhang.wei@cornell.edu。",
+  "words": [
+    {
+      "text": "Please",
+      "start": 0.54,
+      "end": 0.84,
+      "type": "word",
+      "logprob": -4.076874756719917e-05
+    },
+    {
+      "text": " ",
+      "start": 0.84,
+      "end": 0.94,
+      "type": "spacing",
+      "logprob": -3.6000557884108275e-05
+    },
+    {
+      "text": "email",
+      "start": 0.94,
+      "end": 1.3,
+      "type": "word",
+      "logprob": -3.6000557884108275e-05
+    },
+    {
+      "text": " ",
+      "start": 1.3,
+      "end": 1.46,
+      "type": "spacing",
+      "logprob": -0.016114000231027603
+    },
+    {
+      "text": "Zhang",
+      "start": 1.46,
+      "end": 1.68,
+      "type": "word",
+      "logprob": -0.016114000231027603
+    },
+    {
+      "text": " ",
+      "start": 1.68,
+      "end": 1.72,
+      "type": "spacing",
+      "logprob": -0.0007934997556731105
+    },
+    {
+      "text": "Wei",
+      "start": 1.72,
+      "end": 1.86,
+      "type": "word",
+      "logprob": -0.0007934997556731105
+    },
+    {
+      "text": " ",
+      "start": 1.86,
+      "end": 1.94,
+      "type": "spacing",
+      "logprob": -0.8600761294364929
+    },
+    {
+      "text": "老",
+      "start": 1.94,
+      "end": 2.2,
+      "type": "word",
+      "logprob": -0.00038246947224251926
+    },
+    {
+      "text": "师",
+      "start": 2.2,
+      "end": 2.36,
+      "type": "word",
+      "logprob": -0.00038246947224251926
+    },
+    {
+      "text": "，his",
+      "start": 2.36,
+      "end": 2.66,
+      "type": "word",
+      "logprob": -0.008699294878169894
+    },
+    {
+      "text": " ",
+      "start": 2.66,
+      "end": 2.7,
+      "type": "spacing",
+      "logprob": -1.9073468138230965e-06
+    },
+    {
+      "text": "address",
+      "start": 2.7,
+      "end": 3.1,
+      "type": "word",
+      "logprob": -1.9073468138230965e-06
+    },
+    {
+      "text": " ",
+      "start": 3.1,
+      "end": 3.2,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "is",
+      "start": 3.2,
+      "end": 3.42,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 3.42,
+      "end": 3.7,
+      "type": "spacing",
+      "logprob": -0.012458594515919685
+    },
+    {
+      "text": "zhang.wei@cornell.edu。",
+      "start": 3.7,
+      "end": 6.42,
+      "type": "word",
+      "logprob": -0.004084271965065899
+    }
+  ],
+  "transcription_id": "1JGdkPFE1ya0FPkT25hg",
+  "audio_duration_secs": 7.1466875
+}

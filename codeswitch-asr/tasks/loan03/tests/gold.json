@@ -1,0 +1,10 @@
+{
+  "id": "loan03",
+  "text": "我在 Spotify 上听到一首歌，是 Taylor Swift 唱的。",
+  "critical_spans": [
+    "Spotify",
+    "Taylor Swift",
+    "一首歌"
+  ],
+  "category": "loanword-brand"
+}

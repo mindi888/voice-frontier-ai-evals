@@ -1,0 +1,282 @@
+{
+  "language_code": "eng",
+  "language_probability": 0.8973346948623657,
+  "text": "My mom keeps asking me, \"你什么时候回家过年?\" And honestly, I don't know what to tell her",
+  "words": [
+    {
+      "text": "My",
+      "start": 0.74,
+      "end": 0.82,
+      "type": "word",
+      "logprob": -9.536738616588991e-07
+    },
+    {
+      "text": " ",
+      "start": 0.82,
+      "end": 0.84,
+      "type": "spacing",
+      "logprob": -5.364403477869928e-06
+    },
+    {
+      "text": "mom",
+      "start": 0.84,
+      "end": 1.0,
+      "type": "word",
+      "logprob": -5.364403477869928e-06
+    },
+    {
+      "text": " ",
+      "start": 1.0,
+      "end": 1.06,
+      "type": "spacing",
+      "logprob": -1.1801649634435307e-05
+    },
+    {
+      "text": "keeps",
+      "start": 1.06,
+      "end": 1.26,
+      "type": "word",
+      "logprob": -1.1801649634435307e-05
+    },
+    {
+      "text": " ",
+      "start": 1.26,
+      "end": 1.36,
+      "type": "spacing",
+      "logprob": -1.0728830375228426e-06
+    },
+    {
+      "text": "asking",
+      "start": 1.36,
+      "end": 1.7,
+      "type": "word",
+      "logprob": -1.0728830375228426e-06
+    },
+    {
+      "text": " ",
+      "start": 1.7,
+      "end": 1.74,
+      "type": "spacing",
+      "logprob": -3.2186455882765586e-06
+    },
+    {
+      "text": "me,",
+      "start": 1.74,
+      "end": 1.88,
+      "type": "word",
+      "logprob": -0.00038720767906852416
+    },
+    {
+      "text": " ",
+      "start": 1.88,
+      "end": 2.12,
+      "type": "spacing",
+      "logprob": -0.039491839706897736
+    },
+    {
+      "text": "\"",
+      "start": 2.12,
+      "end": 2.12,
+      "type": "word",
+      "logprob": -0.039491839706897736
+    },
+    {
+      "text": "你",
+      "start": 2.18,
+      "end": 2.4,
+      "type": "word",
+      "logprob": -0.0006635371246375144
+    },
+    {
+      "text": "什",
+      "start": 2.4,
+      "end": 2.52,
+      "type": "word",
+      "logprob": -0.00037222131504677236
+    },
+    {
+      "text": "么",
+      "start": 2.52,
+      "end": 2.64,
+      "type": "word",
+      "logprob": -0.00037222131504677236
+    },
+    {
+      "text": "时",
+      "start": 2.64,
+      "end": 2.72,
+      "type": "word",
+      "logprob": -0.00037222131504677236
+    },
+    {
+      "text": "候",
+      "start": 2.72,
+      "end": 2.84,
+      "type": "word",
+      "logprob": -0.00037222131504677236
+    },
+    {
+      "text": "回",
+      "start": 2.84,
+      "end": 2.84,
+      "type": "word",
+      "logprob": -0.010674521327018738
+    },
+    {
+      "text": "家",
+      "start": 2.84,
+      "end": 2.84,
+      "type": "word",
+      "logprob": -0.010674521327018738
+    },
+    {
+      "text": "过",
+      "start": 4.7,
+      "end": 4.88,
+      "type": "word",
+      "logprob": -0.0001731960946926847
+    },
+    {
+      "text": "年",
+      "start": 4.88,
+      "end": 5.14,
+      "type": "word",
+      "logprob": -9.536738616588991e-07
+    },
+    {
+      "text": "?\"",
+      "start": 5.14,
+      "end": 5.14,
+      "type": "word",
+      "logprob": -0.09052998572587967
+    },
+    {
+      "text": " ",
+      "start": 5.14,
+      "end": 5.54,
+      "type": "spacing",
+      "logprob": -0.0006681832019239664
+    },
+    {
+      "text": "And",
+      "start": 5.54,
+      "end": 5.76,
+      "type": "word",
+      "logprob": -0.0006681832019239664
+    },
+    {
+      "text": " ",
+      "start": 5.76,
+      "end": 6.04,
+      "type": "spacing",
+      "logprob": -9.417489309271332e-06
+    },
+    {
+      "text": "honestly,",
+      "start": 6.04,
+      "end": 6.44,
+      "type": "word",
+      "logprob": -8.5432926653084e-06
+    },
+    {
+      "text": " ",
+      "start": 6.44,
+      "end": 6.68,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "I",
+      "start": 6.68,
+      "end": 6.72,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 6.72,
+      "end": 6.76,
+      "type": "spacing",
+      "logprob": -2.145764938177308e-06
+    },
+    {
+      "text": "don't",
+      "start": 6.76,
+      "end": 6.86,
+      "type": "word",
+      "logprob": -1.645086513235583e-06
+    },
+    {
+      "text": " ",
+      "start": 6.86,
+      "end": 6.88,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "know",
+      "start": 6.88,
+      "end": 7.0,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 7.0,
+      "end": 7.06,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "what",
+      "start": 7.06,
+      "end": 7.2,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 7.2,
+      "end": 7.24,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "to",
+      "start": 7.24,
+      "end": 7.32,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 7.32,
+      "end": 7.38,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "tell",
+      "start": 7.38,
+      "end": 7.52,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 7.52,
+      "end": 7.56,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "her",
+      "start": 7.56,
+      "end": 7.72,
+      "type": "word",
+      "logprob": 0.0
+    }
+  ],
+  "transcription_id": "qhiPXUQawin8TqGqT4Zs",
+  "audio_duration_secs": 8.4266875
+}

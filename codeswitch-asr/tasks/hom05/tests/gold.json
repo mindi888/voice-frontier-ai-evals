@@ -1,0 +1,9 @@
+{
+  "id": "hom05",
+  "text": "老师说这个 deadline 不能再 push 了。",
+  "critical_spans": [
+    "deadline",
+    "push"
+  ],
+  "category": "near-homophone"
+}

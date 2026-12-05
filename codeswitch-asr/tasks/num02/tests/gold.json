@@ -1,0 +1,9 @@
+{
+  "id": "num02",
+  "text": "The meeting moved to 下午三点半， room 402.",
+  "critical_spans": [
+    "下午三点半|下午3点半|下午3:30",
+    "room 402|room four oh two|room four zero two"
+  ],
+  "category": "numbers"
+}

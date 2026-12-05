@@ -1,0 +1,10 @@
+{
+  "id": "num04",
+  "text": "Take 两片， every eight hours, 饭后吃。",
+  "critical_spans": [
+    "两片|2片",
+    "every eight hours|every 8 hours",
+    "饭后"
+  ],
+  "category": "numbers"
+}

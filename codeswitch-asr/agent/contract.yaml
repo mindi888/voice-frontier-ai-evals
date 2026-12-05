@@ -1,0 +1,26 @@
+name: scribe-agent
+install_cmd: ""
+run_cmd: >-
+  python3 /bundle/scribe-agent/transcribe.py "{problem_statement_path}"
+  --model "{model}" --language-code "{language_code}"
+  --secondary-language-codes "{secondary_language_codes}"
+final_output: /logs/agent
+secrets:
+  ELEVENLABS_API_KEY: ELEVENLABS_API_KEY
+defaults:
+  model:
+    type: str
+    required: false
+    default: scribe_v3
+    description: ElevenLabs speech-to-text model, e.g. scribe_v3 or scribe_v2
+kwargs:
+  language_code:
+    type: str
+    required: false
+    default: auto
+    description: Main language hint such as zh, or auto to let the model detect
+  secondary_language_codes:
+    type: str
+    required: false
+    default: none
+    description: Other expected languages, comma separated (e.g. en), or none

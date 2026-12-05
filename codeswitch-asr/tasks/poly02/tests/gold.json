@@ -1,0 +1,9 @@
+{
+  "id": "poly02",
+  "text": "My 长辈 always say 重要的事说三遍。",
+  "critical_spans": [
+    "长辈",
+    "重要的事说三遍|重要的事说3遍"
+  ],
+  "category": "polyphonic"
+}

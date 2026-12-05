@@ -1,0 +1,86 @@
+{
+  "language_code": "zho",
+  "language_probability": 0.7936280965805054,
+  "text": "帮我打开 Notion 里的 Springboard。",
+  "words": [
+    {
+      "text": "帮",
+      "start": 1.64,
+      "end": 1.82,
+      "type": "word",
+      "logprob": -6.747018051100895e-05
+    },
+    {
+      "text": "我",
+      "start": 1.84,
+      "end": 1.98,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": "打",
+      "start": 1.98,
+      "end": 2.1,
+      "type": "word",
+      "logprob": -4.9828242481453344e-05
+    },
+    {
+      "text": "开",
+      "start": 2.18,
+      "end": 2.4,
+      "type": "word",
+      "logprob": -4.9828242481453344e-05
+    },
+    {
+      "text": " ",
+      "start": 2.4,
+      "end": 2.44,
+      "type": "spacing",
+      "logprob": -0.0013473490253090858
+    },
+    {
+      "text": "Notion",
+      "start": 2.44,
+      "end": 2.74,
+      "type": "word",
+      "logprob": -0.0013473490253090858
+    },
+    {
+      "text": " ",
+      "start": 2.74,
+      "end": 2.8,
+      "type": "spacing",
+      "logprob": -0.0025789830833673477
+    },
+    {
+      "text": "里",
+      "start": 2.82,
+      "end": 2.92,
+      "type": "word",
+      "logprob": -0.0001454247540095821
+    },
+    {
+      "text": "的",
+      "start": 2.92,
+      "end": 3.02,
+      "type": "word",
+      "logprob": -0.0001454247540095821
+    },
+    {
+      "text": " ",
+      "start": 3.02,
+      "end": 3.06,
+      "type": "spacing",
+      "logprob": -0.21424558758735657
+    },
+    {
+      "text": "Springboard。",
+      "start": 3.08,
+      "end": 3.7,
+      "type": "word",
+      "logprob": -0.11767485013600283
+    }
+  ],
+  "transcription_id": "39OI4Ndv1WBDd05hYWbZ",
+  "audio_duration_secs": 4.224
+}

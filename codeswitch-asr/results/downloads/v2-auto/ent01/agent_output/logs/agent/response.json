@@ -1,0 +1,114 @@
+{
+  "language_code": "zho",
+  "language_probability": 0.9985225796699524,
+  "text": "你的订单号是K7Q29B，请在Friday之前确认。",
+  "words": [
+    {
+      "text": "你",
+      "start": 1.02,
+      "end": 1.14,
+      "type": "word",
+      "logprob": -1.1920858014491387e-05
+    },
+    {
+      "text": "的",
+      "start": 1.14,
+      "end": 1.28,
+      "type": "word",
+      "logprob": -1.1920858014491387e-05
+    },
+    {
+      "text": "订",
+      "start": 1.28,
+      "end": 1.44,
+      "type": "word",
+      "logprob": -0.001026103738695383
+    },
+    {
+      "text": "单",
+      "start": 1.44,
+      "end": 1.64,
+      "type": "word",
+      "logprob": -0.001026103738695383
+    },
+    {
+      "text": "号",
+      "start": 1.64,
+      "end": 1.96,
+      "type": "word",
+      "logprob": -0.00022635281493421644
+    },
+    {
+      "text": "是",
+      "start": 1.96,
+      "end": 2.38,
+      "type": "word",
+      "logprob": -3.933898824470816e-06
+    },
+    {
+      "text": "K7Q29B，",
+      "start": 2.38,
+      "end": 4.86,
+      "type": "word",
+      "logprob": -0.0008742115478688513
+    },
+    {
+      "text": "请",
+      "start": 4.86,
+      "end": 5.06,
+      "type": "word",
+      "logprob": -2.539125671319198e-05
+    },
+    {
+      "text": "在",
+      "start": 5.06,
+      "end": 5.3,
+      "type": "word",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": "Friday",
+      "start": 5.3,
+      "end": 5.7,
+      "type": "word",
+      "logprob": -0.06995823979377747
+    },
+    {
+      "text": "之",
+      "start": 5.7,
+      "end": 5.88,
+      "type": "word",
+      "logprob": -0.0008126770262606442
+    },
+    {
+      "text": "前",
+      "start": 5.9,
+      "end": 6.16,
+      "type": "word",
+      "logprob": -0.0008126770262606442
+    },
+    {
+      "text": "确",
+      "start": 6.16,
+      "end": 6.34,
+      "type": "word",
+      "logprob": -2.6464111215318553e-05
+    },
+    {
+      "text": "认",
+      "start": 6.34,
+      "end": 6.52,
+      "type": "word",
+      "logprob": -2.6464111215318553e-05
+    },
+    {
+      "text": "。",
+      "start": 6.52,
+      "end": 6.52,
+      "type": "word",
+      "logprob": -7.879423355916515e-05
+    }
+  ],
+  "transcription_id": "4CKQb3jfj1l26lk1Wbk4",
+  "audio_duration_secs": 7.2533125
+}

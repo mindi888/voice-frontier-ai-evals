@@ -1,0 +1,10 @@
+{
+  "id": "loan04",
+  "text": "把这个 PDF 发到 Slack 群里。",
+  "critical_spans": [
+    "PDF",
+    "Slack",
+    "群里"
+  ],
+  "category": "loanword-brand"
+}

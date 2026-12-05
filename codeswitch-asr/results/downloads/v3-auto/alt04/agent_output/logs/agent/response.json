@@ -1,0 +1,226 @@
+{
+  "language_code": "eng",
+  "language_probability": 0.8065861463546753,
+  "text": "我修了一个晚上，and it turns out the config file was wrong。真的气死我了。",
+  "words": [
+    {
+      "text": "我",
+      "start": 1.66,
+      "end": 1.8,
+      "type": "word",
+      "logprob": -0.007208055816590786
+    },
+    {
+      "text": "修",
+      "start": 1.8,
+      "end": 2.0,
+      "type": "word",
+      "logprob": -0.005495441146194935
+    },
+    {
+      "text": "了",
+      "start": 2.02,
+      "end": 2.18,
+      "type": "word",
+      "logprob": -0.002133119385689497
+    },
+    {
+      "text": "一",
+      "start": 2.2,
+      "end": 2.3,
+      "type": "word",
+      "logprob": -0.002133119385689497
+    },
+    {
+      "text": "个",
+      "start": 2.3,
+      "end": 2.46,
+      "type": "word",
+      "logprob": -0.002133119385689497
+    },
+    {
+      "text": "晚",
+      "start": 2.46,
+      "end": 2.6,
+      "type": "word",
+      "logprob": -0.006757739465683699
+    },
+    {
+      "text": "上",
+      "start": 2.6,
+      "end": 2.68,
+      "type": "word",
+      "logprob": -0.006757739465683699
+    },
+    {
+      "text": "，and",
+      "start": 3.02,
+      "end": 3.22,
+      "type": "word",
+      "logprob": -0.15353915886953473
+    },
+    {
+      "text": " ",
+      "start": 3.22,
+      "end": 3.26,
+      "type": "spacing",
+      "logprob": -0.005995029583573341
+    },
+    {
+      "text": "it",
+      "start": 3.26,
+      "end": 3.3,
+      "type": "word",
+      "logprob": -0.005995029583573341
+    },
+    {
+      "text": " ",
+      "start": 3.3,
+      "end": 3.34,
+      "type": "spacing",
+      "logprob": -4.625213477993384e-05
+    },
+    {
+      "text": "turns",
+      "start": 3.34,
+      "end": 3.52,
+      "type": "word",
+      "logprob": -4.625213477993384e-05
+    },
+    {
+      "text": " ",
+      "start": 3.52,
+      "end": 3.56,
+      "type": "spacing",
+      "logprob": -1.9073468138230965e-06
+    },
+    {
+      "text": "out",
+      "start": 3.56,
+      "end": 3.66,
+      "type": "word",
+      "logprob": -1.9073468138230965e-06
+    },
+    {
+      "text": " ",
+      "start": 3.66,
+      "end": 3.68,
+      "type": "spacing",
+      "logprob": -5.173549288883805e-05
+    },
+    {
+      "text": "the",
+      "start": 3.68,
+      "end": 3.74,
+      "type": "word",
+      "logprob": -5.173549288883805e-05
+    },
+    {
+      "text": " ",
+      "start": 3.74,
+      "end": 3.78,
+      "type": "spacing",
+      "logprob": -0.00035291642416268587
+    },
+    {
+      "text": "config",
+      "start": 3.78,
+      "end": 4.12,
+      "type": "word",
+      "logprob": -0.00035291642416268587
+    },
+    {
+      "text": " ",
+      "start": 4.12,
+      "end": 4.2,
+      "type": "spacing",
+      "logprob": -2.288792165927589e-05
+    },
+    {
+      "text": "file",
+      "start": 4.2,
+      "end": 4.4,
+      "type": "word",
+      "logprob": -2.288792165927589e-05
+    },
+    {
+      "text": " ",
+      "start": 4.4,
+      "end": 4.44,
+      "type": "spacing",
+      "logprob": -9.65590606938349e-06
+    },
+    {
+      "text": "was",
+      "start": 4.44,
+      "end": 4.58,
+      "type": "word",
+      "logprob": -9.65590606938349e-06
+    },
+    {
+      "text": " ",
+      "start": 4.58,
+      "end": 4.6,
+      "type": "spacing",
+      "logprob": -2.1219027985353023e-05
+    },
+    {
+      "text": "wrong。",
+      "start": 4.6,
+      "end": 4.9,
+      "type": "word",
+      "logprob": -0.03505472571729721
+    },
+    {
+      "text": "真",
+      "start": 5.68,
+      "end": 5.82,
+      "type": "word",
+      "logprob": -0.001073261140845716
+    },
+    {
+      "text": "的",
+      "start": 5.88,
+      "end": 6.1,
+      "type": "word",
+      "logprob": -0.001073261140845716
+    },
+    {
+      "text": "气",
+      "start": 6.1,
+      "end": 6.38,
+      "type": "word",
+      "logprob": -0.00027938754647038877
+    },
+    {
+      "text": "死",
+      "start": 6.44,
+      "end": 6.66,
+      "type": "word",
+      "logprob": -0.002748999046161771
+    },
+    {
+      "text": "我",
+      "start": 6.66,
+      "end": 6.82,
+      "type": "word",
+      "logprob": -6.592056161025539e-05
+    },
+    {
+      "text": "了",
+      "start": 6.82,
+      "end": 6.98,
+      "type": "word",
+      "logprob": -1.2397689715726301e-05
+    },
+    {
+      "text": "。",
+      "start": 6.98,
+      "end": 6.98,
+      "type": "word",
+      "logprob": -0.014691736549139023
+    }
+  ],
+  "transcription_id": "9nbVydByPfkd01uM0CHB",
+  "audio_duration_secs": 8.1493125
+}

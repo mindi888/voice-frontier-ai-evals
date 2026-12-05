@@ -1,0 +1,170 @@
+{
+  "language_code": "zho",
+  "language_probability": 0.4750381112098694,
+  "text": "请把钱转到 the account ending in 4417，收款人是王怡华。",
+  "words": [
+    {
+      "text": "请",
+      "start": 1.48,
+      "end": 1.48,
+      "type": "word",
+      "logprob": -0.007706789765506983
+    },
+    {
+      "text": "把",
+      "start": 1.5,
+      "end": 1.78,
+      "type": "word",
+      "logprob": -4.029192859889008e-05
+    },
+    {
+      "text": "钱",
+      "start": 1.78,
+      "end": 2.34,
+      "type": "word",
+      "logprob": -0.0004985281848348677
+    },
+    {
+      "text": "转",
+      "start": 2.34,
+      "end": 2.68,
+      "type": "word",
+      "logprob": -0.0002422039397060871
+    },
+    {
+      "text": "到",
+      "start": 2.68,
+      "end": 2.68,
+      "type": "word",
+      "logprob": -5.6980417866725475e-05
+    },
+    {
+      "text": " ",
+      "start": 2.68,
+      "end": 3.38,
+      "type": "spacing",
+      "logprob": -0.3028757870197296
+    },
+    {
+      "text": "the",
+      "start": 3.38,
+      "end": 3.46,
+      "type": "word",
+      "logprob": -0.3028757870197296
+    },
+    {
+      "text": " ",
+      "start": 3.46,
+      "end": 3.46,
+      "type": "spacing",
+      "logprob": -0.0053193699568510056
+    },
+    {
+      "text": "account",
+      "start": 3.56,
+      "end": 3.74,
+      "type": "word",
+      "logprob": -0.0053193699568510056
+    },
+    {
+      "text": " ",
+      "start": 3.74,
+      "end": 3.8,
+      "type": "spacing",
+      "logprob": -0.0008585343020968139
+    },
+    {
+      "text": "ending",
+      "start": 3.8,
+      "end": 4.1,
+      "type": "word",
+      "logprob": -0.0008585343020968139
+    },
+    {
+      "text": " ",
+      "start": 4.1,
+      "end": 4.18,
+      "type": "spacing",
+      "logprob": -4.0649541915627196e-05
+    },
+    {
+      "text": "in",
+      "start": 4.18,
+      "end": 4.38,
+      "type": "word",
+      "logprob": -4.0649541915627196e-05
+    },
+    {
+      "text": " ",
+      "start": 4.38,
+      "end": 4.5,
+      "type": "spacing",
+      "logprob": -0.0012225781101733446
+    },
+    {
+      "text": "4417，",
+      "start": 4.5,
+      "end": 5.62,
+      "type": "word",
+      "logprob": -0.0007676000474020839
+    },
+    {
+      "text": "收",
+      "start": 6.88,
+      "end": 7.36,
+      "type": "word",
+      "logprob": -0.005470544099807739
+    },
+    {
+      "text": "款",
+      "start": 7.36,
+      "end": 7.66,
+      "type": "word",
+      "logprob": -0.005470544099807739
+    },
+    {
+      "text": "人",
+      "start": 7.68,
+      "end": 8.1,
+      "type": "word",
+      "logprob": -9.536697689327411e-06
+    },
+    {
+      "text": "是",
+      "start": 8.1,
+      "end": 8.58,
+      "type": "word",
+      "logprob": -7.867782187531702e-06
+    },
+    {
+      "text": "王",
+      "start": 8.58,
+      "end": 8.82,
+      "type": "word",
+      "logprob": -0.00025018901214934886
+    },
+    {
+      "text": "怡",
+      "start": 8.82,
+      "end": 8.98,
+      "type": "word",
+      "logprob": -1.3984954357147217
+    },
+    {
+      "text": "华",
+      "start": 8.98,
+      "end": 9.24,
+      "type": "word",
+      "logprob": -0.003161553293466568
+    },
+    {
+      "text": "。",
+      "start": 9.24,
+      "end": 9.24,
+      "type": "word",
+      "logprob": -1.3232143828645349e-05
+    }
+  ],
+  "transcription_id": "mQXnVa8UZR0CWVpnqUAA",
+  "audio_duration_secs": 10.1546875
+}

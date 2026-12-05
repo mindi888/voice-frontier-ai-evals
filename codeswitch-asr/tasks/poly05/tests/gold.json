@@ -1,0 +1,9 @@
+{
+  "id": "poly05",
+  "text": "The 重庆 trip was fun, but the 背包太重了。",
+  "critical_spans": [
+    "重庆",
+    "背包太重了"
+  ],
+  "category": "polyphonic"
+}

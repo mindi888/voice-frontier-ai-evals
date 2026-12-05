@@ -1,0 +1,205 @@
+{
+  "language_code": "zho",
+  "language_probability": 0.475471556186676,
+  "text": "I told her 我今天不过去了，but tell the manager明天早上九点见。",
+  "words": [
+    {
+      "text": "I",
+      "start": 1.46,
+      "end": 1.52,
+      "type": "word",
+      "logprob": -9.65590606938349e-06
+    },
+    {
+      "text": " ",
+      "start": 1.52,
+      "end": 1.56,
+      "type": "spacing",
+      "logprob": -2.002696055569686e-05
+    },
+    {
+      "text": "told",
+      "start": 1.56,
+      "end": 1.78,
+      "type": "word",
+      "logprob": -2.002696055569686e-05
+    },
+    {
+      "text": " ",
+      "start": 1.78,
+      "end": 1.8,
+      "type": "spacing",
+      "logprob": -1.3232143828645349e-05
+    },
+    {
+      "text": "her",
+      "start": 1.8,
+      "end": 1.96,
+      "type": "word",
+      "logprob": -1.3232143828645349e-05
+    },
+    {
+      "text": " ",
+      "start": 1.96,
+      "end": 2.04,
+      "type": "spacing",
+      "logprob": -0.03444423899054527
+    },
+    {
+      "text": "我",
+      "start": 2.04,
+      "end": 2.16,
+      "type": "word",
+      "logprob": -0.03444423899054527
+    },
+    {
+      "text": "今",
+      "start": 2.16,
+      "end": 2.28,
+      "type": "word",
+      "logprob": -0.004175753798335791
+    },
+    {
+      "text": "天",
+      "start": 2.28,
+      "end": 2.46,
+      "type": "word",
+      "logprob": -0.004175753798335791
+    },
+    {
+      "text": "不",
+      "start": 2.46,
+      "end": 2.62,
+      "type": "word",
+      "logprob": -0.0005965837044641376
+    },
+    {
+      "text": "过",
+      "start": 2.64,
+      "end": 2.86,
+      "type": "word",
+      "logprob": -0.0005965837044641376
+    },
+    {
+      "text": "去",
+      "start": 2.86,
+      "end": 3.04,
+      "type": "word",
+      "logprob": -0.0013703251024708152
+    },
+    {
+      "text": "了",
+      "start": 3.04,
+      "end": 3.16,
+      "type": "word",
+      "logprob": -0.0013703251024708152
+    },
+    {
+      "text": "，but",
+      "start": 3.16,
+      "end": 3.64,
+      "type": "word",
+      "logprob": -0.0023330289113800973
+    },
+    {
+      "text": " ",
+      "start": 3.64,
+      "end": 3.68,
+      "type": "spacing",
+      "logprob": -0.47581374645233154
+    },
+    {
+      "text": "tell",
+      "start": 3.68,
+      "end": 3.8,
+      "type": "word",
+      "logprob": -0.47581374645233154
+    },
+    {
+      "text": " ",
+      "start": 3.8,
+      "end": 3.84,
+      "type": "spacing",
+      "logprob": -3.099436753473128e-06
+    },
+    {
+      "text": "the",
+      "start": 3.84,
+      "end": 3.88,
+      "type": "word",
+      "logprob": -3.099436753473128e-06
+    },
+    {
+      "text": " ",
+      "start": 3.88,
+      "end": 3.94,
+      "type": "spacing",
+      "logprob": -3.528532761265524e-05
+    },
+    {
+      "text": "manager",
+      "start": 3.94,
+      "end": 4.7,
+      "type": "word",
+      "logprob": -3.528532761265524e-05
+    },
+    {
+      "text": "明",
+      "start": 4.7,
+      "end": 4.88,
+      "type": "word",
+      "logprob": -0.47518831491470337
+    },
+    {
+      "text": "天",
+      "start": 4.88,
+      "end": 5.06,
+      "type": "word",
+      "logprob": -0.47518831491470337
+    },
+    {
+      "text": "早",
+      "start": 5.06,
+      "end": 5.28,
+      "type": "word",
+      "logprob": -0.04861094802618027
+    },
+    {
+      "text": "上",
+      "start": 5.28,
+      "end": 5.28,
+      "type": "word",
+      "logprob": -0.04861094802618027
+    },
+    {
+      "text": "九",
+      "start": 5.28,
+      "end": 5.28,
+      "type": "word",
+      "logprob": -0.0009070096421055496
+    },
+    {
+      "text": "点",
+      "start": 6.14,
+      "end": 6.14,
+      "type": "word",
+      "logprob": -6.0437283536884934e-05
+    },
+    {
+      "text": "见",
+      "start": 6.4,
+      "end": 6.66,
+      "type": "word",
+      "logprob": -0.0001958416833076626
+    },
+    {
+      "text": "。",
+      "start": 6.66,
+      "end": 6.66,
+      "type": "word",
+      "logprob": -0.00043418517452664673
+    }
+  ],
+  "transcription_id": "QDxUxZlwiONPoH6rYfDe",
+  "audio_duration_secs": 7.3813125
+}

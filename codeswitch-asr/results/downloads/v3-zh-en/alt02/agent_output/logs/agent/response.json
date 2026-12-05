@@ -1,0 +1,205 @@
+{
+  "language_code": "zho",
+  "language_probability": 1.0,
+  "text": "我们先开个会，and then we can split the work，按照上次的分工来。",
+  "words": [
+    {
+      "text": "我",
+      "start": 1.12,
+      "end": 1.2,
+      "type": "word",
+      "logprob": -0.0006269635050557554
+    },
+    {
+      "text": "们",
+      "start": 1.2,
+      "end": 1.34,
+      "type": "word",
+      "logprob": -0.0006269635050557554
+    },
+    {
+      "text": "先",
+      "start": 1.34,
+      "end": 1.54,
+      "type": "word",
+      "logprob": -1.6569954823353328e-05
+    },
+    {
+      "text": "开",
+      "start": 1.56,
+      "end": 1.74,
+      "type": "word",
+      "logprob": -9.786603914108127e-05
+    },
+    {
+      "text": "个",
+      "start": 1.74,
+      "end": 1.9,
+      "type": "word",
+      "logprob": -3.71926071238704e-05
+    },
+    {
+      "text": "会",
+      "start": 1.9,
+      "end": 2.14,
+      "type": "word",
+      "logprob": -2.3364747903542593e-05
+    },
+    {
+      "text": "，and",
+      "start": 2.14,
+      "end": 2.36,
+      "type": "word",
+      "logprob": -0.0597377298399806
+    },
+    {
+      "text": " ",
+      "start": 2.36,
+      "end": 2.38,
+      "type": "spacing",
+      "logprob": -1.537788011773955e-05
+    },
+    {
+      "text": "then",
+      "start": 2.38,
+      "end": 2.48,
+      "type": "word",
+      "logprob": -1.537788011773955e-05
+    },
+    {
+      "text": " ",
+      "start": 2.48,
+      "end": 2.52,
+      "type": "spacing",
+      "logprob": -1.8000440832111053e-05
+    },
+    {
+      "text": "we",
+      "start": 2.52,
+      "end": 2.6,
+      "type": "word",
+      "logprob": -1.8000440832111053e-05
+    },
+    {
+      "text": " ",
+      "start": 2.6,
+      "end": 2.64,
+      "type": "spacing",
+      "logprob": -0.0028666851576417685
+    },
+    {
+      "text": "can",
+      "start": 2.64,
+      "end": 2.74,
+      "type": "word",
+      "logprob": -0.0028666851576417685
+    },
+    {
+      "text": " ",
+      "start": 2.74,
+      "end": 2.8,
+      "type": "spacing",
+      "logprob": -9.417090768693015e-05
+    },
+    {
+      "text": "split",
+      "start": 2.8,
+      "end": 3.04,
+      "type": "word",
+      "logprob": -9.417090768693015e-05
+    },
+    {
+      "text": " ",
+      "start": 3.04,
+      "end": 3.08,
+      "type": "spacing",
+      "logprob": -1.0728830375228426e-06
+    },
+    {
+      "text": "the",
+      "start": 3.08,
+      "end": 3.16,
+      "type": "word",
+      "logprob": -1.0728830375228426e-06
+    },
+    {
+      "text": " ",
+      "start": 3.16,
+      "end": 3.2,
+      "type": "spacing",
+      "logprob": -1.168244216387393e-05
+    },
+    {
+      "text": "work，",
+      "start": 3.2,
+      "end": 3.66,
+      "type": "word",
+      "logprob": -0.004154159819154302
+    },
+    {
+      "text": "按",
+      "start": 3.66,
+      "end": 3.78,
+      "type": "word",
+      "logprob": -0.00025018901214934886
+    },
+    {
+      "text": "照",
+      "start": 3.78,
+      "end": 3.96,
+      "type": "word",
+      "logprob": -0.00025018901214934886
+    },
+    {
+      "text": "上",
+      "start": 3.96,
+      "end": 4.2,
+      "type": "word",
+      "logprob": -0.00011705666838679463
+    },
+    {
+      "text": "次",
+      "start": 4.2,
+      "end": 4.32,
+      "type": "word",
+      "logprob": -0.00011705666838679463
+    },
+    {
+      "text": "的",
+      "start": 4.32,
+      "end": 4.46,
+      "type": "word",
+      "logprob": -0.0011692361440509558
+    },
+    {
+      "text": "分",
+      "start": 4.46,
+      "end": 4.64,
+      "type": "word",
+      "logprob": -0.0011692361440509558
+    },
+    {
+      "text": "工",
+      "start": 4.64,
+      "end": 4.86,
+      "type": "word",
+      "logprob": -7.497983460780233e-05
+    },
+    {
+      "text": "来",
+      "start": 4.86,
+      "end": 5.08,
+      "type": "word",
+      "logprob": -2.2172682292875834e-05
+    },
+    {
+      "text": "。",
+      "start": 5.08,
+      "end": 5.08,
+      "type": "word",
+      "logprob": -0.00011789103882620111
+    }
+  ],
+  "transcription_id": "azWlcfJbBq6B3Y2Iktdo",
+  "audio_duration_secs": 6.1226875
+}

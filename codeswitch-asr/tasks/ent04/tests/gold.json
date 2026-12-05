@@ -1,0 +1,9 @@
+{
+  "id": "ent04",
+  "text": "Please email 张伟老师， his address is zhang.wei@cornell.edu.",
+  "critical_spans": [
+    "张伟",
+    "zhang.wei@cornell.edu|zhang dot wei at cornell dot edu"
+  ],
+  "category": "critical-entity"
+}

@@ -1,0 +1,184 @@
+{
+  "language_code": "zho",
+  "language_probability": 1.0,
+  "text": "这首歌的 chorus 我都会唱，but the 乐队 is new to me。",
+  "words": [
+    {
+      "text": "这",
+      "start": 1.06,
+      "end": 1.16,
+      "type": "word",
+      "logprob": -0.0007902836659923196
+    },
+    {
+      "text": "首",
+      "start": 1.18,
+      "end": 1.38,
+      "type": "word",
+      "logprob": -0.000545472139492631
+    },
+    {
+      "text": "歌",
+      "start": 1.38,
+      "end": 1.54,
+      "type": "word",
+      "logprob": -0.000545472139492631
+    },
+    {
+      "text": "的",
+      "start": 1.56,
+      "end": 1.68,
+      "type": "word",
+      "logprob": -1.5020257706055418e-05
+    },
+    {
+      "text": " ",
+      "start": 1.68,
+      "end": 1.72,
+      "type": "spacing",
+      "logprob": -0.005143979098647833
+    },
+    {
+      "text": "chorus",
+      "start": 1.72,
+      "end": 2.16,
+      "type": "word",
+      "logprob": -0.005143979098647833
+    },
+    {
+      "text": " ",
+      "start": 2.16,
+      "end": 2.24,
+      "type": "spacing",
+      "logprob": -0.0005152089870534837
+    },
+    {
+      "text": "我",
+      "start": 2.24,
+      "end": 2.36,
+      "type": "word",
+      "logprob": -0.0005152089870534837
+    },
+    {
+      "text": "都",
+      "start": 2.36,
+      "end": 2.54,
+      "type": "word",
+      "logprob": -0.0009503615438006818
+    },
+    {
+      "text": "会",
+      "start": 2.54,
+      "end": 2.74,
+      "type": "word",
+      "logprob": -0.0009503615438006818
+    },
+    {
+      "text": "唱",
+      "start": 2.74,
+      "end": 2.98,
+      "type": "word",
+      "logprob": -3.7431014789035544e-05
+    },
+    {
+      "text": "，but",
+      "start": 2.98,
+      "end": 3.34,
+      "type": "word",
+      "logprob": -0.045015195122687146
+    },
+    {
+      "text": " ",
+      "start": 3.34,
+      "end": 3.38,
+      "type": "spacing",
+      "logprob": -0.5007463097572327
+    },
+    {
+      "text": "the",
+      "start": 3.38,
+      "end": 3.5,
+      "type": "word",
+      "logprob": -0.5007463097572327
+    },
+    {
+      "text": " ",
+      "start": 3.5,
+      "end": 3.52,
+      "type": "spacing",
+      "logprob": -0.0001161031104857102
+    },
+    {
+      "text": "乐",
+      "start": 3.52,
+      "end": 3.72,
+      "type": "word",
+      "logprob": -0.0006149308173917234
+    },
+    {
+      "text": "队",
+      "start": 3.72,
+      "end": 3.82,
+      "type": "word",
+      "logprob": -0.0006149308173917234
+    },
+    {
+      "text": " ",
+      "start": 3.82,
+      "end": 4.0,
+      "type": "spacing",
+      "logprob": -0.00715159997344017
+    },
+    {
+      "text": "is",
+      "start": 4.0,
+      "end": 4.2,
+      "type": "word",
+      "logprob": -0.00715159997344017
+    },
+    {
+      "text": " ",
+      "start": 4.2,
+      "end": 4.28,
+      "type": "spacing",
+      "logprob": -0.00023457636416424066
+    },
+    {
+      "text": "new",
+      "start": 4.28,
+      "end": 4.42,
+      "type": "word",
+      "logprob": -0.00023457636416424066
+    },
+    {
+      "text": " ",
+      "start": 4.42,
+      "end": 4.46,
+      "type": "spacing",
+      "logprob": -6.9141146923357155e-06
+    },
+    {
+      "text": "to",
+      "start": 4.46,
+      "end": 4.54,
+      "type": "word",
+      "logprob": -6.9141146923357155e-06
+    },
+    {
+      "text": " ",
+      "start": 4.54,
+      "end": 4.58,
+      "type": "spacing",
+      "logprob": -0.00013028726971242577
+    },
+    {
+      "text": "me。",
+      "start": 4.58,
+      "end": 4.72,
+      "type": "word",
+      "logprob": -0.00014161048360013714
+    }
+  ],
+  "transcription_id": "l2AYj8xE9EGrumB0QLNc",
+  "audio_duration_secs": 5.824
+}

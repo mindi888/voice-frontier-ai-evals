@@ -1,0 +1,79 @@
+{
+  "language_code": "zho",
+  "language_probability": 1.0,
+  "text": "这家bank的行长很年轻。",
+  "words": [
+    {
+      "text": "这",
+      "start": 1.18,
+      "end": 1.32,
+      "type": "word",
+      "logprob": -0.0001731960946926847
+    },
+    {
+      "text": "家",
+      "start": 1.32,
+      "end": 1.56,
+      "type": "word",
+      "logprob": -0.0001731960946926847
+    },
+    {
+      "text": "bank",
+      "start": 1.56,
+      "end": 1.92,
+      "type": "word",
+      "logprob": -0.12745878100395203
+    },
+    {
+      "text": "的",
+      "start": 1.92,
+      "end": 2.04,
+      "type": "word",
+      "logprob": -4.172238186583854e-05
+    },
+    {
+      "text": "行",
+      "start": 2.04,
+      "end": 2.28,
+      "type": "word",
+      "logprob": -2.3841830625315197e-06
+    },
+    {
+      "text": "长",
+      "start": 2.28,
+      "end": 2.52,
+      "type": "word",
+      "logprob": -0.000558220490347594
+    },
+    {
+      "text": "很",
+      "start": 2.52,
+      "end": 2.7,
+      "type": "word",
+      "logprob": -7.60526381782256e-05
+    },
+    {
+      "text": "年",
+      "start": 2.7,
+      "end": 2.98,
+      "type": "word",
+      "logprob": -9.298280929215252e-06
+    },
+    {
+      "text": "轻",
+      "start": 2.98,
+      "end": 3.2,
+      "type": "word",
+      "logprob": -9.298280929215252e-06
+    },
+    {
+      "text": "。",
+      "start": 3.2,
+      "end": 3.2,
+      "type": "word",
+      "logprob": -0.0059294989332556725
+    }
+  ],
+  "transcription_id": "cxwT6nrXIQTh1g4EeTRE",
+  "audio_duration_secs": 3.8613125
+}

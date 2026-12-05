@@ -1,0 +1,191 @@
+{
+  "language_code": "zho",
+  "language_probability": 1.0,
+  "text": "可以 send me the slides，就是昨天老板改过的那个版本，before lunch？",
+  "words": [
+    {
+      "text": "可",
+      "start": 0.84,
+      "end": 0.94,
+      "type": "word",
+      "logprob": -0.6058847308158875
+    },
+    {
+      "text": "以",
+      "start": 0.94,
+      "end": 1.04,
+      "type": "word",
+      "logprob": -0.6058847308158875
+    },
+    {
+      "text": " ",
+      "start": 1.04,
+      "end": 1.08,
+      "type": "spacing",
+      "logprob": -0.3114214539527893
+    },
+    {
+      "text": "send",
+      "start": 1.08,
+      "end": 1.2,
+      "type": "word",
+      "logprob": -0.3114214539527893
+    },
+    {
+      "text": " ",
+      "start": 1.2,
+      "end": 1.24,
+      "type": "spacing",
+      "logprob": -0.014445018023252487
+    },
+    {
+      "text": "me",
+      "start": 1.24,
+      "end": 1.32,
+      "type": "word",
+      "logprob": -0.014445018023252487
+    },
+    {
+      "text": " ",
+      "start": 1.32,
+      "end": 1.36,
+      "type": "spacing",
+      "logprob": -0.01332838274538517
+    },
+    {
+      "text": "the",
+      "start": 1.36,
+      "end": 1.42,
+      "type": "word",
+      "logprob": -0.01332838274538517
+    },
+    {
+      "text": " ",
+      "start": 1.42,
+      "end": 1.5,
+      "type": "spacing",
+      "logprob": -0.00036113892565481365
+    },
+    {
+      "text": "slides，",
+      "start": 1.5,
+      "end": 2.2,
+      "type": "word",
+      "logprob": -0.006787087743370128
+    },
+    {
+      "text": "就",
+      "start": 2.22,
+      "end": 2.38,
+      "type": "word",
+      "logprob": -0.04890137538313866
+    },
+    {
+      "text": "是",
+      "start": 2.38,
+      "end": 2.56,
+      "type": "word",
+      "logprob": -0.04890137538313866
+    },
+    {
+      "text": "昨",
+      "start": 2.56,
+      "end": 2.76,
+      "type": "word",
+      "logprob": -0.0001399419124936685
+    },
+    {
+      "text": "天",
+      "start": 2.76,
+      "end": 3.04,
+      "type": "word",
+      "logprob": -0.0001399419124936685
+    },
+    {
+      "text": "老",
+      "start": 3.04,
+      "end": 3.32,
+      "type": "word",
+      "logprob": -0.00028713393840007484
+    },
+    {
+      "text": "板",
+      "start": 3.32,
+      "end": 3.7,
+      "type": "word",
+      "logprob": -0.00028713393840007484
+    },
+    {
+      "text": "改",
+      "start": 3.7,
+      "end": 3.96,
+      "type": "word",
+      "logprob": -0.00014399446081370115
+    },
+    {
+      "text": "过",
+      "start": 3.98,
+      "end": 4.14,
+      "type": "word",
+      "logprob": -0.0006474544061347842
+    },
+    {
+      "text": "的",
+      "start": 4.14,
+      "end": 4.24,
+      "type": "word",
+      "logprob": -0.0006474544061347842
+    },
+    {
+      "text": "那",
+      "start": 4.24,
+      "end": 4.32,
+      "type": "word",
+      "logprob": -5.495397272170521e-05
+    },
+    {
+      "text": "个",
+      "start": 4.32,
+      "end": 4.46,
+      "type": "word",
+      "logprob": -5.495397272170521e-05
+    },
+    {
+      "text": "版",
+      "start": 4.46,
+      "end": 4.68,
+      "type": "word",
+      "logprob": -0.00014327930693980306
+    },
+    {
+      "text": "本",
+      "start": 4.68,
+      "end": 4.88,
+      "type": "word",
+      "logprob": -0.00014327930693980306
+    },
+    {
+      "text": "，before",
+      "start": 4.9,
+      "end": 5.26,
+      "type": "word",
+      "logprob": -0.14465301696743285
+    },
+    {
+      "text": " ",
+      "start": 5.26,
+      "end": 5.32,
+      "type": "spacing",
+      "logprob": -0.0002494739310350269
+    },
+    {
+      "text": "lunch？",
+      "start": 5.32,
+      "end": 5.7,
+      "type": "word",
+      "logprob": -0.03803624351955174
+    }
+  ],
+  "transcription_id": "vrjQCXkh0xfkBGNWZZMU",
+  "audio_duration_secs": 6.6133125
+}

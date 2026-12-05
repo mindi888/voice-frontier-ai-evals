@@ -1,0 +1,170 @@
+{
+  "language_code": "eng",
+  "language_probability": 0.9579549431800842,
+  "text": "We should try Hai Di Lao this weekend, the one near Falasheng.",
+  "words": [
+    {
+      "text": "We",
+      "start": 1.06,
+      "end": 1.14,
+      "type": "word",
+      "logprob": -5.245195097813848e-06
+    },
+    {
+      "text": " ",
+      "start": 1.14,
+      "end": 1.18,
+      "type": "spacing",
+      "logprob": -2.3841855067985307e-07
+    },
+    {
+      "text": "should",
+      "start": 1.18,
+      "end": 1.32,
+      "type": "word",
+      "logprob": -2.3841855067985307e-07
+    },
+    {
+      "text": " ",
+      "start": 1.32,
+      "end": 1.38,
+      "type": "spacing",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": "try",
+      "start": 1.38,
+      "end": 1.72,
+      "type": "word",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": " ",
+      "start": 1.72,
+      "end": 1.86,
+      "type": "spacing",
+      "logprob": -0.4880252778530121
+    },
+    {
+      "text": "Hai",
+      "start": 1.86,
+      "end": 1.98,
+      "type": "word",
+      "logprob": -0.4880252778530121
+    },
+    {
+      "text": " ",
+      "start": 1.98,
+      "end": 2.04,
+      "type": "spacing",
+      "logprob": -0.054718781262636185
+    },
+    {
+      "text": "Di",
+      "start": 2.04,
+      "end": 2.14,
+      "type": "word",
+      "logprob": -0.054718781262636185
+    },
+    {
+      "text": " ",
+      "start": 2.14,
+      "end": 2.2,
+      "type": "spacing",
+      "logprob": -0.015818467363715172
+    },
+    {
+      "text": "Lao",
+      "start": 2.2,
+      "end": 2.38,
+      "type": "word",
+      "logprob": -0.015818467363715172
+    },
+    {
+      "text": " ",
+      "start": 2.38,
+      "end": 2.42,
+      "type": "spacing",
+      "logprob": -1.4305104514278355e-06
+    },
+    {
+      "text": "this",
+      "start": 2.42,
+      "end": 2.6,
+      "type": "word",
+      "logprob": -1.4305104514278355e-06
+    },
+    {
+      "text": " ",
+      "start": 2.6,
+      "end": 2.66,
+      "type": "spacing",
+      "logprob": -2.3841855067985307e-07
+    },
+    {
+      "text": "weekend,",
+      "start": 2.66,
+      "end": 3.08,
+      "type": "word",
+      "logprob": -0.0023607430048038225
+    },
+    {
+      "text": " ",
+      "start": 3.08,
+      "end": 3.36,
+      "type": "spacing",
+      "logprob": -3.814624506048858e-05
+    },
+    {
+      "text": "the",
+      "start": 3.36,
+      "end": 3.46,
+      "type": "word",
+      "logprob": -3.814624506048858e-05
+    },
+    {
+      "text": " ",
+      "start": 3.46,
+      "end": 3.52,
+      "type": "spacing",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": "one",
+      "start": 3.52,
+      "end": 3.68,
+      "type": "word",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": " ",
+      "start": 3.68,
+      "end": 3.74,
+      "type": "spacing",
+      "logprob": -6.079655122448457e-06
+    },
+    {
+      "text": "near",
+      "start": 3.74,
+      "end": 3.9,
+      "type": "word",
+      "logprob": -6.079655122448457e-06
+    },
+    {
+      "text": " ",
+      "start": 3.9,
+      "end": 3.98,
+      "type": "spacing",
+      "logprob": -0.945954442024231
+    },
+    {
+      "text": "Falasheng.",
+      "start": 3.98,
+      "end": 4.62,
+      "type": "word",
+      "logprob": -0.5176292906049639
+    }
+  ],
+  "transcription_id": "LTJ3w9OkxnPq6j8FvMmO",
+  "audio_duration_secs": 5.5466875
+}

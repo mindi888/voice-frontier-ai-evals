@@ -1,0 +1,31 @@
+id,text,critical_spans,category,reader_note
+alt01,"I told her 我今天不过去了， but tell the manager 明天早上九点见。",不过去了;manager;明天早上九点|明天早上9点,alternational,
+alt02,"我们先开个会， and then we can split the work 按照上次的分工来。",先开个会;split the work;按照上次的分工,alternational,
+alt03,"Can you send me the slides, 就是昨天老板改过的那个版本， before lunch?",slides;昨天老板改过的;before lunch,alternational,
+alt04,"我修了一个晚上， and it turns out the config file was wrong, 真的气死我了。",修了一个晚上;config file;气死我了,alternational,
+alt05,"My mom keeps asking 你什么时候回家过年， and I honestly don't know what to tell her.",my mom;你什么时候回家过年;don't know,alternational,
+ent01,"你的订单号是 K7Q29B, 请在 Friday 之前确认。",K7Q29B;Friday;确认,critical-entity,Read the code as letters and digits in English.
+ent02,"Your flight is CA981, 在二十三号登机口登机， boarding at 7:40.",CA981|C A nine eight one;二十三号|23号;7:40|seven forty,critical-entity,"Say: C A nine eight one, boarding at seven forty."
+ent03,"请把钱转到 the account ending in 4417, 收款人是王丽华。",ending in 4417|ending in four four one seven;王丽华,critical-entity,Read 4417 as four-four-one-seven in English.
+ent04,"Please email 张伟老师， his address is zhang.wei@cornell.edu.",张伟;zhang.wei@cornell.edu|zhang dot wei at cornell dot edu,critical-entity,Say: zhang dot wei at cornell dot edu.
+ent05,"我的验证码是 8315, 你帮我输一下。",8315|eight three one five;帮我输一下,critical-entity,Read 8315 as eight-three-one-five in English.
+num01,我要三份，不是thirty。,三份|3份;不是thirty|不是30,numbers,
+num02,"The meeting moved to 下午三点半， room 402.",下午三点半|下午3点半|下午3:30;room 402|room four oh two|room four zero two,numbers,
+num03,"这个月的房租是 fourteen hundred dollars, 比上个月多了一百五。",fourteen hundred|1400|1.4k;一百五|150,numbers,
+num04,"Take 两片， every eight hours, 饭后吃。",两片|2片;every eight hours|every 8 hours;饭后,numbers,
+num05,"我们组一共 fifteen people, 但是只来了九个。",fifteen people|15 people;九个|9个,numbers,
+hom01,he said他是对的。,he said;他是对的,near-homophone,
+hom02,你先 check 一下 email 再说。,check;email,near-homophone,
+hom03,这个 case 我们明天再 follow up。,case;follow up|followup,near-homophone,
+hom04,我们 share 一下屏幕吧。,share;屏幕,near-homophone,
+hom05,老师说这个 deadline 不能再 push 了。,deadline;push,near-homophone,
+loan01,帮我打开 Notion 里的 sprint board。,Notion;sprint board,loanword-brand,
+loan02,"Order me a 珍珠奶茶 from 喜茶， less ice.",珍珠奶茶;喜茶;less ice,loanword-brand,
+loan03,我在 Spotify 上听到一首歌，是 Taylor Swift 唱的。,Spotify;Taylor Swift;一首歌,loanword-brand,
+loan04,把这个 PDF 发到 Slack 群里。,PDF;Slack;群里,loanword-brand,
+loan05,"We should try 海底捞 this weekend, the one near 法拉盛。",海底捞;this weekend;法拉盛,loanword-brand,法拉盛 = fǎ lā shèng
+poly01,这家 bank 的行长很年轻。,bank;行长,polyphonic,行长 = hángzhǎng
+poly02,My 长辈 always say 重要的事说三遍。,长辈;重要的事说三遍|重要的事说3遍,polyphonic,
+poly03,"I haven’t 还你钱， 真的很sorry.",还你钱;sorry,polyphonic,
+poly04,"这首歌的 chorus 我都会唱， but the 乐队 is new to me.",chorus;乐队,polyphonic,
+poly05,"The 重庆 trip was fun, but the 背包太重了。",重庆;背包太重了,polyphonic,

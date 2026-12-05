@@ -1,0 +1,9 @@
+{
+  "id": "num01",
+  "text": "我要三份，不是thirty。",
+  "critical_spans": [
+    "三份|3份",
+    "不是thirty|不是30"
+  ],
+  "category": "numbers"
+}

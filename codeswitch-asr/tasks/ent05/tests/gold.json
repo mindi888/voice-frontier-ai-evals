@@ -1,0 +1,9 @@
+{
+  "id": "ent05",
+  "text": "我的验证码是 8315, 你帮我输一下。",
+  "critical_spans": [
+    "8315|eight three one five",
+    "帮我输一下"
+  ],
+  "category": "critical-entity"
+}

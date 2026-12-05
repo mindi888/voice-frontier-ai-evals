@@ -1,0 +1,114 @@
+{
+  "language_code": "zho",
+  "language_probability": 0.34539252519607544,
+  "text": "Take Nan Pian every 8 hours，饭后吃。",
+  "words": [
+    {
+      "text": "Take",
+      "start": 1.32,
+      "end": 1.54,
+      "type": "word",
+      "logprob": -0.0021346656139940023
+    },
+    {
+      "text": " ",
+      "start": 1.54,
+      "end": 1.62,
+      "type": "spacing",
+      "logprob": -0.6529070734977722
+    },
+    {
+      "text": "Nan",
+      "start": 1.62,
+      "end": 1.82,
+      "type": "word",
+      "logprob": -0.6529070734977722
+    },
+    {
+      "text": " ",
+      "start": 1.82,
+      "end": 1.9,
+      "type": "spacing",
+      "logprob": -1.560680866241455
+    },
+    {
+      "text": "Pian",
+      "start": 1.9,
+      "end": 2.2,
+      "type": "word",
+      "logprob": -1.560680866241455
+    },
+    {
+      "text": " ",
+      "start": 2.2,
+      "end": 2.42,
+      "type": "spacing",
+      "logprob": -0.0017733338754624128
+    },
+    {
+      "text": "every",
+      "start": 2.42,
+      "end": 2.76,
+      "type": "word",
+      "logprob": -0.0017733338754624128
+    },
+    {
+      "text": " ",
+      "start": 2.76,
+      "end": 2.78,
+      "type": "spacing",
+      "logprob": -0.021962519735097885
+    },
+    {
+      "text": "8",
+      "start": 2.78,
+      "end": 2.78,
+      "type": "word",
+      "logprob": -7.807903602952138e-05
+    },
+    {
+      "text": " ",
+      "start": 2.78,
+      "end": 2.9,
+      "type": "spacing",
+      "logprob": -0.00018094333063345402
+    },
+    {
+      "text": "hours，",
+      "start": 2.9,
+      "end": 3.88,
+      "type": "word",
+      "logprob": -0.11187433825640862
+    },
+    {
+      "text": "饭",
+      "start": 3.88,
+      "end": 4.019,
+      "type": "word",
+      "logprob": -0.023430965840816498
+    },
+    {
+      "text": "后",
+      "start": 4.14,
+      "end": 4.4,
+      "type": "word",
+      "logprob": -0.00025018901214934886
+    },
+    {
+      "text": "吃",
+      "start": 4.46,
+      "end": 4.64,
+      "type": "word",
+      "logprob": -0.00013529339048545808
+    },
+    {
+      "text": "。",
+      "start": 4.64,
+      "end": 4.64,
+      "type": "word",
+      "logprob": -2.7656173188006505e-05
+    }
+  ],
+  "transcription_id": "g43sQsnheAC50lKWiIPz",
+  "audio_duration_secs": 5.3973125
+}

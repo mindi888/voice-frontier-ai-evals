@@ -1,0 +1,9 @@
+{
+  "id": "ent03",
+  "text": "请把钱转到 the account ending in 4417, 收款人是王丽华。",
+  "critical_spans": [
+    "ending in 4417|ending in four four one seven",
+    "王丽华"
+  ],
+  "category": "critical-entity"
+}

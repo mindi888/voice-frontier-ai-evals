@@ -1,0 +1,114 @@
+{
+  "language_code": "zho",
+  "language_probability": 1.0,
+  "text": "这个月的房租是$1400，比上个月多了150。",
+  "words": [
+    {
+      "text": "这",
+      "start": 1.06,
+      "end": 1.14,
+      "type": "word",
+      "logprob": -1.0013530300057027e-05
+    },
+    {
+      "text": "个",
+      "start": 1.14,
+      "end": 1.28,
+      "type": "word",
+      "logprob": -1.0013530300057027e-05
+    },
+    {
+      "text": "月",
+      "start": 1.28,
+      "end": 1.46,
+      "type": "word",
+      "logprob": -3.266281055402942e-05
+    },
+    {
+      "text": "的",
+      "start": 1.46,
+      "end": 1.6,
+      "type": "word",
+      "logprob": -3.266281055402942e-05
+    },
+    {
+      "text": "房",
+      "start": 1.6,
+      "end": 1.88,
+      "type": "word",
+      "logprob": -1.9073468138230965e-06
+    },
+    {
+      "text": "租",
+      "start": 1.88,
+      "end": 2.14,
+      "type": "word",
+      "logprob": -5.960462772236497e-07
+    },
+    {
+      "text": "是",
+      "start": 2.14,
+      "end": 2.14,
+      "type": "word",
+      "logprob": -1.2159273865108844e-05
+    },
+    {
+      "text": "$1400，",
+      "start": 2.14,
+      "end": 3.82,
+      "type": "word",
+      "logprob": -0.11368126067895783
+    },
+    {
+      "text": "比",
+      "start": 3.82,
+      "end": 4.019,
+      "type": "word",
+      "logprob": -2.9444261599564925e-05
+    },
+    {
+      "text": "上",
+      "start": 4.04,
+      "end": 4.22,
+      "type": "word",
+      "logprob": -2.9802276912960224e-06
+    },
+    {
+      "text": "个",
+      "start": 4.22,
+      "end": 4.32,
+      "type": "word",
+      "logprob": -0.0005003153928555548
+    },
+    {
+      "text": "月",
+      "start": 4.32,
+      "end": 4.5,
+      "type": "word",
+      "logprob": -0.0005003153928555548
+    },
+    {
+      "text": "多",
+      "start": 4.5,
+      "end": 4.66,
+      "type": "word",
+      "logprob": -0.0013625870924443007
+    },
+    {
+      "text": "了",
+      "start": 4.66,
+      "end": 4.78,
+      "type": "word",
+      "logprob": -0.0013625870924443007
+    },
+    {
+      "text": "150。",
+      "start": 4.78,
+      "end": 5.26,
+      "type": "word",
+      "logprob": -0.0005675242964002791
+    }
+  ],
+  "transcription_id": "dQlordj63T5ZEc3f7ZDA",
+  "audio_duration_secs": 6.08
+}

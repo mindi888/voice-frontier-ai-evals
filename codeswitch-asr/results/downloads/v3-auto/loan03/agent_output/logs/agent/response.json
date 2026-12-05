@@ -1,0 +1,156 @@
+{
+  "language_code": "zho",
+  "language_probability": 0.9977924227714539,
+  "text": "我在 Spotify 上听到一首歌，是 Taylor Swift 唱的。",
+  "words": [
+    {
+      "text": "我",
+      "start": 1.1,
+      "end": 1.2,
+      "type": "word",
+      "logprob": -0.0003904534096363932
+    },
+    {
+      "text": "在",
+      "start": 1.2,
+      "end": 1.36,
+      "type": "word",
+      "logprob": -0.0003904534096363932
+    },
+    {
+      "text": " ",
+      "start": 1.36,
+      "end": 1.38,
+      "type": "spacing",
+      "logprob": -0.007029090076684952
+    },
+    {
+      "text": "Spotify",
+      "start": 1.38,
+      "end": 1.88,
+      "type": "word",
+      "logprob": -0.007029090076684952
+    },
+    {
+      "text": " ",
+      "start": 1.88,
+      "end": 1.96,
+      "type": "spacing",
+      "logprob": -0.0031587013509124517
+    },
+    {
+      "text": "上",
+      "start": 1.98,
+      "end": 2.28,
+      "type": "word",
+      "logprob": -0.0031587013509124517
+    },
+    {
+      "text": "听",
+      "start": 2.28,
+      "end": 2.48,
+      "type": "word",
+      "logprob": -0.0009632238652557135
+    },
+    {
+      "text": "到",
+      "start": 2.48,
+      "end": 2.84,
+      "type": "word",
+      "logprob": -0.0009632238652557135
+    },
+    {
+      "text": "一",
+      "start": 2.84,
+      "end": 2.98,
+      "type": "word",
+      "logprob": -0.5312240123748779
+    },
+    {
+      "text": "首",
+      "start": 2.98,
+      "end": 3.24,
+      "type": "word",
+      "logprob": -0.00021896349790040404
+    },
+    {
+      "text": "歌",
+      "start": 3.24,
+      "end": 3.44,
+      "type": "word",
+      "logprob": -0.00021896349790040404
+    },
+    {
+      "text": "，",
+      "start": 3.52,
+      "end": 3.56,
+      "type": "word",
+      "logprob": -0.00976039469242096
+    },
+    {
+      "text": "是",
+      "start": 3.56,
+      "end": 3.76,
+      "type": "word",
+      "logprob": -2.7418097943154862e-06
+    },
+    {
+      "text": " ",
+      "start": 3.76,
+      "end": 3.8,
+      "type": "spacing",
+      "logprob": -0.005244426429271698
+    },
+    {
+      "text": "Taylor",
+      "start": 3.8,
+      "end": 4.04,
+      "type": "word",
+      "logprob": -0.005244426429271698
+    },
+    {
+      "text": " ",
+      "start": 4.04,
+      "end": 4.12,
+      "type": "spacing",
+      "logprob": -0.00011467275908216834
+    },
+    {
+      "text": "Swift",
+      "start": 4.12,
+      "end": 4.36,
+      "type": "word",
+      "logprob": -0.00011467275908216834
+    },
+    {
+      "text": " ",
+      "start": 4.36,
+      "end": 4.5,
+      "type": "spacing",
+      "logprob": -0.00020966715237591416
+    },
+    {
+      "text": "唱",
+      "start": 4.5,
+      "end": 4.68,
+      "type": "word",
+      "logprob": -0.00011097769311163574
+    },
+    {
+      "text": "的",
+      "start": 4.68,
+      "end": 4.78,
+      "type": "word",
+      "logprob": -1.311301275563892e-06
+    },
+    {
+      "text": "。",
+      "start": 4.78,
+      "end": 4.78,
+      "type": "word",
+      "logprob": -7.462222856702283e-05
+    }
+  ],
+  "transcription_id": "fwfizd65bK38Jhntx45B",
+  "audio_duration_secs": 5.504
+}

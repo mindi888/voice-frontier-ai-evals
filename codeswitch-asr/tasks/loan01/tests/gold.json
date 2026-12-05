@@ -1,0 +1,9 @@
+{
+  "id": "loan01",
+  "text": "帮我打开 Notion 里的 sprint board。",
+  "critical_spans": [
+    "Notion",
+    "sprint board"
+  ],
+  "category": "loanword-brand"
+}

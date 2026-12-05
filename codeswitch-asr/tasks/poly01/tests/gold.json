@@ -1,0 +1,9 @@
+{
+  "id": "poly01",
+  "text": "这家 bank 的行长很年轻。",
+  "critical_spans": [
+    "bank",
+    "行长"
+  ],
+  "category": "polyphonic"
+}

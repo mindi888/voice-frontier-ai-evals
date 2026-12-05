@@ -1,0 +1,11 @@
+{
+  "reward": {
+    "unit": "fraction"
+  },
+  "mer": {
+    "unit": "fraction"
+  },
+  "switch_point_acc": {
+    "unit": "fraction"
+  }
+}

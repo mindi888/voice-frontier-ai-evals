@@ -1,0 +1,10 @@
+{
+  "id": "loan05",
+  "text": "We should try 海底捞 this weekend, the one near 法拉盛。",
+  "critical_spans": [
+    "海底捞",
+    "this weekend",
+    "法拉盛"
+  ],
+  "category": "loanword-brand"
+}

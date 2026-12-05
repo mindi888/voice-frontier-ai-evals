@@ -1,0 +1,170 @@
+{
+  "language_code": "zho",
+  "language_probability": 1.0,
+  "text": "We should try海底捞 this weekend， the one near 法拉盛。",
+  "words": [
+    {
+      "text": "We",
+      "start": 1.06,
+      "end": 1.14,
+      "type": "word",
+      "logprob": -0.00022706791060045362
+    },
+    {
+      "text": " ",
+      "start": 1.14,
+      "end": 1.18,
+      "type": "spacing",
+      "logprob": -3.766942609217949e-05
+    },
+    {
+      "text": "should",
+      "start": 1.18,
+      "end": 1.32,
+      "type": "word",
+      "logprob": -3.766942609217949e-05
+    },
+    {
+      "text": " ",
+      "start": 1.32,
+      "end": 1.38,
+      "type": "spacing",
+      "logprob": -4.434487345861271e-05
+    },
+    {
+      "text": "try",
+      "start": 1.38,
+      "end": 1.86,
+      "type": "word",
+      "logprob": -4.434487345861271e-05
+    },
+    {
+      "text": "海",
+      "start": 1.86,
+      "end": 2.06,
+      "type": "word",
+      "logprob": -0.29253387451171875
+    },
+    {
+      "text": "底",
+      "start": 2.06,
+      "end": 2.2,
+      "type": "word",
+      "logprob": -0.29253387451171875
+    },
+    {
+      "text": "捞",
+      "start": 2.2,
+      "end": 2.38,
+      "type": "word",
+      "logprob": -0.007575474679470062
+    },
+    {
+      "text": " ",
+      "start": 2.38,
+      "end": 2.42,
+      "type": "spacing",
+      "logprob": -0.029110655188560486
+    },
+    {
+      "text": "this",
+      "start": 2.42,
+      "end": 2.6,
+      "type": "word",
+      "logprob": -0.029110655188560486
+    },
+    {
+      "text": " ",
+      "start": 2.6,
+      "end": 2.64,
+      "type": "spacing",
+      "logprob": -4.732496745418757e-05
+    },
+    {
+      "text": "weekend，",
+      "start": 2.64,
+      "end": 3.32,
+      "type": "word",
+      "logprob": -0.00836153882301005
+    },
+    {
+      "text": " ",
+      "start": 3.32,
+      "end": 3.36,
+      "type": "spacing",
+      "logprob": -0.703637957572937
+    },
+    {
+      "text": "the",
+      "start": 3.36,
+      "end": 3.46,
+      "type": "word",
+      "logprob": -0.703637957572937
+    },
+    {
+      "text": " ",
+      "start": 3.46,
+      "end": 3.52,
+      "type": "spacing",
+      "logprob": -4.684815212385729e-05
+    },
+    {
+      "text": "one",
+      "start": 3.52,
+      "end": 3.66,
+      "type": "word",
+      "logprob": -4.684815212385729e-05
+    },
+    {
+      "text": " ",
+      "start": 3.66,
+      "end": 3.72,
+      "type": "spacing",
+      "logprob": -0.009957049041986465
+    },
+    {
+      "text": "near",
+      "start": 3.72,
+      "end": 3.9,
+      "type": "word",
+      "logprob": -0.009957049041986465
+    },
+    {
+      "text": " ",
+      "start": 3.9,
+      "end": 4.0,
+      "type": "spacing",
+      "logprob": -0.06547355651855469
+    },
+    {
+      "text": "法",
+      "start": 4.0,
+      "end": 4.16,
+      "type": "word",
+      "logprob": -0.06547355651855469
+    },
+    {
+      "text": "拉",
+      "start": 4.16,
+      "end": 4.36,
+      "type": "word",
+      "logprob": -0.0017658369615674019
+    },
+    {
+      "text": "盛",
+      "start": 4.38,
+      "end": 4.62,
+      "type": "word",
+      "logprob": -0.10136339068412781
+    },
+    {
+      "text": "。",
+      "start": 4.62,
+      "end": 4.62,
+      "type": "word",
+      "logprob": -0.0009297577198594809
+    }
+  ],
+  "transcription_id": "Ic5VAfREqIsGXLOulI6A",
+  "audio_duration_secs": 5.5466875
+}

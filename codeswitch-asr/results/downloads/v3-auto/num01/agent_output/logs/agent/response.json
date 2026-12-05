@@ -1,0 +1,65 @@
+{
+  "language_code": "zho",
+  "language_probability": 0.99915611743927,
+  "text": "我要3 phone，不是30。",
+  "words": [
+    {
+      "text": "我",
+      "start": 1.36,
+      "end": 1.48,
+      "type": "word",
+      "logprob": -0.001968114636838436
+    },
+    {
+      "text": "要",
+      "start": 1.48,
+      "end": 1.74,
+      "type": "word",
+      "logprob": -0.001968114636838436
+    },
+    {
+      "text": "3",
+      "start": 1.76,
+      "end": 1.96,
+      "type": "word",
+      "logprob": -0.2766038775444031
+    },
+    {
+      "text": " ",
+      "start": 1.96,
+      "end": 2.04,
+      "type": "spacing",
+      "logprob": -0.14666996896266937
+    },
+    {
+      "text": "phone，",
+      "start": 2.06,
+      "end": 2.4,
+      "type": "word",
+      "logprob": -0.12321012304164469
+    },
+    {
+      "text": "不",
+      "start": 2.42,
+      "end": 2.56,
+      "type": "word",
+      "logprob": -0.00016711745411157608
+    },
+    {
+      "text": "是",
+      "start": 2.56,
+      "end": 2.74,
+      "type": "word",
+      "logprob": -0.00016711745411157608
+    },
+    {
+      "text": "30。",
+      "start": 2.74,
+      "end": 3.08,
+      "type": "word",
+      "logprob": -0.1967421089987814
+    }
+  ],
+  "transcription_id": "hKXomQTIc4KNJiV0b8Mp",
+  "audio_duration_secs": 4.1813125
+}

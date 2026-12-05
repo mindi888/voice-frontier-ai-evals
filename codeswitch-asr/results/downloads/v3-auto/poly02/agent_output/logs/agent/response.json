@@ -1,0 +1,121 @@
+{
+  "language_code": "zho",
+  "language_probability": 0.9698320627212524,
+  "text": "My 长辈 always say，重要的事说三遍。",
+  "words": [
+    {
+      "text": "My",
+      "start": 1.42,
+      "end": 1.66,
+      "type": "word",
+      "logprob": -0.0011524471919983625
+    },
+    {
+      "text": " ",
+      "start": 1.66,
+      "end": 1.7,
+      "type": "spacing",
+      "logprob": -0.1285995990037918
+    },
+    {
+      "text": "长",
+      "start": 1.7,
+      "end": 1.94,
+      "type": "word",
+      "logprob": -0.1285995990037918
+    },
+    {
+      "text": "辈",
+      "start": 1.94,
+      "end": 2.12,
+      "type": "word",
+      "logprob": -0.00020346954988781363
+    },
+    {
+      "text": " ",
+      "start": 2.12,
+      "end": 2.16,
+      "type": "spacing",
+      "logprob": -0.007904676720499992
+    },
+    {
+      "text": "always",
+      "start": 2.16,
+      "end": 2.52,
+      "type": "word",
+      "logprob": -0.007904676720499992
+    },
+    {
+      "text": " ",
+      "start": 2.52,
+      "end": 2.58,
+      "type": "spacing",
+      "logprob": -0.0006690170848742127
+    },
+    {
+      "text": "say，",
+      "start": 2.58,
+      "end": 3.02,
+      "type": "word",
+      "logprob": -0.08517781991395168
+    },
+    {
+      "text": "重",
+      "start": 3.02,
+      "end": 3.22,
+      "type": "word",
+      "logprob": -0.0013013951247557998
+    },
+    {
+      "text": "要",
+      "start": 3.22,
+      "end": 3.4,
+      "type": "word",
+      "logprob": -0.0013013951247557998
+    },
+    {
+      "text": "的",
+      "start": 3.4,
+      "end": 3.58,
+      "type": "word",
+      "logprob": -0.0013013951247557998
+    },
+    {
+      "text": "事",
+      "start": 3.58,
+      "end": 3.92,
+      "type": "word",
+      "logprob": -2.3364747903542593e-05
+    },
+    {
+      "text": "说",
+      "start": 3.92,
+      "end": 4.24,
+      "type": "word",
+      "logprob": -0.00013004888023715466
+    },
+    {
+      "text": "三",
+      "start": 4.24,
+      "end": 4.5,
+      "type": "word",
+      "logprob": -0.3935493528842926
+    },
+    {
+      "text": "遍",
+      "start": 4.5,
+      "end": 4.68,
+      "type": "word",
+      "logprob": -5.304672595229931e-05
+    },
+    {
+      "text": "。",
+      "start": 4.68,
+      "end": 4.68,
+      "type": "word",
+      "logprob": -1.9311717551317997e-05
+    }
+  ],
+  "transcription_id": "krAmloBnqUFmvfdBG9jr",
+  "audio_duration_secs": 5.4826875
+}

@@ -1,0 +1,128 @@
+{
+  "language_code": "eng",
+  "language_probability": 0.928215742111206,
+  "text": "The meeting moved to Xiawu Sandian Ban, room 402.",
+  "words": [
+    {
+      "text": "The",
+      "start": 1.14,
+      "end": 1.26,
+      "type": "word",
+      "logprob": -7.152555099310121e-07
+    },
+    {
+      "text": " ",
+      "start": 1.26,
+      "end": 1.32,
+      "type": "spacing",
+      "logprob": -2.9802276912960224e-06
+    },
+    {
+      "text": "meeting",
+      "start": 1.32,
+      "end": 1.6,
+      "type": "word",
+      "logprob": -2.9802276912960224e-06
+    },
+    {
+      "text": " ",
+      "start": 1.6,
+      "end": 1.66,
+      "type": "spacing",
+      "logprob": -0.003141945693641901
+    },
+    {
+      "text": "moved",
+      "start": 1.66,
+      "end": 1.84,
+      "type": "word",
+      "logprob": -0.003141945693641901
+    },
+    {
+      "text": " ",
+      "start": 1.84,
+      "end": 1.9,
+      "type": "spacing",
+      "logprob": -5.960462772236497e-07
+    },
+    {
+      "text": "to",
+      "start": 1.9,
+      "end": 2.04,
+      "type": "word",
+      "logprob": -5.960462772236497e-07
+    },
+    {
+      "text": " ",
+      "start": 2.04,
+      "end": 2.2,
+      "type": "spacing",
+      "logprob": -0.4460819363594055
+    },
+    {
+      "text": "Xiawu",
+      "start": 2.2,
+      "end": 2.6,
+      "type": "word",
+      "logprob": -0.4092228651046753
+    },
+    {
+      "text": " ",
+      "start": 2.6,
+      "end": 2.68,
+      "type": "spacing",
+      "logprob": -0.4936099052429199
+    },
+    {
+      "text": "Sandian",
+      "start": 2.68,
+      "end": 3.06,
+      "type": "word",
+      "logprob": -0.28697360519851955
+    },
+    {
+      "text": " ",
+      "start": 3.06,
+      "end": 3.14,
+      "type": "spacing",
+      "logprob": -0.6164316534996033
+    },
+    {
+      "text": "Ban,",
+      "start": 3.14,
+      "end": 3.38,
+      "type": "word",
+      "logprob": -0.4629493716638535
+    },
+    {
+      "text": " ",
+      "start": 3.38,
+      "end": 3.64,
+      "type": "spacing",
+      "logprob": -0.38687756657600403
+    },
+    {
+      "text": "room",
+      "start": 3.64,
+      "end": 3.88,
+      "type": "word",
+      "logprob": -0.38687756657600403
+    },
+    {
+      "text": " ",
+      "start": 3.88,
+      "end": 4.08,
+      "type": "spacing",
+      "logprob": -0.038300737738609314
+    },
+    {
+      "text": "402.",
+      "start": 4.1,
+      "end": 4.72,
+      "type": "word",
+      "logprob": -0.004539952610969067
+    }
+  ],
+  "transcription_id": "JalUb9uCmco9WU74MMMn",
+  "audio_duration_secs": 5.5893125
+}

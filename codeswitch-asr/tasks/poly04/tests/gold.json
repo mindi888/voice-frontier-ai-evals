@@ -1,0 +1,9 @@
+{
+  "id": "poly04",
+  "text": "这首歌的 chorus 我都会唱， but the 乐队 is new to me.",
+  "critical_spans": [
+    "chorus",
+    "乐队"
+  ],
+  "category": "polyphonic"
+}

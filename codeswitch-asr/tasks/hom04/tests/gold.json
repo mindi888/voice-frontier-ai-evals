@@ -1,0 +1,9 @@
+{
+  "id": "hom04",
+  "text": "我们 share 一下屏幕吧。",
+  "critical_spans": [
+    "share",
+    "屏幕"
+  ],
+  "category": "near-homophone"
+}

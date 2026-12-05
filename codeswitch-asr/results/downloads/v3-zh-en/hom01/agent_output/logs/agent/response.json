@@ -1,0 +1,72 @@
+{
+  "language_code": "zho",
+  "language_probability": 1.0,
+  "text": "He said 他是对的。",
+  "words": [
+    {
+      "text": "He",
+      "start": 1.3,
+      "end": 1.44,
+      "type": "word",
+      "logprob": -0.0003669780562631786
+    },
+    {
+      "text": " ",
+      "start": 1.44,
+      "end": 1.54,
+      "type": "spacing",
+      "logprob": -0.0002946419408544898
+    },
+    {
+      "text": "said",
+      "start": 1.54,
+      "end": 1.8,
+      "type": "word",
+      "logprob": -0.0002946419408544898
+    },
+    {
+      "text": " ",
+      "start": 1.8,
+      "end": 1.94,
+      "type": "spacing",
+      "logprob": -0.06254594027996063
+    },
+    {
+      "text": "他",
+      "start": 1.94,
+      "end": 2.16,
+      "type": "word",
+      "logprob": -0.06254594027996063
+    },
+    {
+      "text": "是",
+      "start": 2.18,
+      "end": 2.4,
+      "type": "word",
+      "logprob": -0.0004667146422434598
+    },
+    {
+      "text": "对",
+      "start": 2.4,
+      "end": 2.66,
+      "type": "word",
+      "logprob": -0.0004667146422434598
+    },
+    {
+      "text": "的",
+      "start": 2.66,
+      "end": 2.8,
+      "type": "word",
+      "logprob": -2.9802276912960224e-06
+    },
+    {
+      "text": "。",
+      "start": 2.8,
+      "end": 2.8,
+      "type": "word",
+      "logprob": -2.2411095415009186e-05
+    }
+  ],
+  "transcription_id": "jLzLGRRnFneqcMcOTwN8",
+  "audio_duration_secs": 3.968
+}

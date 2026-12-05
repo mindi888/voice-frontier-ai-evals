@@ -1,0 +1,135 @@
+{
+  "language_code": "wuu",
+  "language_probability": 0.7503663897514343,
+  "text": "我们组一共 15 people，但是只来了 9个。",
+  "words": [
+    {
+      "text": "我",
+      "start": 1.16,
+      "end": 1.26,
+      "type": "word",
+      "logprob": -9.07141511561349e-05
+    },
+    {
+      "text": "们",
+      "start": 1.26,
+      "end": 1.48,
+      "type": "word",
+      "logprob": -9.07141511561349e-05
+    },
+    {
+      "text": "组",
+      "start": 1.48,
+      "end": 1.72,
+      "type": "word",
+      "logprob": -0.00024136967840604484
+    },
+    {
+      "text": "一",
+      "start": 1.74,
+      "end": 1.86,
+      "type": "word",
+      "logprob": -0.00016532962035853416
+    },
+    {
+      "text": "共",
+      "start": 1.86,
+      "end": 1.98,
+      "type": "word",
+      "logprob": -0.00016532962035853416
+    },
+    {
+      "text": " ",
+      "start": 1.98,
+      "end": 2.12,
+      "type": "spacing",
+      "logprob": -0.4951239228248596
+    },
+    {
+      "text": "15",
+      "start": 2.12,
+      "end": 2.3,
+      "type": "word",
+      "logprob": -8.82143967828597e-06
+    },
+    {
+      "text": " ",
+      "start": 2.3,
+      "end": 2.34,
+      "type": "spacing",
+      "logprob": -0.0009413101943209767
+    },
+    {
+      "text": "people，",
+      "start": 2.34,
+      "end": 3.02,
+      "type": "word",
+      "logprob": -0.0008802002994343638
+    },
+    {
+      "text": "但",
+      "start": 3.02,
+      "end": 3.2,
+      "type": "word",
+      "logprob": -4.2914423829643056e-05
+    },
+    {
+      "text": "是",
+      "start": 3.2,
+      "end": 3.4,
+      "type": "word",
+      "logprob": -4.2914423829643056e-05
+    },
+    {
+      "text": "只",
+      "start": 3.4,
+      "end": 3.6,
+      "type": "word",
+      "logprob": -3.58813522325363e-05
+    },
+    {
+      "text": "来",
+      "start": 3.6,
+      "end": 3.8,
+      "type": "word",
+      "logprob": -4.124556289752945e-05
+    },
+    {
+      "text": "了",
+      "start": 3.8,
+      "end": 3.98,
+      "type": "word",
+      "logprob": -4.124556289752945e-05
+    },
+    {
+      "text": " ",
+      "start": 3.98,
+      "end": 4.019,
+      "type": "spacing",
+      "logprob": -0.7643547058105469
+    },
+    {
+      "text": "9",
+      "start": 4.019,
+      "end": 4.3,
+      "type": "word",
+      "logprob": -6.6756979322235566e-06
+    },
+    {
+      "text": "个",
+      "start": 4.3,
+      "end": 4.42,
+      "type": "word",
+      "logprob": -0.201865553855896
+    },
+    {
+      "text": "。",
+      "start": 4.42,
+      "end": 4.42,
+      "type": "word",
+      "logprob": -7.176141662057489e-05
+    }
+  ],
+  "transcription_id": "2mpraJ0dAfA17yqxinrO",
+  "audio_duration_secs": 5.3333125
+}

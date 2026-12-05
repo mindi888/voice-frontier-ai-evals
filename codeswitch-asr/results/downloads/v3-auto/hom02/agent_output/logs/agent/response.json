@@ -1,0 +1,100 @@
+{
+  "language_code": "zho",
+  "language_probability": 0.9692636132240295,
+  "text": "你先 check 一下 email 再说。",
+  "words": [
+    {
+      "text": "你",
+      "start": 1.36,
+      "end": 1.48,
+      "type": "word",
+      "logprob": -6.09140915912576e-05
+    },
+    {
+      "text": "先",
+      "start": 1.54,
+      "end": 1.78,
+      "type": "word",
+      "logprob": -1.4662635294371285e-05
+    },
+    {
+      "text": " ",
+      "start": 1.78,
+      "end": 1.88,
+      "type": "spacing",
+      "logprob": -0.00043764073052443564
+    },
+    {
+      "text": "check",
+      "start": 1.88,
+      "end": 2.14,
+      "type": "word",
+      "logprob": -0.00043764073052443564
+    },
+    {
+      "text": " ",
+      "start": 2.14,
+      "end": 2.26,
+      "type": "spacing",
+      "logprob": -0.0002760506176855415
+    },
+    {
+      "text": "一",
+      "start": 2.26,
+      "end": 2.4,
+      "type": "word",
+      "logprob": -0.0002760506176855415
+    },
+    {
+      "text": "下",
+      "start": 2.44,
+      "end": 2.58,
+      "type": "word",
+      "logprob": -8.821448318485636e-06
+    },
+    {
+      "text": " ",
+      "start": 2.58,
+      "end": 2.66,
+      "type": "spacing",
+      "logprob": -0.061412159353494644
+    },
+    {
+      "text": "email",
+      "start": 2.66,
+      "end": 2.98,
+      "type": "word",
+      "logprob": -0.061412159353494644
+    },
+    {
+      "text": " ",
+      "start": 2.98,
+      "end": 3.1,
+      "type": "spacing",
+      "logprob": -0.0027611248660832644
+    },
+    {
+      "text": "再",
+      "start": 3.1,
+      "end": 3.32,
+      "type": "word",
+      "logprob": -0.0027611248660832644
+    },
+    {
+      "text": "说",
+      "start": 3.38,
+      "end": 3.56,
+      "type": "word",
+      "logprob": -1.1444026313256472e-05
+    },
+    {
+      "text": "。",
+      "start": 3.56,
+      "end": 3.56,
+      "type": "word",
+      "logprob": -3.158996332786046e-05
+    }
+  ],
+  "transcription_id": "Mq5CzTTkHqEFHepjOAPr",
+  "audio_duration_secs": 4.4586875
+}
