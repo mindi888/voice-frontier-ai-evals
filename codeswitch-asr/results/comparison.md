@@ -2,22 +2,22 @@
 
 | Setting | Tasks run | Critical spans | MER (lower is better) | Switch points |
 |---|---|---|---|---|
-| v3-auto | 30/30 | 90.0% | 8.1% | 84.4% |
-| v3-zh-en | 30/30 | 90.6% | 8.1% | 87.8% |
-| v2-auto | 30/30 | 84.4% | 13.8% | 69.3% |
-| muse | 30/30 | 77.2% | 38.2% | 70.9% |
-| sensevoice | 30/30 | 60.6% | 25.8% | 49.4% |
+| v3-auto | 30/30 | 93.3% | 3.5% | 95.6% |
+| v3-zh-en | 30/30 | 94.4% | 3.9% | 96.7% |
+| v2-auto | 30/30 | 90.6% | 8.4% | 83.2% |
+| muse | 30/30 | 78.9% | 36.5% | 73.9% |
+| sensevoice | 30/30 | 66.7% | 22.8% | 56.7% |
 
 ## By category (critical spans)
 
 | Category | v3-auto | v3-zh-en | v2-auto | muse | sensevoice |
 |---|---|---|---|---|---|
 | alternational | 100% | 100% | 93% | 100% | 80% |
-| critical-entity | 90% | 80% | 80% | 70% | 47% |
+| critical-entity | 90% | 90% | 90% | 70% | 57% |
 | numbers | 83% | 83% | 77% | 77% | 47% |
-| near-homophone | 100% | 100% | 90% | 90% | 70% |
-| loanword-brand | 77% | 90% | 77% | 77% | 40% |
-| polyphonic | 90% | 90% | 90% | 50% | 80% |
+| near-homophone | 100% | 100% | 90% | 80% | 77% |
+| loanword-brand | 87% | 93% | 93% | 80% | 47% |
+| polyphonic | 100% | 100% | 100% | 67% | 93% |
 
 ## Missed critical spans
 
@@ -48,9 +48,7 @@
 
 **ent04**: Please email 张伟老师， his address is zhang.wei@cornell.edu.
 
-- **v3-zh-en** missed 张伟: `Please email Zhang Wei老师。His address is zhang dot wei at cornell dot edu。`
-- **v2-auto** missed 张伟: `Please email Zhang Wei 老师，his address is zhang.wei@cornell.edu。`
-- **sensevoice** missed 张伟, zhang.wei@cornell.edu: `Please email Zhang Wei La. His address is Zhang Dawei at Cor dot E, D U.`
+- **sensevoice** missed zhang.wei@cornell.edu: `Please email Zhang Wei La. His address is Zhang Dawei at Cor dot E, D U.`
 
 **ent05**: 我的验证码是 8315, 你帮我输一下。
 
@@ -66,7 +64,11 @@
 
 **hom02**: 你先 check 一下 email 再说。
 
-- **muse** missed check: `Nǐ xiǎng chī k xī yā email zài shuō.`
+- **muse** missed check, 再说: `Nǐ xiǎng chī k xī yā email zài shuō.`
+
+**hom03**: 这个 case 我们明天再 follow up。
+
+- **muse** missed 我们明天: `This case we will follow up.`
 
 **hom05**: 老师说这个 deadline 不能再 push 了。
 
@@ -90,8 +92,7 @@
 
 **loan05**: We should try 海底捞 this weekend, the one near 法拉盛。
 
-- **v3-auto** missed 海底捞, 法拉盛: `We should try Haidilao this weekend, the one near Falashan.`
-- **v2-auto** missed 海底捞, 法拉盛: `We should try Hai Di Lao this weekend, the one near Falasheng.`
+- **v3-auto** missed 法拉盛: `We should try Haidilao this weekend, the one near Falashan.`
 - **muse** missed 海底捞, 法拉盛: `We should try Heidi Lau this weekend, the one near Fala Shen.`
 - **sensevoice** missed 海底捞, 法拉盛: `We should try Ha Di Lao this weekend. The one near Fasn.`
 
@@ -131,14 +132,7 @@
 
 - **muse** missed 还你钱: `I haven't 還以前 真的很 sorry`
 
-**poly04**: 这首歌的 chorus 我都会唱， but the 乐队 is new to me.
-
-- **muse** missed 乐队: `这首歌的chorus我都会唱 but the Yue Dui is new to me.`
-
 **poly05**: The 重庆 trip was fun, but the 背包太重了。
 
-- **v3-auto** missed 重庆: `The Chongqing trip was fun, but the背包太重了。`
-- **v3-zh-en** missed 重庆: `The Chongqing trip was fun, but the背包太重了。`
-- **v2-auto** missed 重庆: `The Chongqing trip was fun, but the背包太重了。`
-- **sensevoice** missed 重庆, 背包太重了: `The Chongqing trip was fun, but the背包太重.`
+- **sensevoice** missed 背包太重了: `The Chongqing trip was fun, but the背包太重.`
 

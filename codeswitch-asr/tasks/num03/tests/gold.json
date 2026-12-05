@@ -5,5 +5,8 @@
     "fourteen hundred|1400|1.4k",
     "一百五|150"
   ],
-  "category": "numbers"
+  "category": "numbers",
+  "pinyin_nouns": {
+    "房租": "fang zu"
+  }
 }

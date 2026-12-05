@@ -76,6 +76,7 @@ Path(args.output_path).write_text(json.dumps({"reward": total / len(rows) if row
 def load_scripts() -> dict:
     with open(ROOT / "scripts.csv", encoding="utf-8-sig", newline="") as f:
         rows = list(csv.DictReader(f))
+    nouns = json.loads((ROOT / "pinyin_nouns.json").read_text(encoding="utf-8"))
     scripts = {}
     for row in rows:
         sid = row["id"].strip()
@@ -88,7 +89,11 @@ def load_scripts() -> dict:
             if not any(compact(o) and compact(o) in compact(row["text"]) for o in span.split("|")):
                 sys.exit(f"{sid}: critical span '{span}' isn't in the sentence; fix scripts.csv")
         scripts[sid] = {"text": row["text"].strip(), "critical_spans": spans,
-                        "category": row.get("category", "").strip()}
+                        "category": row.get("category", "").strip(),
+                        "pinyin_nouns": nouns.get(sid, {})}
+        for noun in scripts[sid]["pinyin_nouns"]:
+            if noun not in row["text"]:
+                sys.exit(f"{sid}: pinyin noun '{noun}' isn't in the sentence")
     return scripts
 
 

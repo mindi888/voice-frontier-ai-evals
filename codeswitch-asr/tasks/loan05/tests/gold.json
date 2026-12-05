@@ -6,5 +6,9 @@
     "this weekend",
     "法拉盛"
   ],
-  "category": "loanword-brand"
+  "category": "loanword-brand",
+  "pinyin_nouns": {
+    "海底捞": "hai di lao",
+    "法拉盛": "fa la sheng"
+  }
 }

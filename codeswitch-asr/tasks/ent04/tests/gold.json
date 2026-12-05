@@ -5,5 +5,9 @@
     "张伟",
     "zhang.wei@cornell.edu|zhang dot wei at cornell dot edu"
   ],
-  "category": "critical-entity"
+  "category": "critical-entity",
+  "pinyin_nouns": {
+    "张伟": "zhang wei",
+    "老师": "lao shi"
+  }
 }

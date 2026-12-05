@@ -139,8 +139,8 @@
     "transcript": "Your flight is CA nine eight one，在二十三号登机口登机，boarding at seven forty。",
     "ran": true,
     "reward": 1.0,
-    "mer": 0.3333,
-    "switch_point_acc": 0.5,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
     "spans": [
       {
         "span": "CA981|C A nine eight one",
@@ -155,9 +155,7 @@
         "found": true
       }
     ],
-    "missed_switches": [
-      "ca981|在"
-    ]
+    "missed_switches": []
   },
   "ent03": {
     "transcript": "嗯哼。请把钱转到 the account ending in 4417，收款人是王奕华。",
@@ -180,29 +178,27 @@
   "ent04": {
     "transcript": "Please email Zhang Wei 老师，his address is zhang.wei@cornell.edu。",
     "ran": true,
-    "reward": 0.5,
-    "mer": 0.1538,
-    "switch_point_acc": 0.5,
+    "reward": 1.0,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
     "spans": [
       {
         "span": "张伟",
-        "found": false
+        "found": true
       },
       {
         "span": "zhang.wei@cornell.edu|zhang dot wei at cornell dot edu",
         "found": true
       }
     ],
-    "missed_switches": [
-      "email|张"
-    ]
+    "missed_switches": []
   },
   "ent05": {
     "transcript": "我的验证码是eight three one five，你帮我输一下。",
     "ran": true,
     "reward": 1.0,
-    "mer": 0.3077,
-    "switch_point_acc": 0.0,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
     "spans": [
       {
         "span": "8315|eight three one five",
@@ -213,10 +209,7 @@
         "found": true
       }
     ],
-    "missed_switches": [
-      "是|8315",
-      "8315|你"
-    ]
+    "missed_switches": []
   },
   "num01": {
     "transcript": "我要三份，不是 thirty。",
@@ -261,8 +254,8 @@
     "transcript": "这个月的房租是$1400，比上个月多了150。",
     "ran": true,
     "reward": 1.0,
-    "mer": 0.3158,
-    "switch_point_acc": 0.0,
+    "mer": 0.0625,
+    "switch_point_acc": 0.5,
     "spans": [
       {
         "span": "fourteen hundred|1400|1.4k",
@@ -274,7 +267,6 @@
       }
     ],
     "missed_switches": [
-      "是|fourteen",
       "dollars|比"
     ]
   },
@@ -299,7 +291,7 @@
       }
     ],
     "missed_switches": [
-      "take|两",
+      "take|2",
       "片|every",
       "hours|饭"
     ]
@@ -356,6 +348,10 @@
       {
         "span": "email",
         "found": true
+      },
+      {
+        "span": "再说",
+        "found": true
       }
     ],
     "missed_switches": []
@@ -373,6 +369,10 @@
       },
       {
         "span": "follow up|followup",
+        "found": true
+      },
+      {
+        "span": "我们明天",
         "found": true
       }
     ],
@@ -410,6 +410,10 @@
       {
         "span": "push",
         "found": true
+      },
+      {
+        "span": "不能再",
+        "found": true
       }
     ],
     "missed_switches": []
@@ -417,7 +421,7 @@
   "loan01": {
     "transcript": "帮我打开 Notion 里的 Springboard。",
     "ran": true,
-    "reward": 0.5,
+    "reward": 0.6667,
     "mer": 0.2222,
     "switch_point_acc": 0.6667,
     "spans": [
@@ -428,6 +432,10 @@
       {
         "span": "sprint board",
         "found": false
+      },
+      {
+        "span": "帮我打开",
+        "found": true
       }
     ],
     "missed_switches": [
@@ -503,13 +511,13 @@
   "loan05": {
     "transcript": "We should try Hai Di Lao this weekend, the one near Falasheng.",
     "ran": true,
-    "reward": 0.3333,
-    "mer": 0.4286,
-    "switch_point_acc": 0.0,
+    "reward": 1.0,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
     "spans": [
       {
         "span": "海底捞",
-        "found": false
+        "found": true
       },
       {
         "span": "this weekend",
@@ -517,14 +525,10 @@
       },
       {
         "span": "法拉盛",
-        "found": false
+        "found": true
       }
     ],
-    "missed_switches": [
-      "try|海",
-      "捞|this",
-      "near|法"
-    ]
+    "missed_switches": []
   },
   "poly01": {
     "transcript": "这家bank的行长很年轻。",
@@ -557,6 +561,10 @@
       },
       {
         "span": "重要的事说三遍|重要的事说3遍",
+        "found": true
+      },
+      {
+        "span": "always say",
         "found": true
       }
     ],
@@ -603,22 +611,23 @@
   "poly05": {
     "transcript": "The Chongqing trip was fun, but the背包太重了。",
     "ran": true,
-    "reward": 0.5,
-    "mer": 0.1538,
-    "switch_point_acc": 0.3333,
+    "reward": 1.0,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
     "spans": [
       {
         "span": "重庆",
-        "found": false
+        "found": true
       },
       {
         "span": "背包太重了",
         "found": true
+      },
+      {
+        "span": "trip was fun",
+        "found": true
       }
     ],
-    "missed_switches": [
-      "the|重",
-      "庆|trip"
-    ]
+    "missed_switches": []
   }
 }

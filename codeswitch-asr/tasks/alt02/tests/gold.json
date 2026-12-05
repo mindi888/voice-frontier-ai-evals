@@ -6,5 +6,8 @@
     "split the work",
     "按照上次的分工"
   ],
-  "category": "alternational"
+  "category": "alternational",
+  "pinyin_nouns": {
+    "分工": "fen gong"
+  }
 }

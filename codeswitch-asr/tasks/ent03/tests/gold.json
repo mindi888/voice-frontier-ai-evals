@@ -5,5 +5,9 @@
     "ending in 4417|ending in four four one seven",
     "王丽华"
   ],
-  "category": "critical-entity"
+  "category": "critical-entity",
+  "pinyin_nouns": {
+    "收款人": "shou kuan ren",
+    "王丽华": "wang li hua"
+  }
 }

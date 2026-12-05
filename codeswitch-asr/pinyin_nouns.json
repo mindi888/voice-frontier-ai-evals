@@ -1,0 +1,56 @@
+{
+  "alt02": {
+    "分工": "fen gong"
+  },
+  "alt03": {
+    "老板": "lao ban",
+    "版本": "ban ben"
+  },
+  "ent01": {
+    "订单号": "ding dan hao"
+  },
+  "ent02": {
+    "登机口": "deng ji kou"
+  },
+  "ent03": {
+    "收款人": "shou kuan ren",
+    "王丽华": "wang li hua"
+  },
+  "ent04": {
+    "张伟": "zhang wei",
+    "老师": "lao shi"
+  },
+  "ent05": {
+    "验证码": "yan zheng ma"
+  },
+  "num03": {
+    "房租": "fang zu"
+  },
+  "hom04": {
+    "屏幕": "ping mu"
+  },
+  "hom05": {
+    "老师": "lao shi"
+  },
+  "loan02": {
+    "珍珠奶茶": "zhen zhu nai cha",
+    "喜茶": "xi cha"
+  },
+  "loan05": {
+    "海底捞": "hai di lao",
+    "法拉盛": "fa la sheng"
+  },
+  "poly01": {
+    "行长": "hang zhang"
+  },
+  "poly02": {
+    "长辈": "zhang bei"
+  },
+  "poly04": {
+    "乐队": "yue dui"
+  },
+  "poly05": {
+    "重庆": "chong qing",
+    "背包": "bei bao"
+  }
+}

@@ -5,5 +5,8 @@
     "bank",
     "行长"
   ],
-  "category": "polyphonic"
+  "category": "polyphonic",
+  "pinyin_nouns": {
+    "行长": "hang zhang"
+  }
 }

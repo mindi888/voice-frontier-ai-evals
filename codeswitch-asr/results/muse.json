@@ -214,7 +214,7 @@
     "transcript": "我要三份不是三十",
     "ran": true,
     "reward": 0.5,
-    "mer": 0.2857,
+    "mer": 0.1429,
     "switch_point_acc": 0.0,
     "spans": [
       {
@@ -227,7 +227,7 @@
       }
     ],
     "missed_switches": [
-      "是|thirty"
+      "是|30"
     ]
   },
   "num02": {
@@ -270,7 +270,7 @@
     "transcript": "Take 南片 every 8 hours for 好奇",
     "ran": true,
     "reward": 0.3333,
-    "mer": 0.5556,
+    "mer": 0.4444,
     "switch_point_acc": 0.3333,
     "spans": [
       {
@@ -287,7 +287,7 @@
       }
     ],
     "missed_switches": [
-      "take|两",
+      "take|2",
       "hours|饭"
     ]
   },
@@ -295,8 +295,8 @@
     "transcript": "我们组一共15 people，但是只来了9个。",
     "ran": true,
     "reward": 1.0,
-    "mer": 0.1429,
-    "switch_point_acc": 0.5,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
     "spans": [
       {
         "span": "fifteen people|15 people",
@@ -307,9 +307,7 @@
         "found": true
       }
     ],
-    "missed_switches": [
-      "共|fifteen"
-    ]
+    "missed_switches": []
   },
   "hom01": {
     "transcript": "He said 他是对的.",
@@ -332,7 +330,7 @@
   "hom02": {
     "transcript": "Nǐ xiǎng chī k xī yā email zài shuō.",
     "ran": true,
-    "reward": 0.5,
+    "reward": 0.3333,
     "mer": 1.25,
     "switch_point_acc": 0.0,
     "spans": [
@@ -343,11 +341,15 @@
       {
         "span": "email",
         "found": true
+      },
+      {
+        "span": "再说",
+        "found": false
       }
     ],
     "missed_switches": [
       "先|check",
-      "check|一",
+      "check|1",
       "下|email",
       "email|再"
     ]
@@ -355,7 +357,7 @@
   "hom03": {
     "transcript": "This case we will follow up.",
     "ran": true,
-    "reward": 1.0,
+    "reward": 0.6667,
     "mer": 0.7,
     "switch_point_acc": 0.0,
     "spans": [
@@ -366,6 +368,10 @@
       {
         "span": "follow up|followup",
         "found": true
+      },
+      {
+        "span": "我们明天",
+        "found": false
       }
     ],
     "missed_switches": [
@@ -406,6 +412,10 @@
       {
         "span": "push",
         "found": true
+      },
+      {
+        "span": "不能再",
+        "found": true
       }
     ],
     "missed_switches": []
@@ -413,7 +423,7 @@
   "loan01": {
     "transcript": "帮我打开 Notion里的 springboard",
     "ran": true,
-    "reward": 0.5,
+    "reward": 0.6667,
     "mer": 0.2222,
     "switch_point_acc": 0.6667,
     "spans": [
@@ -424,6 +434,10 @@
       {
         "span": "sprint board",
         "found": false
+      },
+      {
+        "span": "帮我打开",
+        "found": true
       }
     ],
     "missed_switches": [
@@ -543,7 +557,7 @@
   "poly02": {
     "transcript": "My elders always say important things say three times",
     "ran": true,
-    "reward": 0.0,
+    "reward": 0.3333,
     "mer": 0.75,
     "switch_point_acc": 0.0,
     "spans": [
@@ -554,6 +568,10 @@
       {
         "span": "重要的事说三遍|重要的事说3遍",
         "found": false
+      },
+      {
+        "span": "always say",
+        "found": true
       }
     ],
     "missed_switches": [
@@ -585,9 +603,9 @@
   "poly04": {
     "transcript": "这首歌的chorus我都会唱 but the Yue Dui is new to me.",
     "ran": true,
-    "reward": 0.5,
-    "mer": 0.1176,
-    "switch_point_acc": 0.6,
+    "reward": 1.0,
+    "mer": 0.0,
+    "switch_point_acc": 1.0,
     "spans": [
       {
         "span": "chorus",
@@ -595,13 +613,10 @@
       },
       {
         "span": "乐队",
-        "found": false
+        "found": true
       }
     ],
-    "missed_switches": [
-      "the|乐",
-      "队|is"
-    ]
+    "missed_switches": []
   },
   "poly05": {
     "transcript": "那重庆trip was fun, but the 背包太重了.",
@@ -616,6 +631,10 @@
       },
       {
         "span": "背包太重了",
+        "found": true
+      },
+      {
+        "span": "trip was fun",
         "found": true
       }
     ],

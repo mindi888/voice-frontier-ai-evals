@@ -5,5 +5,8 @@
     "chorus",
     "乐队"
   ],
-  "category": "polyphonic"
+  "category": "polyphonic",
+  "pinyin_nouns": {
+    "乐队": "yue dui"
+  }
 }

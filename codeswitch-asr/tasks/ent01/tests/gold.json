@@ -6,5 +6,8 @@
     "Friday",
     "确认"
   ],
-  "category": "critical-entity"
+  "category": "critical-entity",
+  "pinyin_nouns": {
+    "订单号": "ding dan hao"
+  }
 }
