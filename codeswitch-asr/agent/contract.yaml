@@ -2,7 +2,7 @@ name: scribe-agent
 install_cmd: ""
 run_cmd: >-
   python3 /bundle/scribe-agent/transcribe.py "{problem_statement_path}"
-  --model "{model}" --language-code "{language_code}"
+  --provider elevenlabs --model "{model}" --language-code "{language_code}"
   --secondary-language-codes "{secondary_language_codes}"
 final_output: /logs/agent
 secrets:

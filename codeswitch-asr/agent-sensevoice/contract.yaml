@@ -1,0 +1,25 @@
+name: sensevoice-agent
+install_cmd: ""
+run_cmd: >-
+  python3 /bundle/sensevoice-agent/transcribe.py "{problem_statement_path}"
+  --provider sensevoice --model "{model}" --base-url "{base_url}"
+  --language-code "{language_code}"
+final_output: /logs/agent
+secrets:
+  MODAL_PROXY_KEY: modal-model-key
+defaults:
+  model:
+    type: str
+    required: false
+    default: SenseVoiceSmall
+    description: Label only; the service runs SenseVoiceSmall
+kwargs:
+  base_url:
+    type: str
+    required: false
+    default: https://mindi888--sensevoice-asr-sensevoice-web.us-east.modal.run
+  language_code:
+    type: str
+    required: false
+    default: auto
+    description: auto, zh or en

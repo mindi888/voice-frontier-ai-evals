@@ -1,0 +1,25 @@
+name: qwen-agent
+install_cmd: ""
+run_cmd: >-
+  python3 /bundle/qwen-agent/transcribe.py "{problem_statement_path}"
+  --provider qwen --model "{model}" --base-url "{base_url}"
+  --language-code "{language_code}"
+final_output: /logs/agent
+secrets:
+  DASHSCOPE_API_KEY: DASHSCOPE_API_KEY
+defaults:
+  model:
+    type: str
+    required: false
+    default: qwen3-asr-flash
+    description: qwen3-asr-flash, or qwen-audio-3.1-asr-flash if m4a is rejected
+kwargs:
+  base_url:
+    type: str
+    required: true
+    description: https://WORKSPACE_ID.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1
+  language_code:
+    type: str
+    required: false
+    default: auto
+    description: auto (recommended for mixed speech), zh or en
