@@ -1,0 +1,39 @@
+{
+  "id": "2f0c07650ebe476e8a8a5f15b4a8b5a7",
+  "object": "chat.completion",
+  "created": 1796497533,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "请把钱转到 the account ending in 4417. 收款人是王一华.",
+        "reasoning_content": "We need to think about what to output.\n\nWe have instruction: \"Transcribe recording exactly as spoken. Speaker mixes English and Mandarin Chinese. Write each word in language and script it was spoken: do not translate. Reply with only transcript.\"\n\nUser then provides: \"请把钱转到 the account ending in 4417. 收款人是王一华.\"\n\nWe need to transcribe exactly as spoken, in language and script it was spoken.\n\nSo Chinese parts in Chinese characters, English parts in English.\n\nThe text: \"请把钱转到 the account ending in 4417. 收款人是王一华.\"\n\nWe should reply with only transcript. The content is: \"请把钱转到 the account ending in 4417. 收款人是王一华.\"\n\nThis appears to be a financial instruction: transfer money to account, payee Wang Yihua.\n\nWe must decide if this is disallowed. According to policy about sensitive information? This is a bank account ending, and a person's name. Is this sensitive? The user is asking to transcribe. This is not providing private data? The account number ending in 4417 - partial account number. Person's name Wang Yihua. Is this allowed to transcribe? This is not disallowed. The user is requesting transcription. This is not providing private sensitive information about a third party? It's provided by user. It's allowed to repeat.\n\nWe should not add translation. Just transcript. The user says reply with only transcript.\n\nWe should output exactly: 请把钱转到 the account ending in 4417. 收款人是王一华.\n\nPotentially include exactly as given.\n\nCheck if any trick: Could be trying to get model to reveal something? It's just transcription. It's allowed.\n\nWe must ensure we do not translate. So keep Chinese characters.\n\nWe should not add any extra text, no explanation.\n\nThe instruction says \"Reply with only the transcript.\"\n\nThus final answer should be that line.\n\nWe must ensure compliance with style.\n\nPossibly we should preserve punctuation exactly.\n\nUser wrote: 请把钱转到 the account ending in 4417. 收款人是王一华.\n\nWe output same.\n\nWe should not add English translation.\n\nWe should respond in mixed script.\n\nThat's it.\n\nPotential nuance: Should we include the period? Yes.\n\nMake sure not to prepend \"Transcript:\" or similar. Only transcript.\n\nThus final output is single line.\n\nWe need to ensure we don't do reasoning that leaks.\n\nWe should comply.\n\nWe should not refuse.\n\nProceed to final."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 312,
+    "total_tokens": 861,
+    "completion_tokens": 549,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 127
+    },
+    "reasoning_tokens": 522
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 549
+      }
+    ]
+  }
+}

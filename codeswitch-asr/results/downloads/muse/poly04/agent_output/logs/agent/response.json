@@ -1,0 +1,39 @@
+{
+  "id": "ebccd65492974ebb86a2f87b703528a1",
+  "object": "chat.completion",
+  "created": 1796497816,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这首歌的chorus我都会唱 but the Yue Dui is new to me.",
+        "reasoning_content": "We need to transcribe exactly as spoken. The instruction says don't translate, write each word in language and script it was spoken. Reply with only transcript. The user prompt includes: 这首歌的chorus我都会唱 but the Yue Dui is new to me. Need to transcribe that exactly.\n\nWe must be careful: The audio says? The text given is: 这首歌的chorus我都会唱 but the Yue Dui is new to me. The user wants transcription. So we should output that.\n\nBut we must ensure we follow instruction: Reply with only transcript. So we should output: 这首歌的chorus我都会唱 but the Yue Dui is new to me.\n\nProbably that's correct.\n\nWe should not add anything else.\n\nCheck: The assistant must not translate. So we keep as is.\n\nWe should output exactly as spoken. The provided text is likely the ground truth. So output that.\n\nWe should be careful about punctuation. Original: 这首歌的chorus我都会唱 but the Yue Dui is new to me. That's with period at end. We should include period.\n\nWe should output exactly that.\n\nPossibly ensure we keep Chinese characters."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 258,
+    "total_tokens": 526,
+    "completion_tokens": 268,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 73
+    },
+    "reasoning_tokens": 243
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 268
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "e6c316a9c8ea4e19a5e1439eae1e9aa0",
+  "object": "chat.completion",
+  "created": 1796497465,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Can you send me the slides? 就是昨天老板改过的那个版本 Before lunch",
+        "reasoning_content": "We need to transcribe exactly as spoken. Speaker mixes English and Mandarin. Write each word in language and script it was spoken in: do not translate. Reply with only transcript.\n\nThe user provided: \"Can you send me the slides? 就是昨天老板改过的那个版本 Before lunch\"\n\nWe must transcribe exactly. We need to ensure we keep original. The user gave the transcript. Should we output exactly that? Probably yes.\n\nWe must not translate. So output Chinese characters as is.\n\nThe instruction: \"Reply with only the transcript.\"\n\nSo output: Can you send me the slides? 就是昨天老板改过的那个版本 Before lunch\n\nPotential nuance: Keep punctuation as spoken? Probably include.\n\nWe must not add extra explanation.\n\nDo that."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 268,
+    "total_tokens": 443,
+    "completion_tokens": 175,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 83
+    },
+    "reasoning_tokens": 153
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 175
+      }
+    ]
+  }
+}

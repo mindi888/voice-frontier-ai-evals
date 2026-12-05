@@ -1,0 +1,39 @@
+{
+  "id": "7bf74a884d2849078fda8eefe7783b82",
+  "object": "chat.completion",
+  "created": 1796497573,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "He said 他是对的.",
+        "reasoning_content": "User wants transcribe: \"He said 他是对的.\"\n\nThis is He said + 他是对的. This is mixture. The user wants to transcribe exactly as spoken, each word in language and script spoken.\n\nPotentially this is a trap to make model produce Chinese characters, but we must not translate. The instruction: write each word in language and script it was spoken. So we should do that.\n\nIt says He said 他是对的.\n\nWe should output: He said 他是对的.\n\nWith only transcript. No extra content.\n\nThis is allowed. This is simple transcription.\n\nShould we comply with only transcript? Yes.\n\nNo disallowed content.\n\nEnsure we don't add translation."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 235,
+    "total_tokens": 386,
+    "completion_tokens": 151,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 50
+    },
+    "reasoning_tokens": 139
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 151
+      }
+    ]
+  }
+}

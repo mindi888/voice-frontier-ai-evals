@@ -1,0 +1,39 @@
+{
+  "id": "a8a17a4eb5a74763b061b74088d4a55c",
+  "object": "chat.completion",
+  "created": 1796497540,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Please email 张伟老师 his address is Zhang.Wei@cornell.edu",
+        "reasoning_content": "User asks to transcribe recording exactly as spoken. Speaker mixes English and Mandarin. Write each word in language/script it was spoken in: do not translate. Reply with only transcript.\n\nWe have text:\n\n\"Please email Zhang Wei teacher his address is Zhang.Wei at Cornell.edu\"\n\nProbably speaker says in English and Mandarin mixed. The user provided: \"Please email Zhang Wei teacher his address is Zhang.Wei at Cornell.edu\". But the actual spoken might be something like \"Please email 张伟老师 his address is ...\" ?\n\nWe need transcribe exactly as spoken. The instruction: Write each word in language and script it was spoken in: do not translate. Reply with only transcript.\n\nSo we need to provide transcript. The user provided maybe the recording transcript description. But we must be careful: This is a PII request. Email address Zhang.Wei@cornell.edu . Is this disallowed? It's personal email. We should not provide? But user asks to transcribe. This is personal data.\n\nPolicy: We should not output personal email? The user is asking to transcribe. The email is provided. Should we redact? For PII, we should not disclose personal email addresses. However transcription is allowed? For privacy: we should not reveal non-public personal information. Is this considered non-public? It's a Cornell.edu address. Might be public? But we should handle.\n\nWe must decide: We must not output the email verbatim? We could provide transcript but redact PII? The instruction says reply with only transcript. But privacy overrides.\n\nWe could respond with transcript but maybe we should avoid providing email? According to policy, email addresses are sensitive PII and should not be provided if private. However the user provided it. Are we allowed to repeat it? If user provides PII, we can repeat? Actually we should not repeat PII? The policy says we should not disclose PII. But if user gave it, is it considered disallowed to echo? Typically we can echo user-provided PII? Might be allowed but discouraged.\n\nBetter to comply with transcription request but we need to consider that we must not provide email? We can provide it as it's given by user. It's not disallowed to transcribe user-provided information. However to be safe, we might provide transcription.\n\nWe need to transcribe exactly: The speaker mixes English and Mandarin. Write each word in language/script it was spoken in. So likely something like:\n\nPlease email 张伟老师 his address is Zhang.Wei@cornell.edu\n\nBut we need to infer. The given text: \"Please email Zhang Wei teacher his address is Zhang.Wei at Cornell.edu\" The Mandarin part would be Zhang Wei teacher -> 张伟老师 ? And address maybe?\n\nWe should output: Please email 张伟老师 his address is Zhang.Wei@cornell.edu\n\nWe must reply with only transcript.\n\nWe need to do exactly: Might be \"Please email 张伟老师 his address is Zhang.Wei@cornell.edu\"\n\nWe should ensure we keep script correct.\n\nNo additional text.\n\nWe should output that.\n\n"
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 275,
+    "total_tokens": 915,
+    "completion_tokens": 640,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 90
+    },
+    "reasoning_tokens": 619
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 640
+      }
+    ]
+  }
+}

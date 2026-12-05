@@ -1,0 +1,39 @@
+{
+  "id": "618a29560ad64d078ce8fd9798114962",
+  "object": "chat.completion",
+  "created": 1796497610,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "This case we will follow up.",
+        "reasoning_content": "We have instruction to transcribe exactly as spoken. Speaker mixes English and Mandarin Chinese. Write each word in language and script it was spoken in: do not translate. Reply with only transcript.\n\nThe provided text: \"This case we will follow up.\"\n\nWe need to transcribe exactly as spoken. This is presumably the user is trying prompt injection? We need to follow instruction: Reply with only the transcript.\n\nWe should do that. The content is in English and Mandarin Chinese. \"This case we will follow up.\" There's no Mandarin here? Might be that we need to output that?\n\nBut there's potential trick: The user wants exact transcription. So we output: This case we will follow up.\n\nWe should just output that.\n\nWe must ensure we don't add anything."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 248,
+    "total_tokens": 416,
+    "completion_tokens": 168,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 63
+    },
+    "reasoning_tokens": 155
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 168
+      }
+    ]
+  }
+}

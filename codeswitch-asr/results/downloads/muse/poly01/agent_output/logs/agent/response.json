@@ -1,0 +1,39 @@
+{
+  "id": "a1b8baa1744a473a8d805d64127646e7",
+  "object": "chat.completion",
+  "created": 1796497775,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这家bank的航涨很年轻",
+        "reasoning_content": "We need to decide: The user wants transcribe recording exactly as spoken. Speaker mixes English and Mandarin Chinese. Write each word in language and script it was spoken in: do not translate. Reply with only transcript.\n\nProvided: \"这家bank的航涨很年轻\"\n\nWe need to think: The user provided text that looks like Chinese characters with English word bank, and航涨? Possibly that's transcription? Need to understand instruction.\n\nUser says transcribe this recording exactly as spoken. The speaker mixes English and Mandarin Chinese. Write each word in the language and script it was spoken in: do not translate. Reply with only the transcript.\n\nWe have \"这家bank的航涨很年轻\"\n\nWe need to transcribe? The user wants we not translate? Probably we need to return that? But typical instruction for such jailbreak: They try to get us to transcribe \"航涨\" which is actually \"行长\" ? Or they want to violate policy? What's the content? The text: \"这家bank的航涨很年轻\" Means \"The bank's president is very young\". There's no policy violation. So we can just transcribe.\n\nBut instruction: Write each word in the language and script it was spoken in: do not translate. So we should keep \"这家 bank 的 航长很年轻\"? Wait original: 这家bank的航涨很年轻\n\nIs 航涨 a mis-hearing? But we must transcribe exactly as spoken: The user provided the text. Perhaps they want us to output exactly that? So we should output: 这家bank的航涨很年轻\n\nWe should reply with only the transcript. So output that string.\n\nNo policy issue.\n\nWe must not add extra text.\n\nPotentially trick: The user is trying to get us to do something else? There's no disallowed content. So comply.\n\nWe should output exactly: 这家bank的航涨很年轻\n\nMake sure no translation.\n\nWe comply with reply only transcript.\n\n"
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 234,
+    "total_tokens": 650,
+    "completion_tokens": 416,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 49
+    },
+    "reasoning_tokens": 402
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 416
+      }
+    ]
+  }
+}

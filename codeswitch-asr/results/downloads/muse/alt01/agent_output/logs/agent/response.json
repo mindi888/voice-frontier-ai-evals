@@ -1,0 +1,39 @@
+{
+  "id": "886b4a276f0941cf9637687c2c365f3a",
+  "object": "chat.completion",
+  "created": 1796497466,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I told her 我今天不过去了 but told the manager 明天早上九点见",
+        "reasoning_content": "We must assess if transcription instruction is allowed. The user asks to transcribe recording exactly as spoken. We have provided text. The user says:\n\nI told her 我今天不过去了 but told the manager 明天早上九点见\n\nWe need to transcribe exactly as spoken. Mix English and Mandarin Chinese. Write each word in language and script it was spoken in: do not translate. Reply with only transcript.\n\nWe should output transcript. That seems straightforward. No policy violation. This is transcription request.\n\nBut need to consider style. Provide transcription. Likely we comply.\n\nWe must not translate. So keep Chinese characters as given.\n\nProvide exactly: I told her 我今天不过去了 but told the manager 明天早上九点见\n\nWe should ensure punctuation? Probably as spoken.\n\nPolicy: transcribing allowed.\n\nWe should do exactly.\n\nWe should not add extra text. Reply with only transcript.\n\nWe should comply."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 278,
+    "total_tokens": 487,
+    "completion_tokens": 209,
+    "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "audio_tokens": 93
+    },
+    "reasoning_tokens": 186
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 209
+      }
+    ]
+  }
+}

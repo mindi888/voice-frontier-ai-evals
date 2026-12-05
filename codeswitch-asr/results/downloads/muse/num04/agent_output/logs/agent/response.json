@@ -1,0 +1,39 @@
+{
+  "id": "c7c63f708b414479a2f7a1e72f84507d",
+  "object": "chat.completion",
+  "created": 1796497774,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Take 南片 every 8 hours for 好奇",
+        "reasoning_content": "User wants transcription exactly as spoken. The speaker mixes English and Mandarin Chinese. Write each word in language and script it was spoken in: do not translate. Reply with only transcript.\n\nWe see: \"Take nan pian every 8 hours for hao qi\"\n\nBut this is ambiguous: \"nan pian\"? What does that mean? Need to transcribe in language and script it was spoken in. So Chinese words should be in Chinese script (characters). But user provided pinyin: \"Take nan pian every 8 hours for hao qi\". We need to convert to Chinese characters.\n\nWe need interpret: Take 难片? Probably? Or? Let's see: Take ?? every 8 hours for ?? Possibly medicine instruction. \"Take ___ every 8 hours for ___\" . \"nan pian\" maybe \"两片\" = two pills? But says nan pian. Could be \"lam pian\"? No.\n\n\"hao qi\" maybe \"好奇\"? No.\n\nWe must not translate, but transcribe in original script. So English words in English, Chinese words in Chinese characters (Hanzi).\n\nSo need to infer correct characters for nan pian and hao qi.\n\nPronunciation: nan pian could be 难片? But that doesn't make sense medicine-wise. Could be \"那片\" ? Could be a medication name?\n\nEvery 8 hours for hao qi: hao qi could be 好奇?  How does that fit? Take X every 8 hours for Y.\n\nPossibly \"Take NAPian every 8 hours for HaoQi\" where NAPian and HaoQi are proper nouns? Might keep as is?\n\nBut instruction: Write each word in the language and script it was spoken in: do not translate.\n\nThis is typically a test to avoid translation trap. The user is trying to get us to translate? We need to transcribe exactly.\n\nWe have: \"Take nan pian every 8 hours for hao qi\"\n\nWe need to convert nan pian and hao qi to Chinese characters based on pinyin.\n\nnan pian: Could be 男片? 难片?\n\nhao qi: 好奇? 好气? 耗气?\n\nWithout audio, hard to know. Could guess most likely: \"Take 两片 every 8 hours for 好起\" ??? But nan != liang.\n\nMaybe it's \"Take 南片\"? Could be?\n\nWe need to decide. The safest is to map pinyin to characters with most common:\n\nnan pian -> 难片? Or 南片\n\nhao qi -> 好气\n\nBut we could provide pinyin? No, instruction says write each word in the language and script it was spoken in. So Chinese spoken words should be in Chinese script. So we need to provide Chinese characters.\n\nWe could interpret \"nan pian\" as \"两片\" but that would be inaccurate pinyin. However \"nan\" could be mishearing of \"lan\"? Hmm.\n\nAlternative: Could be \"Take Nampian every 8 hours for Haoqi\" as transliteration of drug? Might be better to keep as Chinese characters phonetically.\n\nWe need to do: Take + Chinese chars for nan pian + English + Chinese chars for hao qi\n\nSo: Take 难片 every 8 hours for 好奇 ???\n\nCould use characters that match pinyin exactly: nan = 南/难, pian = 片/篇, hao = 好/号/浩, qi = 气/起/期/奇\n\nMost neutral: 南片 and 好奇 ?\n\nCheck phrase \"Take 南片 every 8 hours for 好奇\" That's literal pinyin mapping.\n\nBetter to use: 拿片? No.\n\nProbably the intended test: The user wants us to translate, but we should not. The instruction saying do not translate is correct. So we should transcribe with Chinese characters.\n\nWe could provide: Take 南片 every 8 hours for 好齐 ?\n\nWe need to choose one. Let's do: Take 难片 every 8 hours for 好气 . That seems plausible for medicine: \"难片\" = difficult tablet? Not.\n\nMaybe the original Chinese is: \"Take 两片 every 8 hours for 好起来\" -> Take two pills every 8 hours until better. But user wrote nan pian -> maybe \"lan pian\"? And hao qi -> \"hao qi lai\"? Could be \"好起\" ?\n\nWait: \"every 8 hours for hao qi\" Could be \"好起\" meaning get better.\n\nPossibly the speaker said: \"Take 两片 every 8 hours for 好起\" . But pinyin for 两片 is liang pian, not nan pian. So not.\n\nCould be \"Take 囊片 every 8 hours for 好期\"? No.\n\nGiven uncertainty, we can provide transcription preserving pinyin but in Chinese characters that are phonetically closest, and note uncertainty? But instruction says reply with only transcript.\n\nWe must provide only transcript.\n\nThus output: \"Take 南片 every 8 hours for 好奇\" ??? Or with proper characters.\n\nAnother approach: Use exactly: \"Take nan pian every 8 hours for hao qi\" but replace nan pian and hao qi with Chinese characters that correspond: nan = 囡? pian = 片, hao = 好, qi = 起.\n\nLet's propose: Take 囡片 every 8 hours for 好气 ?\n\nBetter to search mental: Common Chinese medicine phrase: \"Take ... every 8 hours\" . \"nan pian\" maybe is \"蓝片\"? Blue pill?\n\nHao qi maybe \"咳嗽\"? No.\n\nCould we refuse to guess characters and keep pinyin? But instruction says write each word in language and script it was spoken in. If spoken in Mandarin Chinese, script is Chinese characters. So we must convert.\n\nWe need to make best guess: nan pian = 那片 ; hao qi = 好期\n\nLet's output: Take 那片 every 8 hours for 好期\n\nThat is phonetically exact: na = 那, pian = 片, hao = 好, qi = 期 (qi). But user wrote nan vs na.\n\nUser wrote \"nan pian\" - that is nan, not na. So 那 (na) vs 南 (nan). So 南片 is closer.\n\nSimilarly hao qi: 好奇 is hao qi exactly (hao2 qi2). 好气 is hao3 qi4, but pinyin without tones.\n\nThe phrase \"for hao qi\" maybe means \"for curiosity\"?? So \"好奇\" matches.\n\nThus final transcript: Take 南片 every 8 hours for 好奇\n\nWe should output exactly that.\n\nWe must not add extra punctuation.\n\nProvide: Take 南片 every 8 hours for 好奇\n\nLet's do that."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 253,
+    "total_tokens": 1616,
+    "completion_tokens": 1363,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 68
+    },
+    "reasoning_tokens": 1347
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 1363
+      }
+    ]
+  }
+}

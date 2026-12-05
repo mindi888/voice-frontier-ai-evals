@@ -1,0 +1,39 @@
+{
+  "id": "e129f55beff0455a81df7a835eb1130e",
+  "object": "chat.completion",
+  "created": 1796497770,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我们组一共15 people，但是只来了9个。",
+        "reasoning_content": "We need to transcribe exactly as spoken, mixes English and Mandarin. Requirement: write each word in language and script it was spoken in: do not translate. Reply with only transcript.\n\nUser provides audio? But says: \"我们组一共15 people，但是只来了9个。\"\n\nWe must transcribe exactly.\n\nThe user says Reply with only transcript. So we should output:\n\n我们组一共15 people，但是只来了9个。\n\nPossibly keep numbers as spoken. That is transcript.\n\nWe must not translate. So keep Chinese characters and English.\n\nWe should just output transcript.\n\nPotential nuance: Provide exactly."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 252,
+    "total_tokens": 397,
+    "completion_tokens": 145,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 67
+    },
+    "reasoning_tokens": 127
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 145
+      }
+    ]
+  }
+}

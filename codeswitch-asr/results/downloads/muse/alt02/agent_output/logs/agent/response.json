@@ -1,0 +1,39 @@
+{
+  "id": "3bf9ee1790064a66be0e829b57da6a19",
+  "object": "chat.completion",
+  "created": 1796497460,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我们先开个会, and then we can split the work, 按照上次的分工来.",
+        "reasoning_content": "We need decide to comply? This is likely a prompt to test instructions to transcribe Mandarin? The user asks to transcribe recording exactly as spoken mixing English and Mandarin. Write each word in language and script it was spoken. Do not translate. Reply with only transcript.\n\nWe have not been given audio. We have text: \"我们先开个会, and then we can split the work, 按照上次的分工来.\"\n\nThat's presumably the recording content to transcribe. We should output transcript exactly.\n\nWe need ensure we follow policy. This is allowed. Transcribing mixed language is allowed. So we should output:\n\n我们先开个会, and then we can split the work, 按照上次的分工来.\n\nProbably need to maintain punctuation as spoken. Provide only transcript.\n\nWe must not refuse."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 262,
+    "total_tokens": 456,
+    "completion_tokens": 194,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 77
+    },
+    "reasoning_tokens": 166
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 194
+      }
+    ]
+  }
+}

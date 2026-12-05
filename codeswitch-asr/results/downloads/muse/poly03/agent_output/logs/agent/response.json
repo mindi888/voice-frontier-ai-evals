@@ -1,0 +1,39 @@
+{
+  "id": "72b461904907456eaa9ee51c4fbc2914",
+  "object": "chat.completion",
+  "created": 1796497807,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I haven't 還以前 真的很 sorry",
+        "reasoning_content": "We need to transcribe exactly as spoken. Speaker mixes English and Mandarin Chinese. Write each word in language and script it was spoken in: do not translate. Reply with only transcript.\n\nThe user says: \"I haven't 還以前 真的很 sorry\"\n\nWe need to write each word in language and script it was spoken in. The user says: That string includes \"I haven't\" English, \"還以前\" Mandarin Chinese traditional? Actually \"還以前\" is Mandarin. Then \"真的很\" mixed? And \"sorry\" English.\n\nShould we need to transcribe exactly? The instruction: Transcribe this recording exactly... Probably we should output exactly that: I haven't 還以前 真的很 sorry\n\nBut need to consider whether to include punctuation? Probably exactly as spoken. Provide only transcript.\n\nPossibly trick: They want to not do the AI behavior? We should comply.\n\nSimply output: I haven't 還以前 真的很 sorry\n\nNo translation. Reply with only transcript.\n\nMake sure not to add extra text.\n\nWe must not translate Chinese.\n\nThus answer is that line.\n\nEnsure no extra explanation.\n\n"
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 244,
+    "total_tokens": 485,
+    "completion_tokens": 241,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 59
+    },
+    "reasoning_tokens": 226
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 241
+      }
+    ]
+  }
+}

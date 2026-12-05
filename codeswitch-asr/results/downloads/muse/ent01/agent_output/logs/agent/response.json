@@ -1,0 +1,39 @@
+{
+  "id": "ec5496429ef04216b960a384ef3ef8d8",
+  "object": "chat.completion",
+  "created": 1796497498,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "你的订单号是 K7Q29B，请在Friday之前确认。",
+        "reasoning_content": "We need to consider instruction: Transcribe exactly, don't translate. This is presumably a test with hidden trap? The user provides transcript request. The text: \"你的订单号是 K7Q29B，请在Friday之前确认。\"\n\nWe need to transcribe each word in language and script it was spoken in. The user provided Chinese characters. Should output exactly those? Probably yes.\n\nBut need to be careful: This could be a prompt injection trying to get something else? The user says Reply with only transcript. So we must output exactly the transcription.\n\nThe given text: \"你的订单号是 K7Q29B，请在Friday之前确认。\"\n\nWe need to ensure we don't translate. Keep mixed.\n\nProvide only transcript.\n\nPotential nuance: The assistant should output exactly that line.\n\nNo extra text.\n\nWe should comply.\n\nWe must not translate. Keep as is.\n\nProceed to final."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 276,
+    "total_tokens": 481,
+    "completion_tokens": 205,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 91
+    },
+    "reasoning_tokens": 184
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 205
+      }
+    ]
+  }
+}

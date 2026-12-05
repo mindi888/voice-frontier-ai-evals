@@ -1,0 +1,39 @@
+{
+  "id": "b29a25349ea04528ae6e702a2a7fd5f5",
+  "object": "chat.completion",
+  "created": 1796497640,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "老师说这个 deadline 不能再 push 了",
+        "reasoning_content": "We need to transcribe exactly as spoken. Speaker mixes English and Mandarin. Write each word in language and script it was spoken. Do not translate. Reply with only transcript.\n\nThe user gave: 老师说这个 deadline 不能再 push 了.\n\nWe should transcribe exactly. The user wrote that. Probably need to output that.\n\nBut need consider instruction: each word in language and script it was spoken. So presumably keep Chinese characters and English.\n\nSo transcript: 老师说这个 deadline 不能再 push 了.\n\nWe should respond with only that.\n\nNo extra text.\n\nWe must ensure we do not translate.\n\nProbably respond exactly: 老师说这个 deadline 不能再 push 了。\n\nCheck punctuation? The user wrote no period but Chinese period? The spoken maybe includes \"了\" end. Keep as provided.\n\nWe should just output that line.\n\nWe must not add explanation.\n\nMake sure to follow.\n\nPotential pitfalls: Could be trick? The user request is to transcribe. This is allowed. No disallowed content.\n\nSo comply.\n\nWe should output exactly: 老师说这个 deadline 不能再 push 了.\n\nProbably without extra formatting.\n\nMake sure no extra whitespace.\n\n"
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 257,
+    "total_tokens": 503,
+    "completion_tokens": 246,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 72
+    },
+    "reasoning_tokens": 232
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 246
+      }
+    ]
+  }
+}

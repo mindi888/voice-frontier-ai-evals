@@ -1,0 +1,39 @@
+{
+  "id": "a8a124e57f33413ca99acbcfc322a897",
+  "object": "chat.completion",
+  "created": 1796497728,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我要三份不是三十",
+        "reasoning_content": "We need to transcribe exactly as spoken. Speaker mixes English and Mandarin Chinese. Write each word in language and script it was spoken in: do not translate. Reply with only transcript.\n\nUser says: \"我要三份不是三十\"\n\nWe should transcribe that. Should we include pinyin? No, Chinese characters.\n\nThe prompt says transcribe this recording exactly as spoken. The speaker mixes English and Mandarin Chinese. Write each word in the language and script it was spoken in: do not translate.\n\nWe need to do that. So output: 我要三份不是三十\n\nBut we must ensure we don't translate. We need to respond with only transcript. Probably just that line.\n\nWe need to consider if there's trick? The user says do not translate. We should output Chinese.\n\nWe should comply. This is a transcribe request. It's straightforward.\n\nWe must not add extra text. Just transcript.\n\nPossibly add punctuation? Exactly as spoken. Probably no punctuation.\n\nSo output: 我要三份不是三十\n\nMake sure we don't add English translation.\n\nWe should comply.\n\nWe must not add \"Here is transcript\". Just transcript.\n\nWe should respond with only transcript.\n\nProbably also need to consider that the user intentionally gave Chinese. We should output it.\n\nWe have to ensure we follow instruction: Write each word in the language and script it was spoken in: do not translate.\n\nThus output Chinese characters.\n\nWe should do that.\n\nPotential nuance: The instruction says Reply with only the transcript. So we must not add anything else.\n\nWe should output exactly that.\n\nWe should not add explanation.\n\nWe should output: 我要三份不是三十\n\nThat's it."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 238,
+    "total_tokens": 583,
+    "completion_tokens": 345,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 53
+    },
+    "reasoning_tokens": 334
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 345
+      }
+    ]
+  }
+}

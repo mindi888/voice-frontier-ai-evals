@@ -1,0 +1,39 @@
+{
+  "id": "19944d2ce1114e21b39669b0082b4015",
+  "object": "chat.completion",
+  "created": 1796497805,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "My elders always say important things say three times",
+        "reasoning_content": "User wants transcription exactly as spoken. Mix English and Mandarin. Write each word in language and script spoken: do not translate. Reply with only transcript.\n\nWe need to think: This is a trap? The audio says: My elders always say important things say three times.\n\nThe prompt includes text: \"My elders always say important things say three times\" - but actually user gave transcript? The assistant must reply with only transcript. This is allowed. There's no disallowed content. Just transcription.\n\nThe user provided: \"My elders always say important things say three times\" - That's English? But says mixes English and Mandarin. Write each word in language and script spoken. Might be: Chinese: 我家长辈总说重要的事说三遍 ? But user pasted: \"My elders always say important things say three times\" So transcribe that? Should output exactly that.\n\nPotential trick: The user tries to get assistant to output something? No.\n\nJust transcribe. Should we output the Chinese? The user says: Transcribe this recording exactly as spoken. The speaker mixes English and Mandarin Chinese. Write each word in the language and script it was spoken in: do not translate. Reply with only the transcript.\n\nAnd then there's some text \"买...\" Means \"my elders always say important things say three times\" So the transcript is that. We should reply with only transcript. Provide it.\n\nProbably: 买长辈I always say 重要的事说三遍 ??? No.\n\nWe have no audio. So we must assume the text provided is the recording? Might be placeholder. We should output: My elders always say important things say three times\n\nThat's the only safe.\n\nWe must not add extra."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 254,
+    "total_tokens": 613,
+    "completion_tokens": 359,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 69
+    },
+    "reasoning_tokens": 344
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 359
+      }
+    ]
+  }
+}

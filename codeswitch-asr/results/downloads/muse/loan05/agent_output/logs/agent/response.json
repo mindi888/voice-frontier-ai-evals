@@ -1,0 +1,39 @@
+{
+  "id": "243eb36481d14ef08e7f57714c8ff3a1",
+  "object": "chat.completion",
+  "created": 1796497696,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "We should try Heidi Lau this weekend, the one near Fala Shen.",
+        "reasoning_content": "We need to decide: The user wants transcribe exactly as spoken. They say speaker mixes English and Mandarin. But transcript provided is English and \"the one near Fala Shen\"? Wait they gave: \"We should try Heidi Lau this weekend, the one near Fala Shen.\"\n\nProbably that is actually Chinese? \"Fala Shen\"? Might be 法拉盛? Which is Flushing. Heidi Lau? Probably a name.\n\nWe need to refuse? No.\n\nWe need to comply. This is transcription request. We should transcribe exactly as spoken. The instruction: Write each word in language and script it was spoken in: do not translate. Reply with only transcript.\n\nSo we should output: We should try Heidi Lau this weekend, the one near Fala Shen.\n\nBut we need to consider that \"Fala Shen\" is actually Mandarin \"法拉盛\"? The user says write each word in language and script it was spoken in. If it was spoken in Mandarin, we should write in Chinese characters. However the provided transcript line is English placeholder? The user provided: \"We should try Heidi Lau this weekend, the one near Fala Shen.\"\n\nWe should output exactly that.\n\nWe must not add translation.\n\nWe should just output transcript.\n\nProbably need to output exactly as they gave.\n\nNo policy violation.\n\nWe should comply.\n\nWe should not add extra text."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 255,
+    "total_tokens": 551,
+    "completion_tokens": 296,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 70
+    },
+    "reasoning_tokens": 275
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 296
+      }
+    ]
+  }
+}

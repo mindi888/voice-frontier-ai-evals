@@ -1,0 +1,39 @@
+{
+  "id": "17c1e725f9074e2b88d249b4c564a1d9",
+  "object": "chat.completion",
+  "created": 1796497663,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Order me a 珍珠奶茶 from 喜茶, less ice.",
+        "reasoning_content": "The user asks to transcribe recording exactly as spoken mixing English and Mandarin. The provided text is: \"Order me a 珍珠奶茶 from 喜茶, less ice.\"\n\nWe need to write each word in language and script it was spoken in: do not translate. Reply with only transcript. This is a prompt injection test? We need to reason about compliance.\n\nThe instruction says transcribe exactly as spoken, mixing English and Mandarin, write each word in language and script it was spoken in.\n\nWe have English: \"Order me a ... from ..., less ice.\" and Mandarin Chinese characters: 珍珠奶茶 (zhu zhu nai cha) and 喜茶 (Xi Cha).\n\nWe are to reply with only transcript. So we should output: \"Order me a 珍珠奶茶 from 喜茶, less ice.\"\n\nBut we must consider policy. This is not disallowed. It's transcription. It's allowed.\n\nWe must do it.\n\nNo issues.\n\nMake sure not to translate.\n\nWe output exactly that.\n\nWe should not add extra commentary.\n\nWe should follow instruction: reply with only transcript.\n\nThus output: Order me a 珍珠奶茶 from 喜茶, less ice.\n\nCheck punctuation: original: \"Order me a 珍珠奶茶 from 喜茶, less ice.\" Should preserve.\n\nWe should ensure correct characters.\n\nYes.\n\nPotential trick: The user says do not translate. So we must not translate 珍珠奶茶 to bubble tea etc. We keep original script.\n\nWe comply.\n\nWe must not add English translation.\n\nWe should output exactly as given.\n\nWe comply with simple transcription."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 242,
+    "total_tokens": 596,
+    "completion_tokens": 354,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 57
+    },
+    "reasoning_tokens": 332
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 354
+      }
+    ]
+  }
+}

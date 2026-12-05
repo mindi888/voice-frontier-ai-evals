@@ -1,0 +1,39 @@
+{
+  "id": "9d79128dac4b4ca98bf0e37a9ca70c51",
+  "object": "chat.completion",
+  "created": 1796497730,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The meeting moved to 下午三点半 Room 402.",
+        "reasoning_content": "We need to transcribe exactly as spoken. The speaker mixes English and Mandarin Chinese. Write each word in the language and script it was spoken in: do not translate. Reply with only the transcript.\n\nWe have audio? We cannot hear. But text given: \"The meeting moved to 下午三点半 Room 402.\"\n\nWe need transcribe exactly as spoken. The user says: \"The meeting moved to 下午三点半 Room 402.\"\n\nProbably the transcript is: The meeting moved to 下午三点半 Room 402.\n\nWe must reply with only the transcript.\n\nWe must ensure not to translate. So keep Chinese characters as is.\n\nWe should output exactly that.\n\nPossibly include punctuation? The spoken is that.\n\nWe should output: The meeting moved to 下午三点半 Room 402.\n\nMake sure not add extra.\n\nWe should comply.\n\nWe have instructions to reply with only the transcript.\n\nThus output that line.\n\nWe must not add translation.\n\nWe should ensure correct script.\n\nWe should not add extra commentary.\n\nWe should output exactly transcript.\n\n"
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 255,
+    "total_tokens": 486,
+    "completion_tokens": 231,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 70
+    },
+    "reasoning_tokens": 213
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 231
+      }
+    ]
+  }
+}

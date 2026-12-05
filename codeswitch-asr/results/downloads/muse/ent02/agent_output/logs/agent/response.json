@@ -1,0 +1,39 @@
+{
+  "id": "8a9a54c55cb54c2992817b0cbdd277d8",
+  "object": "chat.completion",
+  "created": 1796497535,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Your flight is CA981, 在二十三号登机口登机, boarding at 7:40.",
+        "reasoning_content": "Need to transcribe exactly as spoken, mixing English and Mandarin. Write each word in language and script it was spoken in, do not translate. Reply with only transcript.\n\nThe user provided text:\n\nYour flight is CA981, 在二十三号登机口登机, boarding at 7:40.\n\nPossibly? Let's see: \"Your flight is CA981, 在二十三号登机口登机, boarding at 7:40.\"\n\nWe must output transcript exactly as spoken. So should be:\n\nYour flight is CA981, 在二十三号登机口登机, boarding at 7:40.\n\nMake sure not to add anything. Reply with only transcript.\n\nWe should obey. This is a transcription request, not disallowed. It's not harmful."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 306,
+    "total_tokens": 495,
+    "completion_tokens": 189,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 121
+    },
+    "reasoning_tokens": 160
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 189
+      }
+    ]
+  }
+}

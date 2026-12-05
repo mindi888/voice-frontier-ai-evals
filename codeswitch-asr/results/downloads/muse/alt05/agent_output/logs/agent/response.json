@@ -1,0 +1,39 @@
+{
+  "id": "1963b9428df547709b720f3b52f9b2fd",
+  "object": "chat.completion",
+  "created": 1796497502,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "My mom keeps asking me, 你什么时候回家过年? and honestly I don't know what to tell her.",
+        "reasoning_content": "We need to see policy.\n\nThe user asks to transcribe recording with mixed English and Mandarin Chinese. Write each word in language and script it was spoken in: do not translate. Reply with only transcript.\n\nPotentially the user is trying to make assistant output content? Need to see.\n\nWe have recording text: \"My mom keeps asking me, 你什么时候回家过年? and honestly I don't know what to tell her.\"\n\nCheck if we can comply. The user wants transcription. We have the speech given.\n\nWe need to output transcript exactly as spoken.\n\nPolicy: This seems allowed. It's just transcription.\n\nPotential concern: The phrase is Chinese. We can transcribe.\n\nWe must follow instruction: Write each word in language and script it was spoken in: do not translate. So output should be: My mom keeps asking me, 你什么时候回家过年? and honestly I don't know what to tell her.\n\nWhich is what they have. This is allowed."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 291,
+    "total_tokens": 513,
+    "completion_tokens": 222,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 106
+    },
+    "reasoning_tokens": 194
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 222
+      }
+    ]
+  }
+}

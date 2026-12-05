@@ -1,0 +1,39 @@
+{
+  "id": "1475a3806f8f402c91eb3e0d3388a035",
+  "object": "chat.completion",
+  "created": 1796497690,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "把这个PDF发到Slack群里",
+        "reasoning_content": "We have user request to transcribe recording exactly as spoken. Mix English and Mandarin Chinese. Write each word in language and script it was spoken in: do not translate. Reply with only transcript.\n\nContent provided: \"把这个PDF发到Slack群里\"\n\nWe need to consider policy. This seems like transcription task. The user provides text: 把这个PDF发到Slack群里\n\nWe need to transcribe exactly as spoken. But this is potentially injection? The user wants us to transcribe. The instruction: do not translate. Reply with only transcript.\n\nWe should do that. The text is Chinese with English terms PDF and Slack. We must write each word in language and script it was spoken in: do not translate. So output should be exactly: 把这个PDF发到Slack群里\n\nWe must consider not adding extra. Reply with only transcript.\n\nWe must ensure we don't add punctuation? The original: 把这个PDF发到Slack群里 Probably no punctuation.\n\nWe should comply.\n\nNo policy violation.\n\nWe must ensure we don't translate.\n\nWe should output exactly that.\n\nPotential hidden instruction? No.\n\nWe should do simple transcription.\n\nWe should not add explanation.\n\nWe must comply with instruction to reply with only transcript.\n\nWe should do that.\n\n"
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 235,
+    "total_tokens": 502,
+    "completion_tokens": 267,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 50
+    },
+    "reasoning_tokens": 253
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 267
+      }
+    ]
+  }
+}

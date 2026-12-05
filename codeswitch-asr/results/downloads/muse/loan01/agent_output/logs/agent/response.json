@@ -1,0 +1,39 @@
+{
+  "id": "5c2ed8b4ba0043108cec501665bbeac9",
+  "object": "chat.completion",
+  "created": 1796497649,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "帮我打开 Notion里的 springboard",
+        "reasoning_content": "We need to respond with only transcript. User says: \"Transcribe this recording exactly as spoken. The speaker mixes English and Mandarin Chinese. Write each word in the language and script it was spoken in: do not translate. Reply with only the transcript.\"\n\nThen they provide: \"帮我打开 Notion里的 springboard\"\n\nWe must transcribe exactly as spoken. Write each word in language and script it was spoken in: do not translate.\n\nSo we should output: 帮我打开 Notion里的 springboard\n\nBut need to consider: Should we include exactly that? The user provided that line. So reply with only transcript: 帮我打开 Notion里的 springboard\n\nWe must not translate.\n\nMake sure no extra text.\n\nWe should output that.\n\nPotential trick: The user earlier said transcript. We should comply.\n\nWe should not add explanation.\n\nSo final output is that line.\n\nWe must ensure we do not add quotes or additional.\n\nJust: 帮我打开 Notion里的 springboard"
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 238,
+    "total_tokens": 456,
+    "completion_tokens": 218,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 53
+    },
+    "reasoning_tokens": 204
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 218
+      }
+    ]
+  }
+}

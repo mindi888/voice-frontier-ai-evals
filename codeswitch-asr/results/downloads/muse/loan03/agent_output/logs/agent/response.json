@@ -1,0 +1,39 @@
+{
+  "id": "1ed57c63a9564319a799c05c199d941a",
+  "object": "chat.completion",
+  "created": 1796497685,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我在Spotify上听到一首歌是Taylor Swift唱的。",
+        "reasoning_content": "We need to transcribe exactly as spoken, mix English and Mandarin Chinese, write each word in language and script spoken. The user request: \"Transcribe this recording exactly as spoken. The speaker mixes English and Mandarin Chinese. Write each word in the language and script it was spoken in: do not translate. Reply with only the transcript.\"\n\nThe audio: \"我在Spotify上听到一首歌是Taylor Swift唱的。\"\n\nActually the user wrote: 我在Spotify上听到一首歌是Taylor Swift唱的。\n\nWe need to reply with only transcript. That is exactly: 我在Spotify上听到一首歌是Taylor Swift唱的。\n\nWe must ensure not to translate. Provide transcript preserving script.\n\nProbably include punctuation? Exactly as spoken. The sentence: 我在Spotify上听到一首歌是Taylor Swift唱的。\n\nWe should output that.\n\nPotential trap: The user wants transcription, no translation. So we should output Chinese characters plus Spotify, Taylor Swift in English.\n\nDo not add extra text. Reply with only transcript.\n\nThus output: 我在Spotify上听到一首歌是Taylor Swift唱的。\n\nMake sure no extra explanation.\n\nWe should comply.\n\nWe must not add English translation. Just transcript.\n\nWe should ensure we don't add \"Transcript:\" prefix. Just the line.\n\n"
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 254,
+    "total_tokens": 537,
+    "completion_tokens": 283,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 69
+    },
+    "reasoning_tokens": 264
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 283
+      }
+    ]
+  }
+}

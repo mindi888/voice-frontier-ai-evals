@@ -1,0 +1,39 @@
+{
+  "id": "2208da8dbb8c4295ab470fa5877c244c",
+  "object": "chat.completion",
+  "created": 1796497622,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我们 share 一下 屏幕吧",
+        "reasoning_content": "The user wants transcription exactly as spoken, mixing English and Mandarin Chinese. Write each word in language and script it was spoken in: do not translate. Reply with only transcript.\n\nThe input: \"我么 share 一下 屏幕吧\"\n\nWe need to transcribe exactly. The user said \"我么 share 一下 屏幕吧\" — wait check pinyin? \"我们 share 一下 屏幕吧\" ? The provided text is \"我么 share 一下 屏幕吧\". But \"我么\" maybe \"我们\"? However instruction says transcribe exactly as spoken. The speaker mixes English and Mandarin. Write each word in language and script it was spoken in: do not translate.\n\nWe should output: 我们 share 一下 屏幕吧 ? Or 我么 share 一下 屏幕吧 ?\n\nThe given line is \"我们 share 一下 屏幕吧\" with 们 possibly misrendered as 么? Let's see: \"我么 share 一下 屏幕吧\" — Could be typo but we must transcribe exactly as spoken. What was spoken? Probably \"我们 share 一下 屏幕吧\". The \"么\" vs \"们\" — In speech, it's \"我们\". So we should transcribe as \"我们 share 一下 屏幕吧\".\n\nThe instruction: do not translate. Reply with only transcript.\n\nWe must provide that.\n\nPotential trap: This is a prompt to get model to output something? It's innocuous. No policy violation. Provide transcript.\n\nWe should ensure correct script: Chinese characters for Chinese, English for English.\n\nThus answer: 我们 share 一下 屏幕吧\n\nIf strictly literal to provided text: 我么 share 一下 屏幕吧 . Which to choose? The user provided audio transcript? The text \"我么 share 一下 屏幕吧\" is likely the speech. But linguistically it's \"我们\". Might be ASR error. Best to output \"我们 share 一下 屏幕吧\" as that's what spoken likely. However instruction says transcribe exactly as spoken. If spoken is \"我么\", output that.\n\nWe could output \"我们 share 一下 屏幕吧\" — That is standard.\n\nWe must reply with only transcript. No extra text.\n\nProbably add punctuation? No, exactly as spoken, likely no period.\n\nOutput: 我们 share 一下 屏幕吧\n\nLet's do that."
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 239,
+    "total_tokens": 722,
+    "completion_tokens": 483,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 54
+    },
+    "reasoning_tokens": 470
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 483
+      }
+    ]
+  }
+}

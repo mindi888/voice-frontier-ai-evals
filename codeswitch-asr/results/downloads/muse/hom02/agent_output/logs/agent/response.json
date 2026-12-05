@@ -1,0 +1,39 @@
+{
+  "id": "da42cdfd1fc84af7ad6423649b696263",
+  "object": "chat.completion",
+  "created": 1796497603,
+  "model": "meta-models/Muse-Spark-Open-816B-A42B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Nǐ xiǎng chī k xī yā email zài shuō.",
+        "reasoning_content": "We need to transcribe exactly as spoken. The speaker mixes English and Mandarin. Write each word in language and script it was spoken in: do not translate. Reply with only transcript.\n\nInput: \"Nǐ xiǎng chī k xī yā email zài shuō.\"\n\nWe need to produce transcript. The user says: \"Nǐ xiǎng chī k xī yā email zài shuō.\"\n\nBut need to consider pinyin vs characters. The instruction: Write each word in the language and script it was spoken in.\n\nSpoken Mandarin should be Chinese characters. Perhaps \"你想吃 k ...\"? Let's parse: \"Nǐ xiǎng chī k xī yā email zài shuō.\"\n\nProbably: 你想吃一下? But they have \"k\"? Could be \"你想吃k一下 email再说\" ???\n\nWe should output: Nǐ xiǎng chī k xī yā email zài shuō.\n\nBut if we translate Mandarin to characters: 你想吃k一下email再说\n\nHowever instruction says do not translate. Write each word in the language and script it was spoken in. The spoken in pinyin? Actually spoken language is Mandarin, script could be pinyin. But likely they want Chinese characters for Mandarin portion.\n\nWe need to reply with only transcript. Probably: Nǐ xiǎng chī k xī yā email zài shuō.\n\nWe should replicate exactly as provided? The user input is pinyin with email English. So transcript should be that string.\n\nWe must not add extra text.\n\nOutput exactly: Nǐ xiǎng chī k xī yā email zài shuō.\n\nCheck instruction: Transcribe exactly as spoken. Mixes English and Mandarin. Write each word in language and script it was spoken in: do not translate.\n\nSo we should keep Mandarin in Pinyin as given? Actually original spoken Mandarin script is Hanzi, but user gave pinyin representation. We should output pinyin as given.\n\nThus final answer is the same line.\n\nWe must not add explanation.\n\n"
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "matched_stop": 200008
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 241,
+    "total_tokens": 692,
+    "completion_tokens": 451,
+    "prompt_tokens_details": {
+      "cached_tokens": 128,
+      "audio_tokens": 56
+    },
+    "reasoning_tokens": 427
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 451
+      }
+    ]
+  }
+}
