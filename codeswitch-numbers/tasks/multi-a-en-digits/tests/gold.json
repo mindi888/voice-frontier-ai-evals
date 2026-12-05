@@ -1,0 +1,13 @@
+{
+  "id": "multi-a-en-digits",
+  "type": "multi",
+  "item": "a",
+  "frame": "en",
+  "form": "digits",
+  "text": "I need 3 apples, 5 pears, and 2 lemons.",
+  "critical_spans": [
+    "3",
+    "5",
+    "2"
+  ]
+}

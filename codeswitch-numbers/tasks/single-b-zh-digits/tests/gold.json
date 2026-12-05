@@ -1,0 +1,11 @@
+{
+  "id": "single-b-zh-digits",
+  "type": "single",
+  "item": "b",
+  "frame": "zh",
+  "form": "digits",
+  "text": "公交车每7分钟来一班。",
+  "critical_spans": [
+    "7"
+  ]
+}

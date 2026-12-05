@@ -1,0 +1,11 @@
+{
+  "id": "digits10-a-en-digits",
+  "type": "digits10",
+  "item": "a",
+  "frame": "en",
+  "form": "digits",
+  "text": "My phone number is 13807214596.",
+  "critical_spans": [
+    "13807214596"
+  ]
+}

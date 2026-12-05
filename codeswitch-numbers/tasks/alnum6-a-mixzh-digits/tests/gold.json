@@ -1,0 +1,11 @@
+{
+  "id": "alnum6-a-mixzh-digits",
+  "type": "alnum6",
+  "item": "a",
+  "frame": "mixzh",
+  "form": "digits",
+  "text": "你的 booking reference 是K7Q29B。",
+  "critical_spans": [
+    "K7Q29B"
+  ]
+}

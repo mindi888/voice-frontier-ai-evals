@@ -1,0 +1,11 @@
+{
+  "id": "single-a-mixen-words",
+  "type": "single",
+  "item": "a",
+  "frame": "mixen",
+  "form": "words",
+  "text": "Please bring three chairs to 会议室。",
+  "critical_spans": [
+    "3"
+  ]
+}

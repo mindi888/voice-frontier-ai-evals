@@ -1,0 +1,11 @@
+{
+  "id": "digits4-a-en-digits",
+  "type": "digits4",
+  "item": "a",
+  "frame": "en",
+  "form": "digits",
+  "text": "Your pickup number is 8315.",
+  "critical_spans": [
+    "8315"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "multi-a-zh-words",
+  "type": "multi",
+  "item": "a",
+  "frame": "zh",
+  "form": "words",
+  "text": "我要三个苹果、五个梨和两个柠檬。",
+  "critical_spans": [
+    "3",
+    "5",
+    "2"
+  ]
+}

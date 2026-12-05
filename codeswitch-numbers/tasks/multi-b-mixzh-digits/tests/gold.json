@@ -1,0 +1,13 @@
+{
+  "id": "multi-b-mixzh-digits",
+  "type": "multi",
+  "item": "b",
+  "frame": "mixzh",
+  "form": "digits",
+  "text": "订4个 pizza、6份 salad 和8杯饮料。",
+  "critical_spans": [
+    "4",
+    "6",
+    "8"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "cardinal-b-mixzh-digits",
+  "type": "cardinal",
+  "item": "b",
+  "frame": "mixzh",
+  "form": "digits",
+  "text": "大约有2380人来看了这场 concert。",
+  "critical_spans": [
+    "2380"
+  ]
+}

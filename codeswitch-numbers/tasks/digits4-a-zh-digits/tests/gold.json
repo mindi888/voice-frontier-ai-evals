@@ -1,0 +1,11 @@
+{
+  "id": "digits4-a-zh-digits",
+  "type": "digits4",
+  "item": "a",
+  "frame": "zh",
+  "form": "digits",
+  "text": "你的取餐号是8315。",
+  "critical_spans": [
+    "8315"
+  ]
+}

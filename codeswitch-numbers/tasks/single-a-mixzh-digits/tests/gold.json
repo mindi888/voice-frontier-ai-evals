@@ -1,0 +1,11 @@
+{
+  "id": "single-a-mixzh-digits",
+  "type": "single",
+  "item": "a",
+  "frame": "mixzh",
+  "form": "digits",
+  "text": "请搬3把椅子到 meeting room。",
+  "critical_spans": [
+    "3"
+  ]
+}

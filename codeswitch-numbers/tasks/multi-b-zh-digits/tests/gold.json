@@ -1,0 +1,13 @@
+{
+  "id": "multi-b-zh-digits",
+  "type": "multi",
+  "item": "b",
+  "frame": "zh",
+  "form": "digits",
+  "text": "订4个披萨、6份沙拉和8杯饮料。",
+  "critical_spans": [
+    "4",
+    "6",
+    "8"
+  ]
+}

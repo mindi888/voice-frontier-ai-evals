@@ -1,0 +1,11 @@
+{
+  "id": "digits4-a-mixzh-digits",
+  "type": "digits4",
+  "item": "a",
+  "frame": "mixzh",
+  "form": "digits",
+  "text": "你的 pickup number 是8315。",
+  "critical_spans": [
+    "8315"
+  ]
+}

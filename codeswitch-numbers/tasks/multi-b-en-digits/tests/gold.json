@@ -1,0 +1,13 @@
+{
+  "id": "multi-b-en-digits",
+  "type": "multi",
+  "item": "b",
+  "frame": "en",
+  "form": "digits",
+  "text": "Order 4 pizzas, 6 salads, and 8 drinks.",
+  "critical_spans": [
+    "4",
+    "6",
+    "8"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "multi-a-mixen-words",
+  "type": "multi",
+  "item": "a",
+  "frame": "mixen",
+  "form": "words",
+  "text": "I need three 苹果, five 梨, and two 柠檬。",
+  "critical_spans": [
+    "3",
+    "5",
+    "2"
+  ]
+}

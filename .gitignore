@@ -3,3 +3,5 @@ __pycache__/
 .DS_Store
 codeswitch-tts/results/
 codeswitch-tts/labels/key.json
+codeswitch-numbers/results/*/
+codeswitch-numbers/labels/key.json

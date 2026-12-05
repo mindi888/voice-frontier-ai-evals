@@ -1,0 +1,11 @@
+{
+  "id": "single-a-zh-digits",
+  "type": "single",
+  "item": "a",
+  "frame": "zh",
+  "form": "digits",
+  "text": "请搬3把椅子到会议室。",
+  "critical_spans": [
+    "3"
+  ]
+}

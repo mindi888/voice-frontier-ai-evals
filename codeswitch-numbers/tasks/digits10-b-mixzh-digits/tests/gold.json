@@ -1,0 +1,11 @@
+{
+  "id": "digits10-b-mixzh-digits",
+  "type": "digits10",
+  "item": "b",
+  "frame": "mixzh",
+  "form": "digits",
+  "text": "Front desk 的电话是617 492 3058。",
+  "critical_spans": [
+    "6174923058"
+  ]
+}

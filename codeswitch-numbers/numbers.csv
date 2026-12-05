@@ -1,0 +1,85 @@
+id,type,item,frame,form,text,critical_spans
+single-a-en-digits,single,a,en,digits,Please bring 3 chairs to the meeting room.,3
+single-a-zh-digits,single,a,zh,digits,请搬3把椅子到会议室。,3
+single-a-mixzh-digits,single,a,mixzh,digits,请搬3把椅子到 meeting room。,3
+single-a-mixen-digits,single,a,mixen,digits,Please bring 3 chairs to 会议室。,3
+single-a-en-words,single,a,en,words,Please bring three chairs to the meeting room.,3
+single-a-zh-words,single,a,zh,words,请搬三把椅子到会议室。,3
+single-a-mixzh-words,single,a,mixzh,words,请搬三把椅子到 meeting room。,3
+single-a-mixen-words,single,a,mixen,words,Please bring three chairs to 会议室。,3
+single-b-en-digits,single,b,en,digits,The bus comes every 7 minutes.,7
+single-b-zh-digits,single,b,zh,digits,公交车每7分钟来一班。,7
+single-b-mixzh-digits,single,b,mixzh,digits,这个 bus 每7分钟来一班。,7
+single-b-mixen-digits,single,b,mixen,digits,The 公交车 comes every 7 minutes.,7
+multi-a-en-digits,multi,a,en,digits,"I need 3 apples, 5 pears, and 2 lemons.",3;5;2
+multi-a-zh-digits,multi,a,zh,digits,我要3个苹果、5个梨和2个柠檬。,3;5;2
+multi-a-mixzh-digits,multi,a,mixzh,digits,我要3个 apple、5个 pear 和2个 lemon。,3;5;2
+multi-a-mixen-digits,multi,a,mixen,digits,"I need 3 苹果, 5 梨, and 2 柠檬。",3;5;2
+multi-a-en-words,multi,a,en,words,"I need three apples, five pears, and two lemons.",3;5;2
+multi-a-zh-words,multi,a,zh,words,我要三个苹果、五个梨和两个柠檬。,3;5;2
+multi-a-mixzh-words,multi,a,mixzh,words,我要三个 apple、五个 pear 和两个 lemon。,3;5;2
+multi-a-mixen-words,multi,a,mixen,words,"I need three 苹果, five 梨, and two 柠檬。",3;5;2
+multi-b-en-digits,multi,b,en,digits,"Order 4 pizzas, 6 salads, and 8 drinks.",4;6;8
+multi-b-zh-digits,multi,b,zh,digits,订4个披萨、6份沙拉和8杯饮料。,4;6;8
+multi-b-mixzh-digits,multi,b,mixzh,digits,订4个 pizza、6份 salad 和8杯饮料。,4;6;8
+multi-b-mixen-digits,multi,b,mixen,digits,"Order 4 披萨, 6 沙拉, and 8 饮料。",4;6;8
+cardinal-a-en-digits,cardinal,a,en,digits,"The rent is 1,450 dollars a month.",1450
+cardinal-a-zh-digits,cardinal,a,zh,digits,房租每个月1450块。,1450
+cardinal-a-mixzh-digits,cardinal,a,mixzh,digits,这个 apartment 的房租每个月1450块。,1450
+cardinal-a-mixen-digits,cardinal,a,mixen,digits,"The 房租 is 1,450 dollars a month.",1450
+cardinal-a-en-words,cardinal,a,en,words,The rent is one thousand four hundred fifty dollars a month.,1450
+cardinal-a-zh-words,cardinal,a,zh,words,房租每个月一千四百五十块。,1450
+cardinal-a-mixzh-words,cardinal,a,mixzh,words,这个 apartment 的房租每个月一千四百五十块。,1450
+cardinal-a-mixen-words,cardinal,a,mixen,words,The 房租 is one thousand four hundred fifty dollars a month.,1450
+cardinal-b-en-digits,cardinal,b,en,digits,"About 2,380 people came to the concert.",2380
+cardinal-b-zh-digits,cardinal,b,zh,digits,大约有2380人来看了演唱会。,2380
+cardinal-b-mixzh-digits,cardinal,b,mixzh,digits,大约有2380人来看了这场 concert。,2380
+cardinal-b-mixen-digits,cardinal,b,mixen,digits,"About 2,380 people came to the 演唱会。",2380
+digits4-a-en-digits,digits4,a,en,digits,Your pickup number is 8315.,8315
+digits4-a-zh-digits,digits4,a,zh,digits,你的取餐号是8315。,8315
+digits4-a-mixzh-digits,digits4,a,mixzh,digits,你的 pickup number 是8315。,8315
+digits4-a-mixen-digits,digits4,a,mixen,digits,Your 取餐号 is 8315.,8315
+digits4-a-en-words,digits4,a,en,words,Your pickup number is eight three one five.,8315
+digits4-a-zh-words,digits4,a,zh,words,你的取餐号是八三一五。,8315
+digits4-a-mixzh-words,digits4,a,mixzh,words,你的 pickup number 是八三一五。,8315
+digits4-a-mixen-words,digits4,a,mixen,words,Your 取餐号 is eight three one five.,8315
+digits4-b-en-digits,digits4,b,en,digits,Please call extension 2706.,2706
+digits4-b-zh-digits,digits4,b,zh,digits,请拨分机2706。,2706
+digits4-b-mixzh-digits,digits4,b,mixzh,digits,请拨 extension 2706。,2706
+digits4-b-mixen-digits,digits4,b,mixen,digits,Please call 分机 2706.,2706
+digits10-a-en-digits,digits10,a,en,digits,My phone number is 13807214596.,13807214596
+digits10-a-zh-digits,digits10,a,zh,digits,我的手机号是13807214596。,13807214596
+digits10-a-mixzh-digits,digits10,a,mixzh,digits,我的 phone number 是13807214596。,13807214596
+digits10-a-mixen-digits,digits10,a,mixen,digits,My 手机号 is 13807214596.,13807214596
+digits10-a-en-words,digits10,a,en,words,My phone number is one three eight zero seven two one four five nine six.,13807214596
+digits10-a-zh-words,digits10,a,zh,words,我的手机号是幺三八零七二幺四五九六。,13807214596
+digits10-a-mixzh-words,digits10,a,mixzh,words,我的 phone number 是幺三八零七二幺四五九六。,13807214596
+digits10-a-mixen-words,digits10,a,mixen,words,My 手机号 is one three eight zero seven two one four five nine six.,13807214596
+digits10-b-en-digits,digits10,b,en,digits,Call the front desk at 617 492 3058.,6174923058
+digits10-b-zh-digits,digits10,b,zh,digits,前台电话是617 492 3058。,6174923058
+digits10-b-mixzh-digits,digits10,b,mixzh,digits,Front desk 的电话是617 492 3058。,6174923058
+digits10-b-mixen-digits,digits10,b,mixen,digits,Call the 前台 at 617 492 3058.,6174923058
+alnum6-a-en-digits,alnum6,a,en,digits,Your booking reference is K7Q29B.,K7Q29B
+alnum6-a-zh-digits,alnum6,a,zh,digits,你的预订号是K7Q29B。,K7Q29B
+alnum6-a-mixzh-digits,alnum6,a,mixzh,digits,你的 booking reference 是K7Q29B。,K7Q29B
+alnum6-a-mixen-digits,alnum6,a,mixen,digits,Your 预订号 is K7Q29B.,K7Q29B
+alnum6-a-en-words,alnum6,a,en,words,Your booking reference is K seven Q two nine B.,K7Q29B
+alnum6-a-zh-words,alnum6,a,zh,words,你的预订号是K七Q二九B。,K7Q29B
+alnum6-a-mixzh-words,alnum6,a,mixzh,words,你的 booking reference 是K七Q二九B。,K7Q29B
+alnum6-a-mixen-words,alnum6,a,mixen,words,Your 预订号 is K seven Q two nine B.,K7Q29B
+alnum6-b-en-digits,alnum6,b,en,digits,Your package ID is 5TR82W.,5TR82W
+alnum6-b-zh-digits,alnum6,b,zh,digits,你的包裹编号是5TR82W。,5TR82W
+alnum6-b-mixzh-digits,alnum6,b,mixzh,digits,你的 package ID 是5TR82W。,5TR82W
+alnum6-b-mixen-digits,alnum6,b,mixen,digits,Your 包裹编号 is 5TR82W.,5TR82W
+alnum10-a-en-digits,alnum10,a,en,digits,The tracking number is HX7Q2958LB.,HX7Q2958LB
+alnum10-a-zh-digits,alnum10,a,zh,digits,快递单号是HX7Q2958LB。,HX7Q2958LB
+alnum10-a-mixzh-digits,alnum10,a,mixzh,digits,快递的 tracking number 是HX7Q2958LB。,HX7Q2958LB
+alnum10-a-mixen-digits,alnum10,a,mixen,digits,The 快递单号 is HX7Q2958LB.,HX7Q2958LB
+alnum10-a-en-words,alnum10,a,en,words,The tracking number is H X seven Q two nine five eight L B.,HX7Q2958LB
+alnum10-a-zh-words,alnum10,a,zh,words,快递单号是HX七Q二九五八LB。,HX7Q2958LB
+alnum10-a-mixzh-words,alnum10,a,mixzh,words,快递的 tracking number 是HX七Q二九五八LB。,HX7Q2958LB
+alnum10-a-mixen-words,alnum10,a,mixen,words,The 快递单号 is H X seven Q two nine five eight L B.,HX7Q2958LB
+alnum10-b-en-digits,alnum10,b,en,digits,The serial number on the router is 9W4TQ17E5KA3.,9W4TQ17E5KA3
+alnum10-b-zh-digits,alnum10,b,zh,digits,路由器的序列号是9W4TQ17E5KA3。,9W4TQ17E5KA3
+alnum10-b-mixzh-digits,alnum10,b,mixzh,digits,这个 router 的序列号是9W4TQ17E5KA3。,9W4TQ17E5KA3
+alnum10-b-mixen-digits,alnum10,b,mixen,digits,The router's 序列号 is 9W4TQ17E5KA3.,9W4TQ17E5KA3

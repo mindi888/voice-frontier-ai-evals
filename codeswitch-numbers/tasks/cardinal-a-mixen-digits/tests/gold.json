@@ -1,0 +1,11 @@
+{
+  "id": "cardinal-a-mixen-digits",
+  "type": "cardinal",
+  "item": "a",
+  "frame": "mixen",
+  "form": "digits",
+  "text": "The 房租 is 1,450 dollars a month.",
+  "critical_spans": [
+    "1450"
+  ]
+}

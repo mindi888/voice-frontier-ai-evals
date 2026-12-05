@@ -1,0 +1,28 @@
+schema_version = "1.3"
+artifacts = ["/app/answer.txt"]
+
+[task]
+name = "codeswitch/tts-num-digits10-a-en-digits"
+
+[metadata.valkyrie]
+verifier_result_file = "details.json"
+
+[metadata.codeswitch]
+type = "digits10"
+item = "a"
+frame = "en"
+form = "digits"
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 120.0
+
+[verifier.environment]
+cpus = 1.0
+memory_mb = 1024
+storage_mb = 1024

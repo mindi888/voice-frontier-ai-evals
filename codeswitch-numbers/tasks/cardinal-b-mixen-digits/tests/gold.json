@@ -1,0 +1,11 @@
+{
+  "id": "cardinal-b-mixen-digits",
+  "type": "cardinal",
+  "item": "b",
+  "frame": "mixen",
+  "form": "digits",
+  "text": "About 2,380 people came to the 演唱会。",
+  "critical_spans": [
+    "2380"
+  ]
+}

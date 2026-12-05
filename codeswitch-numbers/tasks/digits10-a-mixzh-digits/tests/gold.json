@@ -1,0 +1,11 @@
+{
+  "id": "digits10-a-mixzh-digits",
+  "type": "digits10",
+  "item": "a",
+  "frame": "mixzh",
+  "form": "digits",
+  "text": "我的 phone number 是13807214596。",
+  "critical_spans": [
+    "13807214596"
+  ]
+}

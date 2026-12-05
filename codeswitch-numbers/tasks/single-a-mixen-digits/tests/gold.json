@@ -1,0 +1,11 @@
+{
+  "id": "single-a-mixen-digits",
+  "type": "single",
+  "item": "a",
+  "frame": "mixen",
+  "form": "digits",
+  "text": "Please bring 3 chairs to 会议室。",
+  "critical_spans": [
+    "3"
+  ]
+}

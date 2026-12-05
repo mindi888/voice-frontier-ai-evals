@@ -1,0 +1,11 @@
+{
+  "id": "alnum10-b-zh-digits",
+  "type": "alnum10",
+  "item": "b",
+  "frame": "zh",
+  "form": "digits",
+  "text": "路由器的序列号是9W4TQ17E5KA3。",
+  "critical_spans": [
+    "9W4TQ17E5KA3"
+  ]
+}

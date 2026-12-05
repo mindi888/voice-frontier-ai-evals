@@ -43,6 +43,12 @@ cases += [
     ("noun in pinyin with tones", one("the 乐队", "乐队", {"乐队": "yue dui"}), "the Yuè Duì", 1.0),
     ("misspelled pinyin", one("去法拉盛", "法拉盛", {"法拉盛": "fa la sheng"}), "去 Falashan", 0.0),
     ("pinyin for a non-noun", one("下午见", "下午见"), "xiawu jian", 0.0),
+    ("thousand then hundred in words", one("rent is 1450", "1450"), "rent is one thousand four hundred fifty", 1.0),
+    ("code said as a cardinal", one("code 8315", "8315"), "code eight thousand three hundred fifteen", 1.0),
+    ("year-style number", one("rent is 1450", "1450"), "rent is fourteen fifty", 1.0),
+    ("oh for zero", one("extension 2706", "2706"), "extension two seven oh six", 1.0),
+    ("yao for one in a phone number", one("号码是13807214596", "13807214596"), "号码是幺三八零七二幺四五九六", 1.0),
+    ("a wrong digit in a long number", one("号码是13807214596", "13807214596"), "号码是13807214569", 0.0),
     ("email is not turned into a name", one("张伟 zhang.wei@cornell.edu", "zhang.wei@cornell.edu", {"张伟": "zhang wei"}), "张伟 zhang.wei@cornell.edu", 1.0),
 ]
 

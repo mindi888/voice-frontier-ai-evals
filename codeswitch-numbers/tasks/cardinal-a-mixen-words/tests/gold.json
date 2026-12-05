@@ -1,0 +1,11 @@
+{
+  "id": "cardinal-a-mixen-words",
+  "type": "cardinal",
+  "item": "a",
+  "frame": "mixen",
+  "form": "words",
+  "text": "The 房租 is one thousand four hundred fifty dollars a month.",
+  "critical_spans": [
+    "1450"
+  ]
+}

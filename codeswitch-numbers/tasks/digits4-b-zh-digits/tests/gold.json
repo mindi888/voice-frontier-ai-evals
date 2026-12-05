@@ -1,0 +1,11 @@
+{
+  "id": "digits4-b-zh-digits",
+  "type": "digits4",
+  "item": "b",
+  "frame": "zh",
+  "form": "digits",
+  "text": "请拨分机2706。",
+  "critical_spans": [
+    "2706"
+  ]
+}

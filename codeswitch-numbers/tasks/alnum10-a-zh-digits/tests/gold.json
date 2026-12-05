@@ -1,0 +1,11 @@
+{
+  "id": "alnum10-a-zh-digits",
+  "type": "alnum10",
+  "item": "a",
+  "frame": "zh",
+  "form": "digits",
+  "text": "快递单号是HX7Q2958LB。",
+  "critical_spans": [
+    "HX7Q2958LB"
+  ]
+}

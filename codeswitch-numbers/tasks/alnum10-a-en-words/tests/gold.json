@@ -1,0 +1,11 @@
+{
+  "id": "alnum10-a-en-words",
+  "type": "alnum10",
+  "item": "a",
+  "frame": "en",
+  "form": "words",
+  "text": "The tracking number is H X seven Q two nine five eight L B.",
+  "critical_spans": [
+    "HX7Q2958LB"
+  ]
+}

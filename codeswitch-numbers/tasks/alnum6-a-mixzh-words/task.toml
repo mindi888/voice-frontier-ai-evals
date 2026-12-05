@@ -1,0 +1,28 @@
+schema_version = "1.3"
+artifacts = ["/app/answer.txt"]
+
+[task]
+name = "codeswitch/tts-num-alnum6-a-mixzh-words"
+
+[metadata.valkyrie]
+verifier_result_file = "details.json"
+
+[metadata.codeswitch]
+type = "alnum6"
+item = "a"
+frame = "mixzh"
+form = "words"
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 120.0
+
+[verifier.environment]
+cpus = 1.0
+memory_mb = 1024
+storage_mb = 1024

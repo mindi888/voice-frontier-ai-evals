@@ -1,0 +1,11 @@
+{
+  "id": "alnum6-b-mixen-digits",
+  "type": "alnum6",
+  "item": "b",
+  "frame": "mixen",
+  "form": "digits",
+  "text": "Your 包裹编号 is 5TR82W.",
+  "critical_spans": [
+    "5TR82W"
+  ]
+}

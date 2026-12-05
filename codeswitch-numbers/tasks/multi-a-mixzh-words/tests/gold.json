@@ -1,0 +1,13 @@
+{
+  "id": "multi-a-mixzh-words",
+  "type": "multi",
+  "item": "a",
+  "frame": "mixzh",
+  "form": "words",
+  "text": "我要三个 apple、五个 pear 和两个 lemon。",
+  "critical_spans": [
+    "3",
+    "5",
+    "2"
+  ]
+}

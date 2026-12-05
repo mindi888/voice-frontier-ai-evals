@@ -1,0 +1,11 @@
+{
+  "id": "digits4-b-mixzh-digits",
+  "type": "digits4",
+  "item": "b",
+  "frame": "mixzh",
+  "form": "digits",
+  "text": "请拨 extension 2706。",
+  "critical_spans": [
+    "2706"
+  ]
+}

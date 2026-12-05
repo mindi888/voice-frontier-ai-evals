@@ -1,0 +1,11 @@
+{
+  "id": "digits10-a-mixen-digits",
+  "type": "digits10",
+  "item": "a",
+  "frame": "mixen",
+  "form": "digits",
+  "text": "My 手机号 is 13807214596.",
+  "critical_spans": [
+    "13807214596"
+  ]
+}

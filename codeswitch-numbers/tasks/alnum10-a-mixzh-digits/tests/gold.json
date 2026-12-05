@@ -1,0 +1,11 @@
+{
+  "id": "alnum10-a-mixzh-digits",
+  "type": "alnum10",
+  "item": "a",
+  "frame": "mixzh",
+  "form": "digits",
+  "text": "快递的 tracking number 是HX7Q2958LB。",
+  "critical_spans": [
+    "HX7Q2958LB"
+  ]
+}

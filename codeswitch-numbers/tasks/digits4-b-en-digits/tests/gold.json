@@ -1,0 +1,11 @@
+{
+  "id": "digits4-b-en-digits",
+  "type": "digits4",
+  "item": "b",
+  "frame": "en",
+  "form": "digits",
+  "text": "Please call extension 2706.",
+  "critical_spans": [
+    "2706"
+  ]
+}

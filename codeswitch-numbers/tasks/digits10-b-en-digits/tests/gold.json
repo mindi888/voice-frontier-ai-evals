@@ -1,0 +1,11 @@
+{
+  "id": "digits10-b-en-digits",
+  "type": "digits10",
+  "item": "b",
+  "frame": "en",
+  "form": "digits",
+  "text": "Call the front desk at 617 492 3058.",
+  "critical_spans": [
+    "6174923058"
+  ]
+}

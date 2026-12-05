@@ -1,0 +1,13 @@
+{
+  "id": "multi-b-mixen-digits",
+  "type": "multi",
+  "item": "b",
+  "frame": "mixen",
+  "form": "digits",
+  "text": "Order 4 披萨, 6 沙拉, and 8 饮料。",
+  "critical_spans": [
+    "4",
+    "6",
+    "8"
+  ]
+}

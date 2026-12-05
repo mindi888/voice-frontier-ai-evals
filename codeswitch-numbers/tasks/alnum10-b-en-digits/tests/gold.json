@@ -1,0 +1,11 @@
+{
+  "id": "alnum10-b-en-digits",
+  "type": "alnum10",
+  "item": "b",
+  "frame": "en",
+  "form": "digits",
+  "text": "The serial number on the router is 9W4TQ17E5KA3.",
+  "critical_spans": [
+    "9W4TQ17E5KA3"
+  ]
+}

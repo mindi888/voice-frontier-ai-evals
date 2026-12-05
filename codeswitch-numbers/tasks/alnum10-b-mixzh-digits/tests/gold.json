@@ -1,0 +1,11 @@
+{
+  "id": "alnum10-b-mixzh-digits",
+  "type": "alnum10",
+  "item": "b",
+  "frame": "mixzh",
+  "form": "digits",
+  "text": "这个 router 的序列号是9W4TQ17E5KA3。",
+  "critical_spans": [
+    "9W4TQ17E5KA3"
+  ]
+}

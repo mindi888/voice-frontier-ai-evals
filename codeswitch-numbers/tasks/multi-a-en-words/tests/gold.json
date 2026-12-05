@@ -1,0 +1,13 @@
+{
+  "id": "multi-a-en-words",
+  "type": "multi",
+  "item": "a",
+  "frame": "en",
+  "form": "words",
+  "text": "I need three apples, five pears, and two lemons.",
+  "critical_spans": [
+    "3",
+    "5",
+    "2"
+  ]
+}

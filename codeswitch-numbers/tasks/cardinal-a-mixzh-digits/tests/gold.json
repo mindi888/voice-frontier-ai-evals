@@ -1,0 +1,11 @@
+{
+  "id": "cardinal-a-mixzh-digits",
+  "type": "cardinal",
+  "item": "a",
+  "frame": "mixzh",
+  "form": "digits",
+  "text": "这个 apartment 的房租每个月1450块。",
+  "critical_spans": [
+    "1450"
+  ]
+}

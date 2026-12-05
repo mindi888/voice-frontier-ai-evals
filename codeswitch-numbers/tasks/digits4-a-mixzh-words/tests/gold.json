@@ -1,0 +1,11 @@
+{
+  "id": "digits4-a-mixzh-words",
+  "type": "digits4",
+  "item": "a",
+  "frame": "mixzh",
+  "form": "words",
+  "text": "你的 pickup number 是八三一五。",
+  "critical_spans": [
+    "8315"
+  ]
+}

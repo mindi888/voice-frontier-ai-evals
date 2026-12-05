@@ -1,0 +1,11 @@
+{
+  "id": "cardinal-b-zh-digits",
+  "type": "cardinal",
+  "item": "b",
+  "frame": "zh",
+  "form": "digits",
+  "text": "大约有2380人来看了演唱会。",
+  "critical_spans": [
+    "2380"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "cardinal-a-en-words",
+  "type": "cardinal",
+  "item": "a",
+  "frame": "en",
+  "form": "words",
+  "text": "The rent is one thousand four hundred fifty dollars a month.",
+  "critical_spans": [
+    "1450"
+  ]
+}

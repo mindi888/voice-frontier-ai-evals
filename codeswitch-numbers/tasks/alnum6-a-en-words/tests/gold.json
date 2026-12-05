@@ -1,0 +1,11 @@
+{
+  "id": "alnum6-a-en-words",
+  "type": "alnum6",
+  "item": "a",
+  "frame": "en",
+  "form": "words",
+  "text": "Your booking reference is K seven Q two nine B.",
+  "critical_spans": [
+    "K7Q29B"
+  ]
+}

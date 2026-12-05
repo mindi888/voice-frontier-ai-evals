@@ -1,0 +1,11 @@
+{
+  "id": "digits4-b-mixen-digits",
+  "type": "digits4",
+  "item": "b",
+  "frame": "mixen",
+  "form": "digits",
+  "text": "Please call 分机 2706.",
+  "critical_spans": [
+    "2706"
+  ]
+}

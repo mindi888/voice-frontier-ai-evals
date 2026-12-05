@@ -1,0 +1,11 @@
+{
+  "id": "alnum6-b-en-digits",
+  "type": "alnum6",
+  "item": "b",
+  "frame": "en",
+  "form": "digits",
+  "text": "Your package ID is 5TR82W.",
+  "critical_spans": [
+    "5TR82W"
+  ]
+}

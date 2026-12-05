@@ -1,0 +1,11 @@
+{
+  "id": "alnum10-a-mixen-digits",
+  "type": "alnum10",
+  "item": "a",
+  "frame": "mixen",
+  "form": "digits",
+  "text": "The 快递单号 is HX7Q2958LB.",
+  "critical_spans": [
+    "HX7Q2958LB"
+  ]
+}

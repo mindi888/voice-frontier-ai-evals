@@ -1,0 +1,11 @@
+{
+  "id": "single-b-en-digits",
+  "type": "single",
+  "item": "b",
+  "frame": "en",
+  "form": "digits",
+  "text": "The bus comes every 7 minutes.",
+  "critical_spans": [
+    "7"
+  ]
+}

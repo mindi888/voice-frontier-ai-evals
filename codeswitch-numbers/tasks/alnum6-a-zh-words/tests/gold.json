@@ -1,0 +1,11 @@
+{
+  "id": "alnum6-a-zh-words",
+  "type": "alnum6",
+  "item": "a",
+  "frame": "zh",
+  "form": "words",
+  "text": "你的预订号是K七Q二九B。",
+  "critical_spans": [
+    "K7Q29B"
+  ]
+}

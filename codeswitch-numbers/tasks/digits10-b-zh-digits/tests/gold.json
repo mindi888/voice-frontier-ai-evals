@@ -1,0 +1,11 @@
+{
+  "id": "digits10-b-zh-digits",
+  "type": "digits10",
+  "item": "b",
+  "frame": "zh",
+  "form": "digits",
+  "text": "前台电话是617 492 3058。",
+  "critical_spans": [
+    "6174923058"
+  ]
+}

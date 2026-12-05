@@ -1,0 +1,13 @@
+{
+  "id": "multi-a-zh-digits",
+  "type": "multi",
+  "item": "a",
+  "frame": "zh",
+  "form": "digits",
+  "text": "我要3个苹果、5个梨和2个柠檬。",
+  "critical_spans": [
+    "3",
+    "5",
+    "2"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "multi-a-mixen-digits",
+  "type": "multi",
+  "item": "a",
+  "frame": "mixen",
+  "form": "digits",
+  "text": "I need 3 苹果, 5 梨, and 2 柠檬。",
+  "critical_spans": [
+    "3",
+    "5",
+    "2"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "alnum6-b-zh-digits",
+  "type": "alnum6",
+  "item": "b",
+  "frame": "zh",
+  "form": "digits",
+  "text": "你的包裹编号是5TR82W。",
+  "critical_spans": [
+    "5TR82W"
+  ]
+}

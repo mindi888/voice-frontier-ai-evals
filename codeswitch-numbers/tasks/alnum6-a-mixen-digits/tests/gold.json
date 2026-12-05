@@ -1,0 +1,11 @@
+{
+  "id": "alnum6-a-mixen-digits",
+  "type": "alnum6",
+  "item": "a",
+  "frame": "mixen",
+  "form": "digits",
+  "text": "Your 预订号 is K7Q29B.",
+  "critical_spans": [
+    "K7Q29B"
+  ]
+}

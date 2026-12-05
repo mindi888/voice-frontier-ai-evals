@@ -1,0 +1,11 @@
+{
+  "id": "single-a-en-words",
+  "type": "single",
+  "item": "a",
+  "frame": "en",
+  "form": "words",
+  "text": "Please bring three chairs to the meeting room.",
+  "critical_spans": [
+    "3"
+  ]
+}

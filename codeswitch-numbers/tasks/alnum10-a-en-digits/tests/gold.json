@@ -1,0 +1,11 @@
+{
+  "id": "alnum10-a-en-digits",
+  "type": "alnum10",
+  "item": "a",
+  "frame": "en",
+  "form": "digits",
+  "text": "The tracking number is HX7Q2958LB.",
+  "critical_spans": [
+    "HX7Q2958LB"
+  ]
+}

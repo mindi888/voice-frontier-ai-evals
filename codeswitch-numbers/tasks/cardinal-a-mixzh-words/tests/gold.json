@@ -1,0 +1,11 @@
+{
+  "id": "cardinal-a-mixzh-words",
+  "type": "cardinal",
+  "item": "a",
+  "frame": "mixzh",
+  "form": "words",
+  "text": "这个 apartment 的房租每个月一千四百五十块。",
+  "critical_spans": [
+    "1450"
+  ]
+}

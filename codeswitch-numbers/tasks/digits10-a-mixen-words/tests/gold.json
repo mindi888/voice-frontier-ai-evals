@@ -1,0 +1,11 @@
+{
+  "id": "digits10-a-mixen-words",
+  "type": "digits10",
+  "item": "a",
+  "frame": "mixen",
+  "form": "words",
+  "text": "My 手机号 is one three eight zero seven two one four five nine six.",
+  "critical_spans": [
+    "13807214596"
+  ]
+}

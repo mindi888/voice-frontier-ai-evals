@@ -1,0 +1,11 @@
+{
+  "id": "alnum6-b-mixzh-digits",
+  "type": "alnum6",
+  "item": "b",
+  "frame": "mixzh",
+  "form": "digits",
+  "text": "你的 package ID 是5TR82W。",
+  "critical_spans": [
+    "5TR82W"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "alnum6-a-en-digits",
+  "type": "alnum6",
+  "item": "a",
+  "frame": "en",
+  "form": "digits",
+  "text": "Your booking reference is K7Q29B.",
+  "critical_spans": [
+    "K7Q29B"
+  ]
+}

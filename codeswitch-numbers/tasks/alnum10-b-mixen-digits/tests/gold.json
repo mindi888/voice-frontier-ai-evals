@@ -1,0 +1,11 @@
+{
+  "id": "alnum10-b-mixen-digits",
+  "type": "alnum10",
+  "item": "b",
+  "frame": "mixen",
+  "form": "digits",
+  "text": "The router's 序列号 is 9W4TQ17E5KA3.",
+  "critical_spans": [
+    "9W4TQ17E5KA3"
+  ]
+}

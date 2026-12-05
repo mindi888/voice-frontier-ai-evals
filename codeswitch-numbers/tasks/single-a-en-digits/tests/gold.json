@@ -1,0 +1,11 @@
+{
+  "id": "single-a-en-digits",
+  "type": "single",
+  "item": "a",
+  "frame": "en",
+  "form": "digits",
+  "text": "Please bring 3 chairs to the meeting room.",
+  "critical_spans": [
+    "3"
+  ]
+}

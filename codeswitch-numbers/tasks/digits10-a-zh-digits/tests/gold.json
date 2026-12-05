@@ -1,0 +1,11 @@
+{
+  "id": "digits10-a-zh-digits",
+  "type": "digits10",
+  "item": "a",
+  "frame": "zh",
+  "form": "digits",
+  "text": "我的手机号是13807214596。",
+  "critical_spans": [
+    "13807214596"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "cardinal-b-en-digits",
+  "type": "cardinal",
+  "item": "b",
+  "frame": "en",
+  "form": "digits",
+  "text": "About 2,380 people came to the concert.",
+  "critical_spans": [
+    "2380"
+  ]
+}

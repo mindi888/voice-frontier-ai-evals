@@ -1,0 +1,11 @@
+{
+  "id": "cardinal-a-zh-digits",
+  "type": "cardinal",
+  "item": "a",
+  "frame": "zh",
+  "form": "digits",
+  "text": "房租每个月1450块。",
+  "critical_spans": [
+    "1450"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "digits4-a-en-words",
+  "type": "digits4",
+  "item": "a",
+  "frame": "en",
+  "form": "words",
+  "text": "Your pickup number is eight three one five.",
+  "critical_spans": [
+    "8315"
+  ]
+}

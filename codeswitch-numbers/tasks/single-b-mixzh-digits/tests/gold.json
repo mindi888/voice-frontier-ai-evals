@@ -1,0 +1,11 @@
+{
+  "id": "single-b-mixzh-digits",
+  "type": "single",
+  "item": "b",
+  "frame": "mixzh",
+  "form": "digits",
+  "text": "这个 bus 每7分钟来一班。",
+  "critical_spans": [
+    "7"
+  ]
+}

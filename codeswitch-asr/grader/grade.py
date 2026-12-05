@@ -24,7 +24,7 @@ import unicodedata
 from pathlib import Path
 
 HAN = "㐀-䶿一-鿿豈-﫿"
-ZH_DIGITS = {"零": 0, "一": 1, "二": 2, "两": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
+ZH_DIGITS = {"零": 0, "〇": 0, "幺": 1, "一": 1, "二": 2, "两": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
 ZH_UNITS = {"十": 10, "百": 100, "千": 1000, "万": 10000}
 EN_ONES = {w: i for i, w in enumerate(
     "zero one two three four five six seven eight nine ten eleven twelve thirteen "
@@ -95,16 +95,26 @@ def en_group(words: list[str], i: int) -> tuple[int | None, int]:
             return EN_ONES[words[k]], k + 1
         return None, k
 
-    value, i = below_hundred(i)
+    def below_thousand(k):
+        """four hundred (and) fifty -> 450"""
+        value, k = below_hundred(k)
+        if value is not None and k < len(words) and words[k] == "hundred":
+            value, k = value * 100, k + 1
+            j = k + 1 if k < len(words) and words[k] == "and" else k
+            rest, after = below_hundred(j)
+            if rest is not None:
+                value, k = value + rest, after
+        return value, k
+
+    value, i = below_thousand(i)
     if value is None:
         return None, i
-    for name, size in (("hundred", 100), ("thousand", 1000)):
-        if i < len(words) and words[i] == name:
-            value, i = value * size, i + 1
-            k = i + 1 if i < len(words) and words[i] == "and" else i
-            rest, after = below_hundred(k)
-            if rest is not None:
-                value, i = value + rest, after
+    if i < len(words) and words[i] == "thousand":
+        value, i = value * 1000, i + 1
+        k = i + 1 if i < len(words) and words[i] == "and" else i
+        rest, after = below_thousand(k)
+        if rest is not None:
+            value, i = value + rest, after
     return value, i
 
 
@@ -124,6 +134,12 @@ def tokens(text: str) -> list[Token]:
         elif word in EN_ONES or word in EN_TENS:
             groups = []
             while i < len(raw):
+                # "four oh two": oh is a zero between number words
+                if (raw[i] == "oh" and groups and i + 1 < len(raw)
+                        and (raw[i + 1] in EN_ONES or raw[i + 1] in EN_TENS or raw[i + 1] == "oh")):
+                    groups.append(0)
+                    i += 1
+                    continue
                 value, after = en_group(raw, i)
                 if value is None:
                     break

@@ -1,0 +1,11 @@
+{
+  "id": "alnum6-a-mixen-words",
+  "type": "alnum6",
+  "item": "a",
+  "frame": "mixen",
+  "form": "words",
+  "text": "Your 预订号 is K seven Q two nine B.",
+  "critical_spans": [
+    "K7Q29B"
+  ]
+}

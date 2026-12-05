@@ -1,0 +1,11 @@
+{
+  "id": "single-b-mixen-digits",
+  "type": "single",
+  "item": "b",
+  "frame": "mixen",
+  "form": "digits",
+  "text": "The 公交车 comes every 7 minutes.",
+  "critical_spans": [
+    "7"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "single-a-zh-words",
+  "type": "single",
+  "item": "a",
+  "frame": "zh",
+  "form": "words",
+  "text": "请搬三把椅子到会议室。",
+  "critical_spans": [
+    "3"
+  ]
+}
