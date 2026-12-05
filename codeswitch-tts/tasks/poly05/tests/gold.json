@@ -1,0 +1,14 @@
+{
+  "id": "poly05",
+  "text": "The 重庆 trip was fun, but the 背包太重了。",
+  "critical_spans": [
+    "重庆",
+    "背包太重了",
+    "trip was fun"
+  ],
+  "category": "polyphonic",
+  "pinyin_nouns": {
+    "重庆": "chong qing",
+    "背包": "bei bao"
+  }
+}

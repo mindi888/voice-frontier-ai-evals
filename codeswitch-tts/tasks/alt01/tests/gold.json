@@ -1,0 +1,11 @@
+{
+  "id": "alt01",
+  "text": "I told her 我今天不过去了， but tell the manager 明天早上九点见。",
+  "critical_spans": [
+    "不过去了",
+    "manager",
+    "明天早上九点|明天早上9点"
+  ],
+  "category": "alternational",
+  "pinyin_nouns": {}
+}

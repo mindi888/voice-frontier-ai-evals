@@ -1,0 +1,13 @@
+{
+  "id": "ent02",
+  "text": "Your flight is CA981, 在二十三号登机口登机， boarding at 7:40.",
+  "critical_spans": [
+    "CA981|C A nine eight one",
+    "二十三号|23号",
+    "7:40|seven forty"
+  ],
+  "category": "critical-entity",
+  "pinyin_nouns": {
+    "登机口": "deng ji kou"
+  }
+}

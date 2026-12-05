@@ -1,0 +1,30 @@
+name: tts-agent
+install_cmd: apt-get update && apt-get install -y --no-install-recommends ffmpeg
+run_cmd: >-
+  python3 /bundle/tts-agent/speak.py "{problem_statement_path}"
+  --model "{model}" --voice-id "{voice_id}"
+  --muse-url "{muse_url}" --sensevoice-url "{sensevoice_url}"
+final_output: /logs/agent
+secrets:
+  ELEVENLABS_API_KEY: ELEVENLABS_API_KEY
+  MODAL_PROXY_KEY: modal-model-key
+defaults:
+  model:
+    type: str
+    required: false
+    default: eleven_v3
+    description: ElevenLabs text-to-speech model under test
+kwargs:
+  voice_id:
+    type: str
+    required: false
+    default: auto
+    description: An ElevenLabs voice ID, or auto to pick one the account has
+  muse_url:
+    type: str
+    required: false
+    default: https://mindi888--ep-muse-spark-server.us-west.modal.direct/v1
+  sensevoice_url:
+    type: str
+    required: false
+    default: https://mindi888--sensevoice-asr-sensevoice-web.us-east.modal.run

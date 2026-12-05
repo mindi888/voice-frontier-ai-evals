@@ -1,0 +1,14 @@
+{
+  "id": "loan02",
+  "text": "Order me a 珍珠奶茶 from 喜茶， less ice.",
+  "critical_spans": [
+    "珍珠奶茶",
+    "喜茶",
+    "less ice"
+  ],
+  "category": "loanword-brand",
+  "pinyin_nouns": {
+    "珍珠奶茶": "zhen zhu nai cha",
+    "喜茶": "xi cha"
+  }
+}

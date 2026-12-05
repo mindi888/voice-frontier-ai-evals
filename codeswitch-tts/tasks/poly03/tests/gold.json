@@ -1,0 +1,10 @@
+{
+  "id": "poly03",
+  "text": "I haven’t 还你钱， 真的很sorry.",
+  "critical_spans": [
+    "还你钱",
+    "sorry"
+  ],
+  "category": "polyphonic",
+  "pinyin_nouns": {}
+}
