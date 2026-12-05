@@ -1,4 +1,30 @@
-# SwitchBack: can voice AI handle English–Mandarin code-switching?
+# CodeSwitch-Bench: Evaluating Bilingual ASR and TTS on English–Mandarin Code-Switched Speech
+
+**Team:** Mindi Hu, Cynthia Zheng, Summer Shen
+
+**Can voice AI keep up when a sentence changes language?** Scribe v3 with a Chinese + English hint
+kept 94.4% of key phrases, ahead of Scribe v3 auto (93.3%) and Scribe v2 (90.6%). In the speaking
+direction, `eleven_v3` was understood better than `eleven_multilingual_v2` (88.9% vs 77.8%).
+
+## Why we picked this
+
+As second-generation Chinese Americans, we realized that
+Chinglish, mixing Chinese and English, is very common in our lives. We speak it with our parents and watch
+social media content in it. Then Summer tried Spira's text-to-speech on a script written in both Chinese
+and English, and it said it wrong. So we built a benchmark to test it.
+
+## Key findings
+
+| What went wrong | What we saw | Examples |
+|---|---|---|
+| **1. Letter-number codes break** | Voices mixed languages and garbled characters; transcripts dropped or swapped them. | K7Q29B: the 7 read in Chinese and the Q garbled. CA981 heard as “CA1” and “CA1231”. Code 8315 written as “AC315”. |
+| **2. Tones and readings go wrong** | Voices got intonation and context-dependent readings wrong. Transcribers sometimes wrote Chinese as pinyin, often without tones. | 还 read as hái instead of huán; wrong sound for 乐. 两片 written as “Nan Pian”. |
+| **3. Models translate instead of transcribing** | This happened in both directions, sometimes for part of a sentence and sometimes all of it. | 重要的事说三遍 became “important things say three times”. “My mom keeps asking” became 我妈一直在问我. |
+
+We suspect, but have not tested, that converting to pinyin loses tone information, and that a sentence’s
+dominant language pulls models into translating. Our few examples do not show a consistent majority-language pattern.
+
+**Prompting mattered:** Inkling first wrote 17 of 30 transcripts in Traditional Chinese, which our grader counts as wrong. After we told it to write all Chinese in Simplified characters, it rose from 66.7% to 84.4% of key phrases.
 
 ## Question
 
@@ -37,6 +63,8 @@ Each run is a Valkyrie evaluation on Modal.
 
 ## Results: Test 1 (speech to text)
 
+*Both Scribe v3 settings lead; they are too close to separate on 30 clips.*
+
 | Setting | Critical spans | MER | Switch points |
 |---|---|---|---|
 | Scribe v3, zh + en hint | 94.4% | 3.9% | 96.7% |
@@ -49,6 +77,8 @@ Each run is a Valkyrie evaluation on Modal.
 
 Critical spans by category:
 
+*No setting passed 83% on numbers or 90% on critical entities.*
+
 | Category | v3 auto | v3 zh+en | v2 | Inkling | Muse | SenseVoice |
 |---|---|---|---|---|---|---|
 | Alternating clauses | 100% | 100% | 93% | 87% | 100% | 80% |
@@ -59,6 +89,8 @@ Critical spans by category:
 | Polyphonic characters | 100% | 100% | 100% | 87% | 67% | 93% |
 
 ## How models fail
+
+*Models translate, romanize, drop, refuse and reverse.*
 
 | Failure | Spoken | Transcribed | Model |
 |---|---|---|---|
@@ -79,12 +111,16 @@ to 84.4%. Scores also vary by reader: with that prompt, Inkling kept 64% to 93% 
 
 ## Results: Test 2 (text to speech)
 
+*The newer voice model was understood more often.*
+
 | Voice model | Clips | Passed (2 of 3 listeners) | Scribe | Muse | SenseVoice |
 |---|---|---|---|---|---|
 | eleven_v3 | 24 | 88.9% | 93.1% | 78.5% | 68.8% |
 | eleven_multilingual_v2 | 24 | 77.8% | 87.5% | 71.5% | 64.6% |
 
 ### Human check of the automatic grader
+
+*Humans and code agreed on most clips.*
 
 Our team labeled 30 of the 48 clips, picked at random, from a sheet that hid the voice model and the
 automatic score. **Agreement with the automatic grader: 93% (28 of 30). Cohen's kappa: 0.86.**
